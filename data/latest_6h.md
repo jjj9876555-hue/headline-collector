@@ -7,22 +7,28 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近6時間
-生成: 2026-11-28 16:47 JST／対象: 11/28 10:47 〜 11/28 16:47 JST（時刻はすべて日本時間）
+生成: 2026-11-29 01:25 JST／対象: 11/28 19:25 〜 11/29 01:25 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 2 | 11/28 12:12 | 11/28 16:00 | ⚠ 227分（12:12→16:00） |
+| financialjuice | 8 | 11/28 20:20 | 11/29 00:38 | ⚠ 159分（20:20→22:59） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 2 行（統合前 2 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 8 行（統合前 8 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 11/28 12:12 [financialjuice] Saudi-led coalition: cruise missile launched by Yemen's Houthis toward Riyadh intercepted and destroyed
-- 11/28 16:00 [financialjuice] Musk: Google shows interest in leasing additional compute capacity from SpaceX
+- 11/28 20:20 [financialjuice] Adviser to Iran's supreme leader warns Iraq against becoming ‘Trump’s tool’ after border crossings closed - post on X
+- 11/28 22:59 [financialjuice] Saudi civil defense issues warning of possible threat in Jazan city
+- 11/28 23:06 [financialjuice] UKMTO: armed individuals who boarded cargo ship off Yemen have left vessel, crew unharmed
+- 11/28 23:06 [financialjuice] Saudi civil defense: danger has passed in Jizan city
+- 11/28 23:10 [financialjuice] Saudi-led coalition: intercepted and neutralized ballistic missile fired by Houthis toward Al-Shugaiq
+- 11/28 23:10 [financialjuice] Saudi-led coalition: falling shrapnel results in no civilian casualties
+- 11/28 23:11 [financialjuice] Saudi-led coalition: will retaliate against efforts to target civilians
+- 11/29 00:38 [financialjuice] Ukrainian military strikes Russian oil refinery in Rostov, other facilities in Samara and Bashkortostan: defence ministry

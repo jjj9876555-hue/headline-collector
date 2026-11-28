@@ -7,38 +7,35 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近12時間
-生成: 2026-11-28 16:47 JST／対象: 11/28 04:47 〜 11/28 16:47 JST（時刻はすべて日本時間）
+生成: 2026-11-29 01:25 JST／対象: 11/28 13:25 〜 11/29 01:25 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 18 | 11/28 04:48 | 11/28 16:00 | ⚠ 267分（07:45→12:12） |
+| financialjuice | 15 | 11/28 16:00 | 11/29 00:38 | ⚠ 159分（20:20→22:59） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 18 行（統合前 19 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 15 行（統合前 15 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 11/28 04:48 [financialjuice] Brent Crude futures settle at $95.44/bbl, down $1.13, 1.17%.
-- 11/28 05:22 [financialjuice] Monday FX Options Expiries
-- 11/28 06:14 [financialjuice] ❗ S&P: France Outlook changed from Stable to Negative.
-- 11/28 06:14 [financialjuice] S&P on France: Sees a high risk that political fragmentation will persist after the 2027 presidential election, continuing to constrain policy effectiveness.
-- 11/28 06:15 [financialjuice] S&P: France's real GDP growth is likely to remain subdued in 2027 after two consecutive years of weak economic performance.
-- 11/28 06:19 [financialjuice] S&P revises France outlook to negative, affirms A+/A-1 ratings
-- 11/28 06:19 [financialjuice] S&P: france outlook cut to negative on budget consolidation risks; 'a+/a-1' ratings confirmed
-- 11/28 06:20 [financialjuice] France Fin. Min. Lescure: S&P says it is urgent to secure the budget.
-- 11/28 06:21 [financialjuice] France Fin. Min. Lescure: France's economic outlook is still uncertain.
-- 11/28 07:08 [financialjuice] Saudi civil defense issues warning over potential risk in eastern province
-- 11/28 07:10 [financialjuice] Saudi civil defense issues warning over possible threat in Al Kharj
-- 11/28 07:12 [financialjuice] Saudi civil defense: danger has passed in Al Kharj
-- 11/28 07:19 [financialjuice] Saudi civil defense: danger over in eastern province
-- 11/28 07:44 [financialjuice] Cryptostar Corp plans shift to AI and HPC equipment hosting in Utah
-- 11/28 07:44 [financialjuice] Cryptostar Holdings forms strategic alliance with U.S. AI platform provider
-- 11/28 07:45 [financialjuice] Cryptostar Corp shareholders to vote on up to 30-for-1 stock consolidation
-- 11/28 12:12 [financialjuice] Saudi-led coalition: cruise missile launched by Yemen's Houthis toward Riyadh intercepted and destroyed
 - 11/28 16:00 [financialjuice] Musk: Google shows interest in leasing additional compute capacity from SpaceX
+- 11/28 16:51 [financialjuice] UKMTO reports incident 64nm southwest of Yemen's Balhaf
+- 11/28 16:51 [financialjuice] Ukmto: master of cargo ship reports being boarded by armed unauthorized individuals
+- 11/28 16:51 [financialjuice] UKMTO: unauthorized individuals are controlling the vessel
+- 11/28 17:14 [financialjuice] Saudi civil defense issues warning over potential hazard in Jazan
+- 11/28 17:17 [financialjuice] Saudi civil defense: danger has passed in Jazan
+- 11/28 18:27 [financialjuice] Saudi-led coalition: intercepts and destroys ballistic missile launched by Yemen's Houthis at southern region
+- 11/28 20:20 [financialjuice] Adviser to Iran's supreme leader warns Iraq against becoming ‘Trump’s tool’ after border crossings closed - post on X
+- 11/28 22:59 [financialjuice] Saudi civil defense issues warning of possible threat in Jazan city
+- 11/28 23:06 [financialjuice] UKMTO: armed individuals who boarded cargo ship off Yemen have left vessel, crew unharmed
+- 11/28 23:06 [financialjuice] Saudi civil defense: danger has passed in Jizan city
+- 11/28 23:10 [financialjuice] Saudi-led coalition: intercepted and neutralized ballistic missile fired by Houthis toward Al-Shugaiq
+- 11/28 23:10 [financialjuice] Saudi-led coalition: falling shrapnel results in no civilian casualties
+- 11/28 23:11 [financialjuice] Saudi-led coalition: will retaliate against efforts to target civilians
+- 11/29 00:38 [financialjuice] Ukrainian military strikes Russian oil refinery in Rostov, other facilities in Samara and Bashkortostan: defence ministry
