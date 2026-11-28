@@ -7,30 +7,23 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近12時間
-生成: 2026-11-29 01:25 JST／対象: 11/28 13:25 〜 11/29 01:25 JST（時刻はすべて日本時間）
+生成: 2026-11-29 07:33 JST／対象: 11/28 19:33 〜 11/29 07:33 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 15 | 11/28 16:00 | 11/29 00:38 | ⚠ 159分（20:20→22:59） |
+| financialjuice | 16 | 11/28 20:20 | 11/29 07:21 | ⚠ 243分（00:38→04:41） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 15 行（統合前 15 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 16 行（統合前 16 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 11/28 16:00 [financialjuice] Musk: Google shows interest in leasing additional compute capacity from SpaceX
-- 11/28 16:51 [financialjuice] UKMTO reports incident 64nm southwest of Yemen's Balhaf
-- 11/28 16:51 [financialjuice] Ukmto: master of cargo ship reports being boarded by armed unauthorized individuals
-- 11/28 16:51 [financialjuice] UKMTO: unauthorized individuals are controlling the vessel
-- 11/28 17:14 [financialjuice] Saudi civil defense issues warning over potential hazard in Jazan
-- 11/28 17:17 [financialjuice] Saudi civil defense: danger has passed in Jazan
-- 11/28 18:27 [financialjuice] Saudi-led coalition: intercepts and destroys ballistic missile launched by Yemen's Houthis at southern region
 - 11/28 20:20 [financialjuice] Adviser to Iran's supreme leader warns Iraq against becoming ‘Trump’s tool’ after border crossings closed - post on X
 - 11/28 22:59 [financialjuice] Saudi civil defense issues warning of possible threat in Jazan city
 - 11/28 23:06 [financialjuice] UKMTO: armed individuals who boarded cargo ship off Yemen have left vessel, crew unharmed
@@ -39,3 +32,11 @@
 - 11/28 23:10 [financialjuice] Saudi-led coalition: falling shrapnel results in no civilian casualties
 - 11/28 23:11 [financialjuice] Saudi-led coalition: will retaliate against efforts to target civilians
 - 11/29 00:38 [financialjuice] Ukrainian military strikes Russian oil refinery in Rostov, other facilities in Samara and Bashkortostan: defence ministry
+- 11/29 04:41 [financialjuice] Yemen's Houthis report attack on Riyadh airport
+- 11/29 04:41 [financialjuice] Yemen's Houthis say they struck Saudi Arabia's Jazan refinery
+- 11/29 04:42 [financialjuice] Saudi-led coalition: two missiles launched by Yemen's Houthis towards southern region intercepted and destroyed
+- 11/29 04:42 [financialjuice] Yemen's Houthis: attacked two power plants in southern Saudi Arabia
+- 11/29 06:03 [financialjuice] Iran employed Elon Musk’s Starlink to support attacks against U.S.: Washington Post
+- 11/29 06:27 [financialjuice] Iran’s army reports tanker fire after hitting mine on unauthorized route near Strait of Hormuz - Iranian news agency ISNA
+- 11/29 07:15 [financialjuice] Saudi civil defense issues warning over potential threat in Al Ahsa and Abqaiq governorates
+- 11/29 07:21 [financialjuice] Saudi civil defense: danger has passed in Al Ahsa and Abqaiq governorates
