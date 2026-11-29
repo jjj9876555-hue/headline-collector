@@ -7,26 +7,23 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近24時間
-生成: 2026-11-29 07:33 JST／対象: 11/28 07:33 〜 11/29 07:33 JST（時刻はすべて日本時間）
+生成: 2026-11-29 12:12 JST／対象: 11/28 12:12 〜 11/29 12:12 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 27 | 11/28 07:44 | 11/29 07:21 | ⚠ 267分（07:45→12:12） |
+| financialjuice | 29 | 11/28 12:12 | 11/29 09:10 | ⚠ 243分（00:38→04:41） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 27 行（統合前 27 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 29 行（統合前 29 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 11/28 07:44 [financialjuice] Cryptostar Corp plans shift to AI and HPC equipment hosting in Utah
-- 11/28 07:44 [financialjuice] Cryptostar Holdings forms strategic alliance with U.S. AI platform provider
-- 11/28 07:45 [financialjuice] Cryptostar Corp shareholders to vote on up to 30-for-1 stock consolidation
 - 11/28 12:12 [financialjuice] Saudi-led coalition: cruise missile launched by Yemen's Houthis toward Riyadh intercepted and destroyed
 - 11/28 16:00 [financialjuice] Musk: Google shows interest in leasing additional compute capacity from SpaceX
 - 11/28 16:51 [financialjuice] UKMTO reports incident 64nm southwest of Yemen's Balhaf
@@ -51,3 +48,8 @@
 - 11/29 06:27 [financialjuice] Iran’s army reports tanker fire after hitting mine on unauthorized route near Strait of Hormuz - Iranian news agency ISNA
 - 11/29 07:15 [financialjuice] Saudi civil defense issues warning over potential threat in Al Ahsa and Abqaiq governorates
 - 11/29 07:21 [financialjuice] Saudi civil defense: danger has passed in Al Ahsa and Abqaiq governorates
+- 11/29 08:22 [financialjuice] Saudi-led coalition: intercepts and destroys two ballistic missiles launched by Yemen's Houthis toward eastern province
+- 11/29 08:24 [financialjuice] Saudi-led coalition: falling shrapnel from interception causes no civilian injuries
+- 11/29 08:37 [financialjuice] Saudi-led coalition: destroyed ballistic missile launcher in Yemen’s Saada used by Houthis to attack Jazan
+- 11/29 08:41 [financialjuice] Saudi civil defense issues warning over potential risk in Riyadh city - post on X
+- 11/29 09:10 [financialjuice] Saudi-led coalition: intercepts and destroys ballistic missile launched by Yemen's Houthis toward Riyadh
