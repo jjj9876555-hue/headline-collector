@@ -7,169 +7,23 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近24時間
-生成: 2026-12-04 01:26 JST／対象: 12/03 01:26 〜 12/04 01:26 JST（時刻はすべて日本時間）
+生成: 2026-12-04 17:58 JST／対象: 12/03 17:58 〜 12/04 17:58 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 272 | 12/03 01:29 | 12/04 01:25 | ⚠ 89分（16:45→18:15） |
+| financialjuice | 371 | 12/03 18:15 | 12/04 17:01 | ⚠ 142分（13:58→16:20） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 272 行（統合前 274 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 371 行（統合前 376 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/03 01:29 [financialjuice] Trump: US Commerce Secretary Lutnick wants to testify, he'll do well.
-- 12/03 01:29 [financialjuice] Trump: The market has been up, what we've done was incredible.
-- 12/03 01:32 [financialjuice] NVIDIA's RTX Pro 5500, designed for desktops, is becoming the fallback option for AI training in China - The Information.
-- 12/03 01:33 [financialjuice] Companies including ByteDance recently found the RTX Pro 5500 Chips can handle smaller AI model training when bundled together - The Information
-- 12/03 01:34 [financialjuice] Trump: Russia is coming to G20.
-- 12/03 01:34 [financialjuice] Trump: I don't know if Putin has accepted the invite to the G20.
-- 12/03 01:35 [financialjuice] Trump ends remarks to reporters.
-- 12/03 01:36 [financialjuice] US Commerce Secretary Lutnick is going to attend the Senate Banking Committee meeting on December 17th.
-- 12/03 01:39 [financialjuice] NVIDIA is developing a special server that can hold 256 RTX Pro 5500 chips, but recently told some suppliers the project is on hold - The Information. $NVDA
-- 12/03 01:48 [financialjuice] UK Police: two people arrested on suspicion of National Security Act offences relating to Iran.
-- 12/03 01:49 [financialjuice] UK Police: The arrests are not connected to any other recent national security investigations, including RAF Fairford.
-- 12/03 01:53 [financialjuice] A US signals intelligence aircraft is flying around Russia’s Kaliningrad Region in Polish and Lithuanian airspace - an air traffic control source told TASS.
-- 12/03 01:59 [financialjuice] France's Moulin: I favor joint EU borrowing for projects.
-- 12/03 02:15 [financialjuice] Iraq’s Khor Mor gas field seen restarting in days after attack.
-- 12/03 02:19 [financialjuice] East Libya: The November attack on the Benghazi base was launched off Albania. Ukrainians in western Libya took part in the naval attack.
-- 12/03 02:36 [financialjuice] ECB's De Cos: ECB’s monetary policy toolkit is broad and effective.
-- 12/03 02:37 [financialjuice] ECB's De Cos supports ECB's meeting-by-meeting approach
-- 12/03 02:37 [financialjuice] ECB's De Cos: ECB's current response is appropriate.
-- 12/03 02:38 [financialjuice] China's crude imports return to prewar levels in November, data shows.
-- 12/03 02:38 [financialjuice] China's crude imports return to prewar levels in November, rebound supported by lower oil prices and higher fuel export quotas
-- 12/03 02:46 [financialjuice] ECB's Brunnermeier: Inflation is the most immediate challenge.
-- 12/03 02:46 [financialjuice] ECB's Brunnermeier: We to be more careful in looking through supply shocks.
-- 12/03 02:47 [financialjuice] ECB's Brunnermeier: The government may be increasingly tempted to lean on the ECB.
-- 12/03 02:49 [financialjuice] 2 arrested in the UK on suspicion of helping Iranian intelligence - BBC.
-- 12/03 02:56 [financialjuice] Trump and Huang weigh joint appearance Friday in Arizona - MS Now.
-- 12/03 02:57 [financialjuice] Trump, Huang appearance plans haven't been finalized - MS Now.
-- 12/03 03:00 [financialjuice] Trump-Huang plans contingent on Huang's Thursday hearing - MS Now.
-- 12/03 03:04 [financialjuice] ECB's Boone: The central ECB challenge is to stabilize inflation at 2%.
-- 12/03 03:04 [financialjuice] ECB's Boone: Any TPI decision should consider need for ECB objective
-- 12/03 03:40 [financialjuice] US Secretary of State Rubio vows 'accountability' if China received Nvidia chips - NBC $NVDA
-- 12/03 03:46 [financialjuice] US Attorney General Blanche: DOJ isn't investigating Nvidia over chip sales $NVDA
-- 12/03 03:47 [financialjuice] US Attorney General Blanche: Nvidia a 'good corporate citizen. Have multiple probes into 'illegal sale of chips' $NVDA
-- 12/03 04:06 [financialjuice] ❗ Meta nears multibillion-dollar deal to lease chips from Crux AI; also close to clinching capacity deal with Google Cloud. $META $GOOGL
-- 12/03 04:31 [financialjuice] NYMEX WTI crude January futures settle at $86.99 a barrel, up 58 cents, 0.67%
-- 12/03 04:31 [financialjuice] NYMEX diesel January futures settle at $3.7633 a gallon
-- 12/03 04:31 [financialjuice] NYMEX gasoline January futures settle at $2.5749 a gallon
-- 12/03 04:32 [financialjuice] NYMEX Nat Gas January futures settle at $3.5520/MMBtu
-- 12/03 04:35 [financialjuice] Trump: China is spending over 4 trillion dollars, including subsidies, on their military, a record amount - Truth Social
-- 12/03 04:35 [financialjuice] Trump: $1.5 trillion military request cannot be cut - Truth Social
-- 12/03 04:42 [financialjuice] No plans for Huang to join Trump Arizona trip -Semafor citing person familiar with the matter $NVDA
-- 12/03 04:49 [financialjuice] Brent crude futures settle at $95.33/bbl, up 54 cents, 0.57%
-- 12/03 04:56 [financialjuice] Nvidia Jensen Huang joins agent safety panel at GTC Washington $NVDA
-- 12/03 05:22 [financialjuice] Thursday FX Options Expiries
-- 12/03 05:24 [financialjuice] Apple sees shortages of iPhone Duo screens, parts amid cracks. $AAPL
-- 12/03 05:24 [financialjuice] Apple's retail inventory of new iPhone Duo units has improved. $AAPL
-- 12/03 05:34 [financialjuice] Amazon: Amazon Leo is investing nearly $2 billion in the Puget Sound, supporting more than 1,400 roles $AMZN
-- 12/03 05:51 [financialjuice] ❗ MOC IMBALANCE S&P 500: 1137.7 MLN NASDAQ 100: 519.2 MLN DOW 30: 499.2 MLN MAG 7: -107.0 MLN $MACRO
-- 12/03 05:53 [financialjuice] The US moves drones from some command areas to aid shortage - NYT
-- 12/03 06:00 [financialjuice] New Zealand four-month deficit NZ$1.14 bln narrower than forecast
-- 12/03 06:03 [financialjuice] $CRM Salesforce Q3 2026 Earnings Adj. EPS $4.14, est. $3.44 Rev. $11.63B, est. $11.47B Subscription & support rev. $11.10B, est. $10.95B Subscription & support rev. at constant FX +14% Professional services and other rev. $530M, est. $522.5…
-- 12/03 06:09 [financialjuice] Stocks Diverge as Technology Weakness Fuels Gains in Other Sectors – US Market Wrap
-- 12/03 06:16 [financialjuice] US Trade Rep Greer: Markets didn't react to Section 301 tariffs
-- 12/03 06:18 [financialjuice] USTR Greer on 301 tariffs: Markets have baked this in.
-- 12/03 06:20 [financialjuice] US Trade Rep Greer: Right now, the average tariff on China is about 25%. tariff on China may go up 20 percentage points.
-- 12/03 06:23 [financialjuice] USTR Greer interview on Fox Business ends
-- 12/03 06:39 [financialjuice] DC Examiner: WH Sr. Adviser Hassett to hold meeting on Friday to discuss inflation.
-- 12/03 06:40 [financialjuice] Trump eyes indexing capital gains for inflation - DC Examiner
-- 12/03 06:41 [financialjuice] Trump called US Senate Democrat Leader Schumer last night - Punchbowl
-- 12/03 06:54 [financialjuice] Moody’s rating boost for Consilio’s CFR to B2 from B3 on strong results, maturity extension; outlook stable
-- 12/03 06:54 [financialjuice] Jefferies: won’t back ban permitting lawmakers to own stock
-- 12/03 07:00 [financialjuice] AUSTRALIAN SERVICES PMI FINAL ACTUAL 46.3 (FORECAST -, PREVIOUS 46.2) $MACRO
-- 12/03 07:00 [financialjuice] AUSTRALIAN COMPOSITE PMI FINAL ACTUAL 46.3 (FORECAST -, PREVIOUS 46.1) $MACRO
-- 12/03 07:06 [financialjuice] FTC, states urge court to block Cintas acquisition of UniFirst, court documents show
-- 12/03 07:15 [financialjuice] Cahill Gordon & Reindel in merger discussions with DLA Piper: talks encounter obstacles - WSJ
-- 12/03 07:19 [financialjuice] House permanent select committee on intelligence chair asks Nvidia's Huang to attend classified hearing
-- 12/03 07:22 [financialjuice] US appeals court permits execution of Fort Hood shooter Nidal Hasan to proceed
-- 12/03 07:52 [financialjuice] Loud boom heard in Riyadh: witness
-- 12/03 08:41 [financialjuice] US House Foreign Affairs Chairman Mast: Nvidia's CEO was extremely candid during testimony
-- 12/03 08:42 [financialjuice] US House foreign affairs chairman Mast: some statements by Nvidia's Teter conflicted with Huang
-- 12/03 08:48 [financialjuice] grok build: openai models to include entire GPT-6 family
-- 12/03 08:50 [financialjuice] JAPANESE FOREIGN BOND INVESTMENT ACTUAL -37.1B (FORECAST -, PREVIOUS 423.5B ,REVISION 454.0B) $MACRO
-- 12/03 08:50 [financialjuice] FOREIGN INVESTMENT JAPANESE STOCKS ACTUAL -468.4B (FORECAST -, PREVIOUS -571.6B) $MACRO
-- 12/03 08:51 [financialjuice] FOREIGN INVESTMENT JAPANESE BONDS ACTUAL 128.6B (FORECAST -, PREVIOUS 208.5B) $MACRO
-- 12/03 08:51 [financialjuice] JAPANESE FOREIGN STOCK INVESTMENT ACTUAL 305.5B (FORECAST -, PREVIOUS -350.8B) $MACRO
-- 12/03 09:01 [financialjuice] Saudi-led coalition: missile launched by Yemen's Houthis towards Riyadh intercepted and destroyed
-- 12/03 09:01 [financialjuice] Saudi-led coalition: shrapnel from interception lands on office tower in Riyadh, authorities responding
-- 12/03 09:02 [financialjuice] Chinese AI firms’ benefit from refining Gemini models has been limited so far: the information
-- 12/03 09:02 [financialjuice] Chinese AI firms rush to refine Gemini 4 models after Anthropic and OpenAI clampdown - The Information
-- 12/03 09:13 [financialjuice] Japan finmin Katayama: no comment yet on meeting with US Treasury Secretary Bessent
-- 12/03 09:20 [financialjuice] Japan finance minister Katayama, US treasury chief to hold online talks around 1400GMT, govt source says
-- 12/03 09:22 [financialjuice] Trump: granting full and complete pardon to Joe Louis
-- 12/03 09:30 [financialjuice] ❗ JAPANESE COMPOSITE PMI FINAL ACTUAL 51.7 (FORECAST -, PREVIOUS 51.5) $MACRO
-- 12/03 09:30 [financialjuice] ❗ JAPANESE SERVICES PMI ACTUAL 50.9 (FORECAST -, PREVIOUS 50.5) $MACRO
-- 12/03 09:30 [financialjuice] ❗ AUSTRALIAN TRADE BALANCE ACTUAL 1538M (FORECAST 1511M, PREVIOUS 2,826M) $MACRO
-- 12/03 09:30 [financialjuice] Hong Kong S&P Global November PMI at 49.2 vs 50.2 in October
-- 12/03 09:30 [financialjuice] Japan S&P Global November services PMI at 50.9, up from 50.5 flash estimate
-- 12/03 09:30 [financialjuice] Australia Oct goods exports decline 0.9% m/m, seasonally adjusted
-- 12/03 09:30 [financialjuice] ❗ AUSTRALIAN IMPORTS ACTUAL 1.8% (FORECAST -, PREVIOUS -3.3%) $MACRO
-- 12/03 09:30 [financialjuice] Australia October balance of goods A$1,538 mln, seasonally adjusted: poll A$1,600 mln
-- 12/03 09:30 [financialjuice] ❗ AUSTRALIAN EXPORTS ACTUAL -0.9% (FORECAST -, PREVIOUS 2.3%) $MACRO
-- 12/03 10:02 [financialjuice] Ireland s&p global November services PMI at 54.5 vs 54.3 in October
-- 12/03 10:18 [financialjuice] PBOC sets yuan mid-point at strongest level since July 11, 2022
-- 12/03 10:23 [financialjuice] China injects 451 billion yuan through overnight reverse repos: statement
-- 12/03 10:30 [financialjuice] Nvidia’s Jensen Huang tells Senate banking panel Thursday: export compliance vital to national security
-- 12/03 10:30 [financialjuice] Huang: I believe Nvidia hasn’t sold restricted chips to customers it thought were diverting or would divert chips to China
-- 12/03 10:35 [financialjuice] US lawmakers release transcript of Nvidia CEO Jensen Huang's closed-door testimony given on Tuesday
-- 12/03 10:36 [financialjuice] Nvidia scandal bigger than CEO Huang's affair, involves Trump administration: US House Foreign Affairs Committee chair Mast - Axios
-- 12/03 10:45 [financialjuice] ❗ CHINESE SERVICES PMI ACTUAL 51.4 (FORECAST 50.6, PREVIOUS 50.8) $MACRO
-- 12/03 10:45 [financialjuice] Ratingdog China general services PMI at 51.4 in November vs 50.8 in October
-- 12/03 11:12 [financialjuice] South Korean won reaches strongest level versus dollar since October 2024
-- 12/03 11:13 [financialjuice] Japan chief cabinet secretary Kihara: no comment on currency fluctuations
-- 12/03 11:14 [financialjuice] Sterling falls below $1.30 for first time since April 2025
-- 12/03 11:16 [financialjuice] Japan chief cabinet secretary Kihara: will keep watching Chinese military moves around Japan, stay vigilant to protect national security
-- 12/03 11:19 [financialjuice] Australia oct goods imports rise 1.8% m/m, seasonally adjusted
-- 12/03 11:19 [financialjuice] Japan chief cabinet secretary Kihara: will maintain close communication with US authority on forex
-- 12/03 11:43 [financialjuice] Smartphone shipments in China fall 8.1% y/y to 29.66 million units in October: CAICT
-- 12/03 11:54 [financialjuice] South Korea presidential office: China’s reply to North Korea-China summit isn’t acceptance of North Korea’s nuclear status - Yonhap
-- 12/03 11:54 [financialjuice] South Korea presidential office: China unlikely to embrace North Korea nuclear arms given its own national interests - Yonhap
-- 12/03 11:55 [financialjuice] South Korea presidential office: hopes North Korea-China summit aids regional peace - Yonhap
-- 12/03 12:12 [financialjuice] Yield on China 30-year government bonds dips below 2% to lowest point since August 2025
-- 12/03 12:12 [financialjuice] industrial zone in Russia’s Nizhnekamsk struck by drone assault, official says
-- 12/03 12:27 [financialjuice] $3.1 Billion chip loan backed by Nvidia faces challenges in lender marketing
-- 12/03 12:28 [financialjuice] Acting Army Secretary: Hasan's execution set for December 5
-- 12/03 12:33 [financialjuice] Bangladesh ex-PM Hasina delays return from scheduled Dec. 16 date: local media
-- 12/03 12:46 [financialjuice] US not inviting heads of International Monetary Fund and World Bank to upcoming Group of 20 summit in South Florida
-- 12/03 13:15 [financialjuice] Saudi Arabia S&P Global November composite PMI at 52.3 versus 54.0 in October
-- 12/03 13:29 [financialjuice] Global oil demand to peak near 4.8 billion metric tons in 2035 under baseline scenario: CNPC economics and technology research institute
-- 12/03 13:29 [financialjuice] China’s oil demand to peak in 2026-30 at about 700 million metric tons in 2030 as population peak, economic shift curb growth: CNPC research unit
-- 12/03 13:30 [financialjuice] China's oil consumption to drop to 290 million metric tons by 2060 as energy shift advances: CNPC research unit
-- 12/03 13:30 [financialjuice] China's oil demand to pivot from transport fuels to petrochemical feedstocks as vehicle electrification quickens: cnpc research unit
-- 12/03 13:30 [financialjuice] China's oil demand for petrochemical feedstocks to reach peak plateau after 2045 at about 290 million metric tons, up 58% from 2025 levels: CNPC research unit
-- 12/03 13:30 [financialjuice] Petrochemical feedstocks to make up over 50% of China’s oil demand at that point: CNPC research unit
-- 12/03 13:30 [financialjuice] Transport sector to represent about 33% of China’s oil use in 2040 and nearly 20% in 2060: CNPC research unit
-- 12/03 13:30 [financialjuice] China’s natural gas demand to top 600-650 billion cubic metres in 2035-2040 under baseline scenario: CNPC research unit
-- 12/03 13:51 [financialjuice] Convicted Fort Hood shooter Nidal Hasan asks US Supreme Court to temporarily block military execution
-- 12/03 13:55 [financialjuice] India cenbank: allots bids worth 881.50 bln rupees at overnight variable rate repo auction
-- 12/03 13:55 [financialjuice] RBI sets cut-off rate at 5.51% in overnight VRR auction
-- 12/03 13:56 [financialjuice] RBI: weighted average rate at 5.52% in overnight VRR auction
-- 12/03 13:57 [financialjuice] RBI: receives bids worth 881.50 billion rupees vs notified 1 trillion rupees at overnight VRR auction
-- 12/03 14:00 [financialjuice] India HSBC and S&P Global November final services PMI at 56.0 vs flash 55.3
-- 12/03 14:02 [financialjuice] Arm CEO secures compensation package worth hundreds of millions of dollars after Nvidia approaches: FT
-- 12/03 14:10 [financialjuice] Russia strikes two ships near Ukraine's Odesa: IFX cites Russian defense ministry
-- 12/03 14:25 [financialjuice] Saudi civil defense issues warning over possible threat in Jazan
-- 12/03 14:28 [financialjuice] Saudi civil defense: danger has passed
-- 12/03 14:32 [financialjuice] Bangladesh ex-PM Hasina decides not to reveal exact travel date or route in advance: Hasina aide
-- 12/03 14:32 [financialjuice] Bangladesh ex-PM Hasina may return between Dec. 16-31 or sooner: Hasina aide
-- 12/03 14:33 [financialjuice] Bangladesh ex-PM Hasina's return will not be delayed past Dec 31: Hasina aide
-- 12/03 14:35 [financialjuice] Fire erupts at petrochemicals plant in Argentina’s Chubut province: lawmaker
-- 12/03 14:50 [financialjuice] Danish government: Prime minister meets France president to sign nuclear deterrence declaration of intent
-- 12/03 15:00 [financialjuice] Russia S&P Global November services PMI at 49.2 versus 50.1 in October
-- 12/03 15:02 [financialjuice] Argentina's Chubut government: staff safely evacuated after fire at Pecom plant in Comodoro Rivadavia - local media
-- 12/03 15:07 [financialjuice] China’s oil demand to peak between 2026-2030 and approach 700 million metric tons before 2030, as population peak and economic restructuring curb consumption
-- 12/03 15:07 [financialjuice] Transport sector to represent about 33% of China’s oil use in 2040 and close to 20% in 2060: CNPC research unit
-- 12/03 16:00 [financialjuice] TURKISH CPI YOY ACTUAL 30.08% (FORECAST 30.08%, PREVIOUS 29.77%) $MACRO
-- 12/03 16:01 [financialjuice] TURKISH CPI MOM ACTUAL 1.11% (FORECAST 1.1%, PREVIOUS 2.58%) $MACRO
-- 12/03 16:45 [financialjuice] ECB's Rehn: ECB may conclude December rate hike is warranted
 - 12/03 18:15 [financialjuice] Eni launches drilling ops at Venezuela's Junin-5 field.
 - 12/03 18:30 [financialjuice] ❗ UK COMPOSITE PMI FINAL ACTUAL 53.4 (FORECAST 52.3, PREVIOUS 52.3) $MACRO
 - 12/03 18:30 [financialjuice] ‼ BREAKING: UK SERVICES PMI FINAL ACTUAL 53.3 (FORECAST 52, PREVIOUS 52.0) $MACRO
@@ -296,3 +150,248 @@
 - 12/04 01:24 [financialjuice] Nvidia's Huang: Alice Huang raised no red flags. $NVDA
 - 12/04 01:24 [financialjuice] Trump: Investigation of Nvidia and its leadership should be strong. $NVDA
 - 12/04 01:25 [financialjuice] Trump: If nothing is found, the Nvidia probe should be ended; Jensen should be allowed to focus on growing Nvidia. $NVDA
+- 12/04 01:26 [financialjuice] Nvidia's Huang: Didn't give Alice unsupervised access to phone, laptop
+- 12/04 01:26 [financialjuice] Meta CTO: 'One-sided rivalry' with Apple is thawing. $META $AAPL
+- 12/04 01:26 [financialjuice] Trump: Chips far superior to the vaunted 'Blackwell' are in the making, and he is well along on a path to completing this unthinkable innovation. $NVDA
+- 12/04 01:27 [financialjuice] Nvidia's Huang: Have received security clearance in the past from us government, but didn't fill out the form, someone else did. $NVDA
+- 12/04 01:28 [financialjuice] Nvidia's CEO Huang: I did not report the relationship with Alice to the US government, I had talks with attorneys about Alice and government forms. Attorneys told me I didn't have to disclose the Alice affair. $NVDA
+- 12/04 01:29 [financialjuice] Trump: I don’t want to be presiding over a financial collapse.
+- 12/04 01:32 [financialjuice] US 4-WEEK BILL BID-TO-COVER ACTUAL 2.96 (FORECAST -, PREVIOUS 2.640) $MACRO
+- 12/04 01:32 [financialjuice] US 4-WEEK BILL HIGH YIELD ACTUAL 4.1% (FORECAST -, PREVIOUS 4.115%) $MACRO
+- 12/04 01:32 [financialjuice] US 4-Week Bill Auction High Yield 4.100% Bid-to-cover 2.96 US sells $100 bln Awards 68.93% of bids at high
+- 12/04 01:35 [financialjuice] AWS: AI exploit attempts rose ~800% in Q1-Q3 2026. $AMZN
+- 12/04 01:37 [financialjuice] AWS: AI exploit attempts rose ~800% in Q1-Q3 2026; over 70% of 2026 AI exploits were previously unseen. $AMZN
+- 12/04 01:38 [financialjuice] Intel cements win against $2.2 billion patent award. $INTC
+- 12/04 01:42 [financialjuice] Huang denies Trump got a 'deal' for return as CEO. $NVDA
+- 12/04 01:45 [financialjuice] Nvidia's Huang: Having a relationship with a Chinese spy would be violation of our code of conduct. $NVDA
+- 12/04 01:56 [financialjuice] Nvidia CEO Huang: Megaspeed is a customer of a customer of Nvidia. $NVDA
+- 12/04 01:57 [financialjuice] Nvidia's Huang: Delighted that Alibaba was a Megaspeed client. $NVDA $BABA
+- 12/04 01:58 [financialjuice] Senator Kim presses Nvidia's Huang on Alibaba's ties to Chinese military
+- 12/04 02:01 [financialjuice] Freddie Mac: 30-year fixed-rate mortgage averaged 7.21% as of Dec. 3 vs 7.21% prior week
+- 12/04 02:02 [financialjuice] Nvidia's Huang: Nvidia should only sell to China if the US government allows. $NVDA
+- 12/04 02:08 [financialjuice] Huang: Met Alice Huang at end of 2023. $NVDA
+- 12/04 02:08 [financialjuice] Meta's new Muse Charm AI device tops CTO's sales expectations. $NETA
+- 12/04 02:09 [financialjuice] Nvidia's Huang: Found out in NYT news story that Alice Huang may be a Chinese intelligence asset. $NVDA
+- 12/04 02:11 [financialjuice] Hunterbrook Capital are short ARM.
+- 12/04 02:12 [financialjuice] Hunterbrook Capital are short ARM. $ARM
+- 12/04 02:14 [financialjuice] Japan pushes AI in state-backed construction to ease labor crunch - Nikkei.
+- 12/04 02:14 [financialjuice] Google launches MedGemma 2 open health AI model. $GOOGL
+- 12/04 02:15 [financialjuice] Trump and Hakeem Jeffries spoke this morning - Punchbowl
+- 12/04 02:16 [financialjuice] Sen. Ricketts: Propose subpoena of Nvidia board members. $NVDA
+- 12/04 02:17 [financialjuice] Sen. Ricketts: Propose subpoena of Nvidia board members for information about Huang resignation. $NVDA
+- 12/04 02:18 [financialjuice] AL could be used through cameras to manage construction projects, and in design and cost estimations in Japan - Nikkei
+- 12/04 02:18 [financialjuice] Japan targets raising the al adoption rate in construction to at least 50% in 2030 - Nikkei
+- 12/04 02:18 [financialjuice] Japan targets reducing workloads equivalent to 48,000 engineers and administrative employees with AI labour push - Nikkei
+- 12/04 02:19 [financialjuice] Lutnick denies CBS report on Nvidia probes interference. $NVDA
+- 12/04 02:19 [financialjuice] Trump and Hakeem Jeffries spoke Thursday morning - Punchbowl; conversation included emphasis on healthcare and immigration - Jeffries' office
+- 12/04 02:22 [financialjuice] Nvidia's Huang: I have new devices. $NVDA
+- 12/04 02:29 [financialjuice] Sen. Banks presses Huang on Nvidia acquisition of Mellanox. $NVDA
+- 12/04 02:31 [financialjuice] Polish military chief: NATO air defence assets are far insufficient to deal with intentional, unintentional threats from Russia
+- 12/04 02:32 [financialjuice] Polish military chief: NATO commander lacks resources to implement air defence plans, urges members to provide more air defence assets
+- 12/04 02:34 [financialjuice] Nvidia's Huang: Met Xi Jinping twice, each time at state dinners. $NVDA
+- 12/04 02:35 [financialjuice] Nvidia's Huang: No SEC probe came up on Trump, Vance phone calls. $NVDA
+- 12/04 02:36 [financialjuice] Nvidia's CEO Huang: White House did not promise to protect from sec probe. $NVDA
+- 12/04 02:36 [financialjuice] Nvidia's Huang: I'm aware that there's sec discussions but don't know the details. $NVDA
+- 12/04 02:38 [financialjuice] Sen. Alsobrooks questions Nvidia's Huang on reporting sales to Singapore. $NVDA
+- 12/04 02:39 [financialjuice] Rubio told NATO officials Russia isn't serious about peace in Ukraine - WSJ
+- 12/04 02:41 [financialjuice] Nvidia's Huang: Very important that all of America wins the AI race. $NVDA
+- 12/04 02:42 [financialjuice] Nvidia's Huang agrees the US is in a modernized arms race with China. $NVDA
+- 12/04 02:43 [financialjuice] Nvidia: New Nvidia RTX Spark compact desktops from Asus, Dell and MSI are available today. $NVDA $DELL
+- 12/04 02:44 [financialjuice] US Senator Gallego: Drafted a subpoena for Lutnick and going to take a vote soon. $NVDA
+- 12/04 02:47 [financialjuice] Nvidia's Huang: Unsure if I still have a US security clearance. $NVDA
+- 12/04 02:50 [financialjuice] Nvidia's Huang: I will take the company to new heights. $NVDA
+- 12/04 02:52 [financialjuice] Nvidia's Huang: Will comply if the US wants to set new policy. $NVDA
+- 12/04 02:56 [financialjuice] Nvidia's Huang: Have great confidence Nvidia chips are not being diverted. $NVDA
+- 12/04 02:56 [financialjuice] Nvidia's Huang: We don't sell to customers who divert, or would divert. $NVDA
+- 12/04 02:58 [financialjuice] Senate Democratic Leader Schumer: Today just a start for Jensen Huang. $NVDA
+- 12/04 03:01 [financialjuice] Nvidia's Huang: Alice asked about employment after our relationship. $NVDA
+- 12/04 03:01 [financialjuice] Nvidia's Huang: Last time I saw Alice Huang she had resigned from Megaspeed and was thinking about what else to do
+- 12/04 03:02 [financialjuice] Nvidia's CEO Huang: Alice thought the Nvidia China position needed enhancement.
+- 12/04 03:03 [financialjuice] Nvidia's Huang: Do not recall being questioned by DOJ, FBI or Homeland Security about chip smuggling.
+- 12/04 03:04 [financialjuice] Nvidia's Huang: We're in communications with the DOJ and SEC. $NVDA
+- 12/04 03:06 [financialjuice] Nvidia's Huang: We're part of, supporting and doing probes on smuggling. $NVDA
+- 12/04 03:08 [financialjuice] US Sen. Tillis calls up a request to subpoena US Commerce Secretary Lutnick.
+- 12/04 03:12 [financialjuice] Senate Banking Committee votes to authorize subpoena of Commerce Secretary Lutnick if he does not appear for December 17th hearing on Nvidia.
+- 12/04 03:13 [financialjuice] Nvidia's CEO Huang's hearing with the Senate Banking Panel ends. $NVDA
+- 12/04 03:19 [financialjuice] Trump continues to support Huang - NYT. $NVDA
+- 12/04 03:20 [financialjuice] Trump: Senators should do what they need to on Huang - NYT. $NVDA
+- 12/04 03:25 [financialjuice] YouTube will pay $415 million over a five-year deal starting in 2029 for exclusive worldwide rights to the Oscars - WSJ. $GOOGL
+- 12/04 03:25 [financialjuice] Democratic Senators call for NVIDIA’s internal investigation. $NVDA
+- 12/04 03:49 [financialjuice] IBM CEO urges immediate action on post-quantum security.
+- 12/04 04:05 [financialjuice] Treasury receives $25.653b of offers for buyback, accepts $12.5b. Accepts 22 of 39 eligible issues in debt buyback. Debt buyback targets coupons maturing in 2027 - 2028
+- 12/04 04:05 [financialjuice] WATCH LIVE: Trump Speaks At Interior Department 2:15 PM ET
+- 12/04 04:13 [financialjuice] YouTube TV’s base plan price increasing by $7 - TechCrunch. $GOOGL
+- 12/04 04:15 [financialjuice] YouTube TV raises base plan to $89.99/mo from $82.99 - TechCrunch. $GOOGL
+- 12/04 04:26 [financialjuice] Fitch Ratings: European leveraged finance faces higher rates, wider credit dispersion
+- 12/04 04:30 [financialjuice] Waymo in talks for about $140 bln value in tender offer
+- 12/04 04:31 [financialjuice] NYMEX WTI crude futures settle at $84.36 a barrel, down $2.63, 3.02%
+- 12/04 04:31 [financialjuice] NYMEX Nat Gas Jan. futures settle at $3.6590/MMBtu
+- 12/04 04:32 [financialjuice] NYMEX diesel Jan. futures settle at $3.5901 a gallon
+- 12/04 04:32 [financialjuice] NYMEX Gasoline Jan. futures settle at $2.5128 a gallon
+- 12/04 04:35 [financialjuice] Tesla and SpaceX aiming to announce merger by Christmas - CNBC. $TSLA $SPCX
+- 12/04 04:45 [financialjuice] Brent crude futures settle at $92.94/bbl, down $2.39, 2.51%
+- 12/04 04:57 [financialjuice] Trump: Warsh called this morning.
+- 12/04 04:58 [financialjuice] Trump: Warsh told me high job numbers projected
+- 12/04 05:05 [financialjuice] RBA to hold cash rate at 4.85% on December 8th, all 35 economists say - Poll
+- 12/04 05:06 [financialjuice] Poll: RBA Cash Rate to remain at 4.85% through mid-2027, cut expected in Q3 2027, and another in Q4 (vs. only one cut in 2027 in previous survey)
+- 12/04 05:06 [financialjuice] Poll: Australia housing market downturn expected to last six to 12 months or longer. Prices forecast to fall 11%-14.5% peak to trough (vs. 6.0%-7.0% in September survey)
+- 12/04 05:06 [financialjuice] Poll: Australia home prices forecast to fall 7.0% in 2026 and 3.0% in 2027 (vs 3.5% decline, 0.6% rise in September survey)
+- 12/04 05:07 [financialjuice] Trump signs Permitting bill to hasten energy project approvals.
+- 12/04 05:09 [financialjuice] OpenAI, Anthropic disclosures triggered US encryption warning - FT. $ANT
+- 12/04 05:10 [financialjuice] OpenAI and Anthropic collaborated with US on response - FT. $ANT
+- 12/04 05:11 [financialjuice] Trump event in Washington ends
+- 12/04 05:11 [financialjuice] OpenAI and Anthropic findings findings did not compromise RSA-2048 encryption - FT
+- 12/04 05:12 [financialjuice] Money-market fund assets hit record $8,076 trillion at ICI.
+- 12/04 05:17 [financialjuice] Nvidia: Company created 'fleet intelligence' technology to verify identity and location of chips. $NVDA
+- 12/04 05:17 [financialjuice] Nvidia: Established global intelligence organization monitoring global supply chain. $NVDA
+- 12/04 05:19 [financialjuice] SEC warns of overreliance risk on AI in financial reporting.
+- 12/04 05:20 [financialjuice] USTR Greer: Trade deals now include sections on enforcement
+- 12/04 05:21 [financialjuice] USTR Greer: US trade deals require cooperation on export controls.
+- 12/04 05:22 [financialjuice] USTR Greer: Backs Commerce Dept move to close chip loophole
+- 12/04 05:23 [financialjuice] Friday FX Options Expiries
+- 12/04 05:24 [financialjuice] USTR Greer: US maintains tariff leverage ahead of G-20 meeting
+- 12/04 05:25 [financialjuice] USTR Greer disputes premise that tariffs are raising consumer prices
+- 12/04 05:50 [financialjuice] ❗ MOC IMBALANCE S&P 500: 1087.3 MLN NASDAQ 100: -159.1 MLN DOW 30: 463.2 MLN MAG 7: 91.8 MLN $MACRO
+- 12/04 06:02 [financialjuice] Tesla's 2026 annual shareholder meeting begins. $TSLA
+- 12/04 06:09 [financialjuice] Tesla Chair: Musk and Co will not address questions on SpaceX merger talks at annual meeting. $TSLA $SPCX
+- 12/04 06:15 [financialjuice] Tesla shareholders vote in favor of stock awards for Musk as part of 2025 executive compensation plan. $TSLA
+- 12/04 06:18 [financialjuice] Senator Gallego asks US regulators about rogue AI risk to bank accounts
+- 12/04 06:18 [financialjuice] Canada's PM Carney: Will take as much time as necessary on US deal
+- 12/04 06:26 [financialjuice] Canada's PM Carney: Any investment by a Chinese automaker in Canada would have to have substantial Canadian value-added content, above 50%
+- 12/04 06:28 [financialjuice] Canada's PM Carney: Any Chinese automaker seeking to operate in Canada would have to follow high labor standards.
+- 12/04 06:37 [financialjuice] Tesla CEO Elon Musk: Will probably get approval for FSD in EU, China this month. $TSLA
+- 12/04 06:40 [financialjuice] DOJ issues guidance for corporate compliance with AI
+- 12/04 06:42 [financialjuice] DOJ: Will not act as a general regulator of AI
+- 12/04 06:57 [financialjuice] US Envoy Witkoff: Had productive meeting with European national security advisers.
+- 12/04 07:33 [financialjuice] Nvidia offering one-time stock awards to some employees after market slump
+- 12/04 07:33 [financialjuice] Tesla 2026 annual shareholder meeting concludes
+- 12/04 07:57 [financialjuice] Venezuela central bank chief: country to meet IMF Article IV obligations by mid-2027
+- 12/04 08:00 [financialjuice] Meta declares quarterly cash dividend of $0.525 a share payable Dec. 22, 2026
+- 12/04 09:11 [financialjuice] Saudi-led coalition: intercepted cruise missile launched by Houthis toward Riyadh province
+- 12/04 09:17 [financialjuice] China PBOC likely to set yuan mid-point at 6.6575 per dollar: estimate
+- 12/04 09:35 [financialjuice] US standards body: organizations should “aggressively accelerate” shift toward advanced encryption
+- 12/04 09:45 [financialjuice] Japan finance minister Katayama: will focus on boosting appeal of Japan government bonds for retail investors
+- 12/04 10:02 [financialjuice] Nasdaq: Anthropic, pbc to enter Nasdaq-100 index effective December 21, 2026
+- 12/04 10:18 [financialjuice] China sets yuan midpoint at strongest level since July 2022, PBOC says
+- 12/04 10:22 [financialjuice] China cbank injects 223 billion yuan via overnight reverse repos at 1.25%: statement
+- 12/04 10:46 [financialjuice] White House: officials met with signatories of White House agreement on superintelligence
+- 12/04 10:48 [financialjuice] White House: signatories pledge independent board committee to meet by January 31, 2027
+- 12/04 10:53 [financialjuice] White House: Si force and signatories reaffirm government view that recent US company findings don’t pose immediate widespread cryptography threat
+- 12/04 10:55 [financialjuice] ACCC: Ausnew admitted breaching Australian consumer law in website and Google ads statements
+- 12/04 11:31 [financialjuice] Venezuela opposition leader Gonzalez returns to country
+- 12/04 12:39 [financialjuice] China finance ministry offers 1-year bonds at 1.1386% yield: traders
+- 12/04 13:03 [financialjuice] Anthropic data centre partner Terawulf plans $5 billion bond sale to develop Kentucky facility - FT
+- 12/04 13:30 [financialjuice] India central bank chief starts monetary policy speech
+- 12/04 13:31 [financialjuice] RBI chief: Indian economy remains resilient
+- 12/04 13:31 [financialjuice] Looking back: can take satisfaction that economy has stayed resilient
+- 12/04 13:31 [financialjuice] RBI chief: looking back, can take pride in economy's resilience
+- 12/04 13:31 [financialjuice] RBI chief: growth stays strong, external sector improving
+- 12/04 13:31 [financialjuice] RBI chief: external sector signals improvement
+- 12/04 13:32 [financialjuice] RBI chief: inflation pressures, mounting inflation risks have triggered monetary tightening in several economies
+- 12/04 13:32 [financialjuice] RBI chief: global financial market sentiment unstable
+- 12/04 13:33 [financialjuice] RBI chief: MPC raises key repo rate
+- 12/04 13:33 [financialjuice] RBI chief: MPC raises key repo rate by 50 basis points
+- 12/04 13:33 [financialjuice] India repo rate stays at 6.00%, RBI chief says
+- 12/04 13:33 [financialjuice] RBI chief: standing deposit facility rate raised to 5.75%
+- 12/04 13:33 [financialjuice] RBI chief: standing deposit facility rate stays at 5.75%
+- 12/04 13:33 [financialjuice] RBI chief: marginal standing facility rate, bank rate revised to 6.25%
+- 12/04 13:33 [financialjuice] RBI chief: MPC maintains policy stance with measured tightening
+- 12/04 13:34 [financialjuice] RBI chief: Marginal standing facility rate at 6.25%
+- 12/04 13:34 [financialjuice] RBI Chief: MPC notes global environment stays challenging
+- 12/04 13:34 [financialjuice] standing deposit facility rate at 5.75%
+- 12/04 13:34 [financialjuice] Standing deposit facility rate raised to 5.75%
+- 12/04 13:34 [financialjuice] marginal standing facility rate, bank rate revised to 6.25%
+- 12/04 13:34 [financialjuice] RBI chief: Domestic growth, inflation dynamic shifts somewhat since last policy
+- 12/04 13:35 [financialjuice] RBI chief: MPC notes domestic growth, inflation dynamics have shifted since last policy
+- 12/04 13:35 [financialjuice] RBI chief: inflationary pressures becoming more widespread
+- 12/04 13:35 [financialjuice] MPC keeps policy stance at measured tightening
+- 12/04 13:35 [financialjuice] RBI chief: Core inflation has steadily increased
+- 12/04 13:35 [financialjuice] RBI chief: Core inflation has increased steadily
+- 12/04 13:35 [financialjuice] marginal standing facility rate at 6.25%
+- 12/04 13:35 [financialjuice] RBI chief: headline inflation outlook raised
+- 12/04 13:35 [financialjuice] Inflationary pressures growing increasingly widespread
+- 12/04 13:35 [financialjuice] Ipc: domestic growth, inflation dynamic changed somewhat since last policy
+- 12/04 13:35 [financialjuice] RBI chief: headline inflation likely to stay above or near 6% over next three quarters
+- 12/04 13:35 [financialjuice] RBI chief: Inflation to ease from Q4 FY27
+- 12/04 13:36 [financialjuice] MPC noted global outlook remains difficult
+- 12/04 13:36 [financialjuice] domestic growth inflation trend shifted somewhat since last policy
+- 12/04 13:36 [financialjuice] RBI chief: core inflation to remain near current level
+- 12/04 13:36 [financialjuice] RBI chief: higher inflation expectations, prolonged El Nino, strong economic activity pose upside risks to inflation
+- 12/04 13:36 [financialjuice] RBI chief: elevated inflation expectations, El Nino conditions, strong economic activity present upside risks to inflation outlook
+- 12/04 13:36 [financialjuice] RBI chief: outlook for GDP expansion is stronger
+- 12/04 13:36 [financialjuice] Headline inflation to stay above or near 6% over next three quarters
+- 12/04 13:36 [financialjuice] RBI chief: FY27 real GDP expansion projected at 7.5% (prior 7.1%)
+- 12/04 13:36 [financialjuice] RBI chief: GDP growth upgraded to 7.5% for FY27
+- 12/04 13:36 [financialjuice] RBI chief: MPC must take decisive action
+- 12/04 13:37 [financialjuice] Rbi chief: extent and length of tightening unknown at this juncture
+- 12/04 13:37 [financialjuice] RBI chief: MPC noted that extent and length of tightening unclear at this juncture
+- 12/04 13:37 [financialjuice] RBI chief: domestic economic activity stays robust
+- 12/04 13:37 [financialjuice] RBI chief: headline inflation to stay near or above 6% for next three quarters
+- 12/04 13:38 [financialjuice] RBI chief: private spending stays resilient despite rising inflation
+- 12/04 13:38 [financialjuice] RBI chief: private sector investment cycle continues recovery path
+- 12/04 13:38 [financialjuice] RBI chief: high-frequency indicators point to broadly resilient economic activity
+- 12/04 13:39 [financialjuice] RBI chief: reduced reservoir levels, strong El Nino to pressure rural demand
+- 12/04 13:39 [financialjuice] RBI chief: robust non-farm activity may partly cushion some impact
+- 12/04 13:40 [financialjuice] Private sector investment cycle continued on recovery trajectory
+- 12/04 13:40 [financialjuice] Rbi chief: inflationary pressures may curb private consumption
+- 12/04 13:40 [financialjuice] High-frequency indicators suggest economic activity broadly steady
+- 12/04 13:40 [financialjuice] RBI chief: services exports to remain steady, merchandise exports to gain from trade partnerships
+- 12/04 13:40 [financialjuice] Despite rising inflation, private spending stays resilient
+- 12/04 13:40 [financialjuice] Lower reservoir levels, strong El Niño conditions to pressure rural demand
+- 12/04 13:40 [financialjuice] MPC noted quantum, duration of tightening uncertain at this juncture
+- 12/04 13:40 [financialjuice] RBI chief: geopolitical tensions, volatile oil prices present downside risks to near-term growth outlook
+- 12/04 13:41 [financialjuice] Resilient non-farm activity could partly counterbalance some effects
+- 12/04 13:41 [financialjuice] FY27 real GDP expansion projected at 7.5% (previously 6.9%)
+- 12/04 13:41 [financialjuice] RBI chief: Q3 FY27 real GDP growth estimated at 7.5%, up from 6.9% previously
+- 12/04 13:41 [financialjuice] High-frequency indicators point to broadly resilient economic activity
+- 12/04 13:41 [financialjuice] inflationary pressures may dampen private consumption
+- 12/04 13:41 [financialjuice] RBI chief: rise in inflation fueled by food prices, but core inflation also climbs
+- 12/04 13:41 [financialjuice] RBI chief: private sector capital expenditure cycle continues recovery path
+- 12/04 13:42 [financialjuice] RBI chief: broad-based rise in food inflation
+- 12/04 13:42 [financialjuice] Lower reservoir levels, strong El Nino to pressure rural demand
+- 12/04 13:42 [financialjuice] RBI chief: ongoing El Nino conditions persistently affect farm sector
+- 12/04 13:42 [financialjuice] RBI chief: real GDP expansion for Q1 and Q2 projected at 7.2% and 7.3%, respectively
+- 12/04 13:42 [financialjuice] RBI chief: FY27 CPI inflation outlook rises to 5.3% from 5.2%
+- 12/04 13:42 [financialjuice] FY27 CPI inflation forecast at 6.3%, up from 6.0% previously
+- 12/04 13:43 [financialjuice] RBI chief: Q3 FY27 CPI inflation forecast 6.3%, up from 6.0%
+- 12/04 13:43 [financialjuice] inflation rise driven by food prices, core inflation also climbs
+- 12/04 13:43 [financialjuice] RBI chief: core inflation forecasted at 4.3% for FY27
+- 12/04 13:43 [financialjuice] RBI chief: external sector holds steady
+- 12/04 13:43 [financialjuice] FY27 CPI inflation outlook revised to 5.3% from 5.2%
+- 12/04 13:46 [financialjuice] RBI chief: forex reserves stay sufficient
+- 12/04 13:46 [financialjuice] RBI chief: balance of payments forecast to post strong surplus this fiscal year
+- 12/04 13:46 [financialjuice] RBI chief: balance of payments to post robust surplus in FY27
+- 12/04 13:46 [financialjuice] Q2 CPI inflation estimated at 5.3%
+- 12/04 13:46 [financialjuice] Rbi chief: exchange rate shifts can absorb or amplify shocks
+- 12/04 13:47 [financialjuice] RBI chief: exchange rate shifts can cushion or amplify macroeconomic shocks
+- 12/04 13:47 [financialjuice] Moderation in crude prices, India-US trade deal finalization to support current account
+- 12/04 13:47 [financialjuice] RBI chief: exchange rates show interaction of fundamentals, financial elements
+- 12/04 13:47 [financialjuice] Moderation in global crude prices, finalizing India-US trade deal: positive for CAD
+- 12/04 13:47 [financialjuice] RBI chief: financial factors can frequently make exchange rate a source of instability
+- 12/04 13:47 [financialjuice] RBI chief: committed to ensuring orderly adjustment in exchange rate
+- 12/04 13:48 [financialjuice] Balance of payments expected to post solid surplus this fiscal year
+- 12/04 13:48 [financialjuice] RBI chief: tighter liquidity keeps WACR in upper half of policy range
+- 12/04 13:49 [financialjuice] Financial factors often make exchange rate a source of instability
+- 12/04 13:49 [financialjuice] Change rates reflect interaction of fundamentals, financial factors
+- 12/04 13:49 [financialjuice] Balance of payments to show robust surplus in fy27
+- 12/04 13:49 [financialjuice] RBI chief: will maintain ample liquidity for banking system
+- 12/04 13:51 [financialjuice] RBI chief: to launch single entry point for new foreign portfolio investments in corporate debt securities
+- 12/04 13:51 [financialjuice] RBI chief: allowing NRIs, OCIs to invest in all corporate debt securities eligible for FPIs without investment limit
+- 12/04 13:52 [financialjuice] RBI chief: starting in the new year, to make foreign direct investment records accessible electronically
+- 12/04 13:52 [financialjuice] RBI chief proposes allowing banks to raise funds via general purpose bonds in India
+- 12/04 13:52 [financialjuice] RBI chief proposes letting banks raise funds through general purpose bonds
+- 12/04 13:52 [financialjuice] RBI chief: Indian economy shows resilience
+- 12/04 13:52 [financialjuice] Despite uncertain environment, Indian economy resilient, set for strong growth
+- 12/04 13:52 [financialjuice] RBI chief: inflation outlook requires vigilance
+- 12/04 13:52 [financialjuice] RBI chief: despite uncertain environment, Indian economy resilient and set to achieve strong growth
+- 12/04 13:53 [financialjuice] RBI chief concludes monetary policy statement
+- 12/04 13:53 [financialjuice] RBI chief: committed to maintaining price stability mandate
+- 12/04 13:56 [financialjuice] RBI chief: Nagesh Kumar, Saugata Bhattacharya, Shri Indranil Bhattacharyya, Poonam Gupta and Sanjay Malhotra favored calibrated tightening stance
+- 12/04 13:56 [financialjuice] RBI chief: Ram Singh maintains neutral policy stance
+- 12/04 13:56 [financialjuice] Russia strikes cargo ship carrying military gear in Black Sea: Russian defense ministry
+- 12/04 13:56 [financialjuice] RBI chief: 5 of 6 MPC members back repo rate move
+- 12/04 13:58 [financialjuice] RBI: Nagesh Kumar voted to increase repo rate by 25 basis points
+- 12/04 16:20 [financialjuice] Outlook 2027: Barclays forecasts US real GDP growth to slow from 2.7% on a Q4/Q4 basis in 2026 to 2.0% in 2027 and 1.8% in 2028
+- 12/04 16:45 [financialjuice] FRENCH INDUSTRIAL PRODUCTION MOM ACTUAL 1.7% (FORECAST 0.4%, PREVIOUS -0.5%) $MACRO
+- 12/04 16:54 [financialjuice] Deutsche Bank cuts ASML target price to €1750 from €2150 $ASML
+- 12/04 17:01 [financialjuice] Currency Strength Chart: Strongest: USD, JPY, CHF, CAD, EUR, GBP, NZD, AUD - Weakest
