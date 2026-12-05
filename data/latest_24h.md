@@ -7,92 +7,23 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近24時間
-生成: 2026-12-05 02:51 JST／対象: 12/04 02:51 〜 12/05 02:51 JST（時刻はすべて日本時間）
+生成: 2026-12-05 09:15 JST／対象: 12/04 09:15 〜 12/05 09:15 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 311 | 12/04 02:52 | 12/05 02:50 | ⚠ 142分（13:58→16:20） |
+| financialjuice | 319 | 12/04 09:17 | 12/05 08:41 | ⚠ 142分（13:58→16:20） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 311 行（統合前 315 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 319 行（統合前 325 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/04 02:52 [financialjuice] Nvidia's Huang: Will comply if the US wants to set new policy. $NVDA
-- 12/04 02:56 [financialjuice] Nvidia's Huang: Have great confidence Nvidia chips are not being diverted. $NVDA
-- 12/04 02:56 [financialjuice] Nvidia's Huang: We don't sell to customers who divert, or would divert. $NVDA
-- 12/04 02:58 [financialjuice] Senate Democratic Leader Schumer: Today just a start for Jensen Huang. $NVDA
-- 12/04 03:01 [financialjuice] Nvidia's Huang: Alice asked about employment after our relationship. $NVDA
-- 12/04 03:01 [financialjuice] Nvidia's Huang: Last time I saw Alice Huang she had resigned from Megaspeed and was thinking about what else to do
-- 12/04 03:02 [financialjuice] Nvidia's CEO Huang: Alice thought the Nvidia China position needed enhancement.
-- 12/04 03:03 [financialjuice] Nvidia's Huang: Do not recall being questioned by DOJ, FBI or Homeland Security about chip smuggling.
-- 12/04 03:04 [financialjuice] Nvidia's Huang: We're in communications with the DOJ and SEC. $NVDA
-- 12/04 03:06 [financialjuice] Nvidia's Huang: We're part of, supporting and doing probes on smuggling. $NVDA
-- 12/04 03:08 [financialjuice] Trump: Investigation of Nvidia and its leadership should be strong. $NVDA
-- 12/04 03:08 [financialjuice] US Sen. Tillis calls up a request to subpoena US Commerce Secretary Lutnick.
-- 12/04 03:12 [financialjuice] Senate Banking Committee votes to authorize subpoena of Commerce Secretary Lutnick if he does not appear for December 17th hearing on Nvidia.
-- 12/04 03:13 [financialjuice] Nvidia's CEO Huang's hearing with the Senate Banking Panel ends. $NVDA
-- 12/04 03:19 [financialjuice] Trump continues to support Huang - NYT. $NVDA
-- 12/04 03:20 [financialjuice] Trump: Senators should do what they need to on Huang - NYT. $NVDA
-- 12/04 03:25 [financialjuice] YouTube will pay $415 million over a five-year deal starting in 2029 for exclusive worldwide rights to the Oscars - WSJ. $GOOGL
-- 12/04 03:25 [financialjuice] Democratic Senators call for NVIDIA’s internal investigation. $NVDA
-- 12/04 03:49 [financialjuice] IBM CEO urges immediate action on post-quantum security.
-- 12/04 04:05 [financialjuice] Treasury receives $25.653b of offers for buyback, accepts $12.5b. Accepts 22 of 39 eligible issues in debt buyback. Debt buyback targets coupons maturing in 2027 - 2028
-- 12/04 04:05 [financialjuice] WATCH LIVE: Trump Speaks At Interior Department 2:15 PM ET
-- 12/04 04:13 [financialjuice] YouTube TV’s base plan price increasing by $7 - TechCrunch. $GOOGL
-- 12/04 04:15 [financialjuice] YouTube TV raises base plan to $89.99/mo from $82.99 - TechCrunch. $GOOGL
-- 12/04 04:26 [financialjuice] Fitch Ratings: European leveraged finance faces higher rates, wider credit dispersion
-- 12/04 04:30 [financialjuice] Waymo in talks for about $140 bln value in tender offer
-- 12/04 04:31 [financialjuice] NYMEX WTI crude futures settle at $84.36 a barrel, down $2.63, 3.02%
-- 12/04 04:31 [financialjuice] NYMEX Nat Gas Jan. futures settle at $3.6590/MMBtu
-- 12/04 04:32 [financialjuice] NYMEX diesel Jan. futures settle at $3.5901 a gallon
-- 12/04 04:32 [financialjuice] NYMEX Gasoline Jan. futures settle at $2.5128 a gallon
-- 12/04 04:35 [financialjuice] Tesla and SpaceX aiming to announce merger by Christmas - CNBC. $TSLA $SPCX
-- 12/04 04:45 [financialjuice] Brent crude futures settle at $92.94/bbl, down $2.39, 2.51%
-- 12/04 04:57 [financialjuice] Trump: Warsh called this morning.
-- 12/04 04:58 [financialjuice] Trump: Warsh told me high job numbers projected
-- 12/04 05:05 [financialjuice] RBA to hold cash rate at 4.85% on December 8th, all 35 economists say - Poll
-- 12/04 05:06 [financialjuice] Poll: RBA Cash Rate to remain at 4.85% through mid-2027, cut expected in Q3 2027, and another in Q4 (vs. only one cut in 2027 in previous survey)
-- 12/04 05:06 [financialjuice] Poll: Australia housing market downturn expected to last six to 12 months or longer. Prices forecast to fall 11%-14.5% peak to trough (vs. 6.0%-7.0% in September survey)
-- 12/04 05:06 [financialjuice] Poll: Australia home prices forecast to fall 7.0% in 2026 and 3.0% in 2027 (vs 3.5% decline, 0.6% rise in September survey)
-- 12/04 05:07 [financialjuice] Trump signs Permitting bill to hasten energy project approvals.
-- 12/04 05:09 [financialjuice] OpenAI, Anthropic disclosures triggered US encryption warning - FT. $ANT
-- 12/04 05:10 [financialjuice] OpenAI and Anthropic collaborated with US on response - FT. $ANT
-- 12/04 05:11 [financialjuice] Trump event in Washington ends
-- 12/04 05:11 [financialjuice] OpenAI and Anthropic findings findings did not compromise RSA-2048 encryption - FT
-- 12/04 05:12 [financialjuice] Money-market fund assets hit record $8,076 trillion at ICI.
-- 12/04 05:17 [financialjuice] Nvidia: Company created 'fleet intelligence' technology to verify identity and location of chips. $NVDA
-- 12/04 05:17 [financialjuice] Nvidia: Established global intelligence organization monitoring global supply chain. $NVDA
-- 12/04 05:19 [financialjuice] SEC warns of overreliance risk on AI in financial reporting.
-- 12/04 05:20 [financialjuice] USTR Greer: Trade deals now include sections on enforcement
-- 12/04 05:21 [financialjuice] USTR Greer: US trade deals require cooperation on export controls.
-- 12/04 05:22 [financialjuice] USTR Greer: Backs Commerce Dept move to close chip loophole
-- 12/04 05:23 [financialjuice] Friday FX Options Expiries
-- 12/04 05:24 [financialjuice] USTR Greer: US maintains tariff leverage ahead of G-20 meeting
-- 12/04 05:25 [financialjuice] USTR Greer disputes premise that tariffs are raising consumer prices
-- 12/04 05:50 [financialjuice] ❗ MOC IMBALANCE S&P 500: 1087.3 MLN NASDAQ 100: -159.1 MLN DOW 30: 463.2 MLN MAG 7: 91.8 MLN $MACRO
-- 12/04 06:02 [financialjuice] Tesla's 2026 annual shareholder meeting begins. $TSLA
-- 12/04 06:09 [financialjuice] Tesla Chair: Musk and Co will not address questions on SpaceX merger talks at annual meeting. $TSLA $SPCX
-- 12/04 06:15 [financialjuice] Tesla shareholders vote in favor of stock awards for Musk as part of 2025 executive compensation plan. $TSLA
-- 12/04 06:18 [financialjuice] Senator Gallego asks US regulators about rogue AI risk to bank accounts
-- 12/04 06:18 [financialjuice] Canada's PM Carney: Will take as much time as necessary on US deal
-- 12/04 06:26 [financialjuice] Canada's PM Carney: Any investment by a Chinese automaker in Canada would have to have substantial Canadian value-added content, above 50%
-- 12/04 06:28 [financialjuice] Canada's PM Carney: Any Chinese automaker seeking to operate in Canada would have to follow high labor standards.
-- 12/04 06:37 [financialjuice] Tesla CEO Elon Musk: Will probably get approval for FSD in EU, China this month. $TSLA
-- 12/04 06:40 [financialjuice] DOJ issues guidance for corporate compliance with AI
-- 12/04 06:42 [financialjuice] DOJ: Will not act as a general regulator of AI
-- 12/04 06:57 [financialjuice] US Envoy Witkoff: Had productive meeting with European national security advisers.
-- 12/04 07:33 [financialjuice] Nvidia offering one-time stock awards to some employees after market slump
-- 12/04 07:33 [financialjuice] Tesla 2026 annual shareholder meeting concludes
-- 12/04 07:57 [financialjuice] Venezuela central bank chief: country to meet IMF Article IV obligations by mid-2027
-- 12/04 08:00 [financialjuice] Meta declares quarterly cash dividend of $0.525 a share payable Dec. 22, 2026
-- 12/04 09:11 [financialjuice] Saudi-led coalition: intercepted cruise missile launched by Houthis toward Riyadh province
 - 12/04 09:17 [financialjuice] China PBOC likely to set yuan mid-point at 6.6575 per dollar: estimate
 - 12/04 09:35 [financialjuice] US standards body: organizations should “aggressively accelerate” shift toward advanced encryption
 - 12/04 09:45 [financialjuice] Japan finance minister Katayama: will focus on boosting appeal of Japan government bonds for retail investors
@@ -335,3 +266,80 @@
 - 12/05 02:27 [financialjuice] Sen. Cantwell requests joint panel hearing with Lutnick on Dec. 17
 - 12/05 02:48 [financialjuice] Nvidia's CEO Huang's security clearance was revoked after he resigned - NYT $NVDA
 - 12/05 02:50 [financialjuice] NYT cites Dept of Energy official on Huang clearance revocation. $NVDA
+- 12/05 02:56 [financialjuice] Iran’s Foreign Minister Araghchi will travel to Qatar tonight (Friday) to participate in the 24th session of the Doha Forum - ISNA
+- 12/05 02:59 [financialjuice] Anthropic and OpenAI face formal EU probes over AI agent escapes. $ANT
+- 12/05 03:01 [financialjuice] US BAKER HUGHES TOTAL RIG COUNT ACTUAL 607 (FORECAST -, PREVIOUS 607) $MACRO
+- 12/05 03:01 [financialjuice] US BAKER HUGHES OIL RIG COUNT ACTUAL 470 (FORECAST -, PREVIOUS 470) $MACRO
+- 12/05 03:01 [financialjuice] Bitcoin slides below $50,000 on AI-driven encryption fears
+- 12/05 03:03 [financialjuice] US Military: CENTCOM forces struck another Iranian sea drone attempting to lay mines in the Strait of Hormuz, December 3rd
+- 12/05 03:18 [financialjuice] US Representative Meeks: Will call Huang and Teter back to testify in 2027 $NVDA
+- 12/05 03:18 [financialjuice] US Representative Meeks: Also wants Lutnick, Kessler or Rubio to testify
+- 12/05 03:20 [financialjuice] Apple's Cook, Broadcom's Tan, Qualcomm's Amon, AMD's Su attending trump event at TSMC Arizona facility -TSMC $AAPL $AMD $QCOM $AVGO
+- 12/05 03:26 [financialjuice] LIVE: Trump speaks at the inauguration of a new TSMC chip plant in Phoenix
+- 12/05 03:27 [financialjuice] Trump: TSMC coming with $265b investment into us - Truth Social
+- 12/05 03:31 [financialjuice] JD Vance meets Qatari, Emirati officials - Axios
+- 12/05 03:32 [financialjuice] JD Vance meets officials to coordinate Iran outreach - Axios
+- 12/05 04:03 [financialjuice] Week Ahead: Economic Indicators 7th - 11th December (US)
+- 12/05 04:09 [financialjuice] OpenAI tells staff to target revenue as ‘North Star’ before IPO
+- 12/05 04:23 [financialjuice] IRGC: Oil Tanker Involved in Illegal Oil Transfer Explodes in Eastern Stra Navyit of Hormuz - Fars News
+- 12/05 04:29 [financialjuice] US preparing initiative to support Lebanese government - Axios
+- 12/05 04:29 [financialjuice] The US preparing initiative to support Lebanese armed forces - Axios
+- 12/05 04:29 [financialjuice] Anthropic: Shared ideas on pacing frontier with OpenAI $ANT
+- 12/05 04:29 [financialjuice] Anthropic's Jared Kaplan: I agree with OpenAI's Pachocki that recursive self-improvement could lead to dangerous step change in capabilities progress
+- 12/05 04:30 [financialjuice] Anthropic's Jared Kaplan: AI can accelerate other areas of research and measures of loss would be a poor gate on other risks, such as misalignment
+- 12/05 04:31 [financialjuice] NYMEX WTI crude futures settle at $83.15 a barrel, down $1.21, 1.43%
+- 12/05 04:31 [financialjuice] NYMEX gasoline Jan. futures settle at $2.4644 a gallon
+- 12/05 04:31 [financialjuice] NYMEX diesel Jan. futures settle at $3.4600 a gallon
+- 12/05 04:32 [financialjuice] NYMEX Nat Gas Jan. futures settle at $3.5840/MMBTU
+- 12/05 04:47 [financialjuice] Brent crude futures settle at $91.63/bbl, down $1.31, 1.41%
+- 12/05 05:01 [financialjuice] Anthropic and OpenAI systems vulnerable to Chinese state hackers - FT $ANT
+- 12/05 05:02 [financialjuice] Trump: TSMC investment now $365b
+- 12/05 05:11 [financialjuice] Trump: Have to be careful super intelligence not 'too' super
+- 12/05 05:16 [financialjuice] Qatar's Emir and Trump discussed regional de-escalation, maritime security and Gaza in phone call - Emiri Diwan
+- 12/05 05:23 [financialjuice] Friday FX Options Expiries
+- 12/05 05:24 [financialjuice] ❗ China likely responsible for recent US government hacks - NYT
+- 12/05 05:24 [financialjuice] China said to have hacked several US agencies - NYT
+- 12/05 05:25 [financialjuice] Hacks impacted sensitive networks used by CIA and FBI - NYT
+- 12/05 05:29 [financialjuice] Trump ends remarks at TSMC event
+- 12/05 05:32 [financialjuice] CFTC Positions in the Week Ended December 1, 2026
+- 12/05 05:33 [financialjuice] UKMTO received report of incident 9nm east of Fujairah, UAE
+- 12/05 05:36 [financialjuice] UKMTO: Reclassified as attack as fire started by projectile
+- 12/05 05:41 [financialjuice] WH Sr. Adviser Hassett: Think the Fed will raise rates, but they shouldn't
+- 12/05 05:42 [financialjuice] WH Sr. Adviser Hassett asked on AI market: Companies are making a lot of money
+- 12/05 05:42 [financialjuice] WH Sr. Adviser Hassett: There is huge momentum on AI
+- 12/05 05:45 [financialjuice] National Economic Council's Hassett ends remarks on Fox News
+- 12/05 05:51 [financialjuice] ❗ MOC IMBALANCE S&P 500: 2950.9 MLN NASDAQ 100: 2572.4 MLN DOW 30: 790.7 MLN MAG 7: 779.4 MLN $MACRO
+- 12/05 05:58 [financialjuice] Exxon Mobil executives inspected key heavy oil project in Venezuela in which China's CNPC has a stake - sources $XOM
+- 12/05 06:06 [financialjuice] Huang closed-door interview transcript released - Fox News $NVDA
+- 12/05 06:07 [financialjuice] Samsung is said to near $15b Modexus deal in data center push
+- 12/05 06:20 [financialjuice] SpaceX: Apollo affiliate to purchase equipment for up to $51.30 bln; rent attributable to financed cost expected to total $43.60 bln, initial rent payment totals $7.70 bln if all equipment bought - SEC Filing - $SPCX
+- 12/05 06:26 [financialjuice] Full Huang House transcript not yet released - Person familiar. $NVDA
+- 12/05 06:29 [financialjuice] Stocks Slide as Technology Concerns and Weak US Payrolls Data Weigh on Sentiment – US Market Wrap
+- 12/05 06:35 [financialjuice] Representative Mast: You will read Huang wants to sell Blackwell to China $NVDA
+- 12/05 06:35 [financialjuice] Representative Mast: We should be rooting for Nvidia $NVDA
+- 12/05 06:36 [financialjuice] Representative Mast adds the US has to hope Nvidia doesn't sell chips to China $NVDA
+- 12/05 06:37 [financialjuice] House Foreign Affairs Chair Rep. Mast ends remarks on Fox News
+- 12/05 06:46 [financialjuice] ❗ Nvidia delays 10-Q filing, cites material weaknesses in internal control over financial reporting $NVDA
+- 12/05 06:47 [financialjuice] Nvidia board probes CEO Huang over conflict of interest
+- 12/05 06:47 [financialjuice] Nvidia Corporation: Material weaknesses did not result in a misstatement of Nvidia's previously issued historical consolidated financial statements. $NVDA
+- 12/05 06:47 [financialjuice] Nvidia reviews Taiwan shipments for export rule compliance
+- 12/05 06:48 [financialjuice] Nvidia: Re-evaluating and reviewing its disclosures following recent hearings before u.s. congressional committees $NVDA
+- 12/05 06:48 [financialjuice] ❗ Nvidia: Files non-timely 10-Q with US SEC
+- 12/05 06:53 [financialjuice] Nvidia: Material weaknesses could result in material misstatement to co's financial statements not prevented/detected on timely basis $NVDA
+- 12/05 06:54 [financialjuice] Nvidia: Hotline reports on former executive not escalated
+- 12/05 06:56 [financialjuice] Nvidia: Former exec Puri part of board investigation $NVDA
+- 12/05 07:11 [financialjuice] Nvidia's Huang to testify before US House Intel panel on December 10: statement
+- 12/05 07:12 [financialjuice] Saudi civil defense issues warning over possible threat in Riyadh region
+- 12/05 07:15 [financialjuice] Nvidia: probe includes violations of company policies by Ajay K. Puri linked to relationship with ex-sales leader at Super Micro Computer
+- 12/05 07:18 [financialjuice] US lawmakers publish transcript of Nvidia CEO Jensen Huang's closed-door testimony from December 1
+- 12/05 07:19 [financialjuice] Saudi civil defense: danger has passed in Riyadh region
+- 12/05 07:23 [financialjuice] US lawmakers will soon release transcript of Nvidia CEO Jensen Huang's closed-door testimony on December 1, house panel on China
+- 12/05 07:23 [financialjuice] Life360 enters AWS private pricing addendum with Amazon Web Services: SEC filing
+- 12/05 07:36 [financialjuice] Saudi-led coalition: ballistic missile launched by Yemen's Houthis toward Riyadh region intercepted and destroyed
+- 12/05 07:59 [financialjuice] An F-16 jet fighter crashed near the Strait of Hormuz on Friday: pilot rescued by US drone boat - WSJ
+- 12/05 08:00 [financialjuice] US still working to determine cause of F-16 crash near Iran: WSJ
+- 12/05 08:19 [financialjuice] Cuban armed forces: light aircraft blatantly breached national airspace on Friday morning
+- 12/05 08:19 [financialjuice] Cuban armed forces: pilot failed to contact Havana air traffic control and hid identity
+- 12/05 08:19 [financialjuice] Cuban armed forces: incident happened simultaneously with authorized US cargo plane declaring in-flight emergency
+- 12/05 08:41 [financialjuice] Trump on F-16: pilot is okay
+- 12/05 08:41 [financialjuice] Trump on F-16: Uncertain if Hit or Technical Issue with Aircraft
