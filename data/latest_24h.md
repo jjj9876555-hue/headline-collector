@@ -7,132 +7,23 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近24時間
-生成: 2026-12-05 16:55 JST／対象: 12/04 16:55 〜 12/05 16:55 JST（時刻はすべて日本時間）
+生成: 2026-12-06 02:00 JST／対象: 12/05 02:00 〜 12/06 02:00 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 205 | 12/04 17:01 | 12/05 16:33 | ⚠ 141分（13:18→15:40） |
+| financialjuice | 167 | 12/05 02:02 | 12/06 00:36 | ⚠ 141分（13:18→15:40） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 205 行（統合前 210 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 167 行（統合前 170 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/04 17:01 [financialjuice] Currency Strength Chart: Strongest: USD, JPY, CHF, CAD, EUR, GBP, NZD, AUD - Weakest
-- 12/04 17:58 [financialjuice] Iran's IRGC claims 3 tankers hit mines since last night - Tasnim
-- 12/04 18:08 [financialjuice] Hungary’s Paks nuclear plant reactor 3 to reduce output by 50% on Saturday for unplanned maintenance: operator
-- 12/04 18:30 [financialjuice] UK CONSTRUCTION PMI ACTUAL 43 (FORECAST 44.3, PREVIOUS 43.6) $MACRO
-- 12/04 19:00 [financialjuice] EUROZONE RETAIL SALES MOM ACTUAL 0.4% (FORECAST 0.3%, PREVIOUS -0.7%) $MACRO
-- 12/04 19:00 [financialjuice] EUROZONE RETAIL SALES YOY ACTUAL 0.1% (FORECAST 0.3%, PREVIOUS 0.4%) $MACRO
-- 12/04 19:00 [financialjuice] OECD raises 2026 UK growth forecast to 1.6% from 1.1%
-- 12/04 19:01 [financialjuice] ITALIAN RETAIL SALES MOM ACTUAL -0.20% (FORECAST -, PREVIOUS 0.10%) $MACRO
-- 12/04 19:01 [financialjuice] OECD: Risks to global economy tilted to the downside
-- 12/04 19:01 [financialjuice] ITALIAN RETAIL SALES NSA YOY ACTUAL 0.90% (FORECAST -, PREVIOUS 1.60%) $MACRO
-- 12/04 19:01 [financialjuice] OECD forecasts China's GDP growth of 4.6% in 2026 (vs 4.5% in September), 4.3% in 2027 (vs 4.2%), 4.1% in 2028
-- 12/04 19:01 [financialjuice] OECD forecasts US GDP growth of 2.5% in 2026 (vs 2.2% in September), 2.4% in 2027 (vs 2.1%), 2.2% in 2028
-- 12/04 19:01 [financialjuice] OECD forecasts Japan's GDP growth of 0.9% in 2026 (vs 0.8% in September), 0.8% in 2027 (vs 0.7%), 0.7% in 2028
-- 12/04 19:02 [financialjuice] OECD forecasts UK growth of 1.6% in 2026 (vs 1.1% in September), 1.2% in 2027 (vs 1.0%), 1.3% in 2028
-- 12/04 19:02 [financialjuice] OECD forecasts Eurozone GDP growth of 1.0% in 2026 (unchanged vs September), 1.1% in 2027 (vs 1.0%), 1.3% in 2028
-- 12/04 20:26 [financialjuice] French transport minister: France to support approval of Tesla's self-driving technology at EU meeting December 15th $TSLA
-- 12/04 20:27 [financialjuice] Ukraine foreign minister: Russian companies have been forced to shut 20,000 oil wells this year
-- 12/04 21:04 [financialjuice] German interior minister Dobrindt: The threat situation in Germany is still high; we are not in a war, but there is a shadow front here
-- 12/04 21:33 [financialjuice] Morgan Stanley cuts US large-cap banks' industry view to in-line from attractive
-- 12/04 21:46 [financialjuice] Morgan Stanley cuts Citigroup target price to $154 from $164 $C
-- 12/04 21:48 [financialjuice] Iranian president Pezeshkian tells eco summit Iran insists on peaceful resolution of conflict to end war - State TV
-- 12/04 21:56 [financialjuice] UKMTO: Tanker experiencing fire in engine room, cause unconfirmed.
-- 12/04 21:59 [financialjuice] Secured Overnight Financing Rate 3.93% December 3 vs 3.99% December 2
-- 12/04 22:11 [financialjuice] Nakamoto expands Bitcoin downside hedges to mitigate price decline impact.
-- 12/04 22:11 [financialjuice] SK Hynix drops $45b NAND factory plan in upstate New York.
-- 12/04 22:14 [financialjuice] Morning Juice - US Session Prep (4th December)
-- 12/04 22:28 [financialjuice] Trump: Meeting TSMC today. $TSM
-- 12/04 22:28 [financialjuice] Trump: TSMC probably will do something in Texas.
-- 12/04 22:29 [financialjuice] Trump on Nvidia's Huang: Would say he should still be running the company. Personally, don't want to lose him. $NVDA
-- 12/04 22:29 [financialjuice] Trump: Personally don't want to lose Huang.
-- 12/04 22:30 [financialjuice] trump on Nvidia: Told Republicans to do what you want to do. $NVDA
-- 12/04 22:30 [financialjuice] ❗ CANADIAN UNEMPLOYMENT RATE ACTUAL 6.4% (FORECAST 6.7%, PREVIOUS 6.7%) $MACRO
-- 12/04 22:30 [financialjuice] CANADIAN PARTICIPATION RATE ACTUAL 64.7% (FORECAST 64.8%, PREVIOUS 64.8%) $MACRO
-- 12/04 22:30 [financialjuice] CANADIAN AVERAGE HOURLY EARNINGS YOY ACTUAL 2.3% (FORECAST 2.2%, PREVIOUS 2.00%) $MACRO
-- 12/04 22:30 [financialjuice] ❗ CANADIAN EMPLOYMENT CHANGE ACTUAL 23.9K (FORECAST 18K, PREVIOUS -4.7K) $MACRO
-- 12/04 22:30 [financialjuice] ❗ US AVERAGE EARNINGS YOY ACTUAL 3.0% (FORECAST 3%, PREVIOUS 3.1%) $MACRO
-- 12/04 22:32 [financialjuice] US Nonfarm Payrolls November Report
-- 12/04 22:32 [financialjuice] ❗ Traders trim bets on Fed rate hikes after Jobs data
-- 12/04 22:32 [financialjuice] ❗ US short-term interest-rate futures jump after Jobs data
-- 12/04 22:34 [financialjuice] Trump: I don't believe Putin will be at G20.
-- 12/04 22:34 [financialjuice] BREAKING: US Nonfarm Payrolls Actual -6k (Forecast 90k, Previous 165k ,Revision 144k) US Unemployment Rate Actual 4.0% (Forecast 4.1%, Previous 4.1%)
-- 12/04 22:35 [financialjuice] ❗ Traders maintain bets on fed rate hike next week.
-- 12/04 22:40 [financialjuice] Trump asked about China, North Korean leaders summit: We'll be meeting.
-- 12/04 22:41 [financialjuice] Trump: Nvidia next chip is far better than Blackwell $NVDA
-- 12/04 22:43 [financialjuice] Poll: UK home prices to rise 1.0% in 2027 and 3.0% in 2028 (2.0%, 3.3% in Q3 poll)
-- 12/04 22:46 [financialjuice] Israeli Military: struck six armed suspects near security zone in southern Syria - Statement
-- 12/04 22:46 [financialjuice] Canadian Employment Report November 2026
-- 12/04 22:46 [financialjuice] Poll: Bank of Canada to hike overnight rate to at least 3.00% in 2027, said 15 of 28 economists
-- 12/04 22:47 [financialjuice] Poll: BoC to hike overnight rate to at least 3.00% in 2027 - 15 of 28 economists
-- 12/04 22:59 [financialjuice] NVIDIA expected to delay its 10-q filing - Semafor
-- 12/04 23:00 [financialjuice] Effective Fed Funds Rate 3.89% December 3 vs 3.89% December 2
-- 12/04 23:00 [financialjuice] Reason for Nvidia delay is not known - Semafor $NVDA
-- 12/04 23:14 [financialjuice] ECB's Nagel: Inflation is too high.
-- 12/04 23:14 [financialjuice] ECB's Nagel: It might be necessary to add to tightening
-- 12/04 23:15 [financialjuice] ECB's Nagel: We may get into slightly restrictive territory.
-- 12/04 23:16 [financialjuice] ECB's Nagel: Optimistic ECB can return inflation to 2% by end-2027
-- 12/04 23:27 [financialjuice] ECB's Nagel: The ECB is following a rather balanced approach.
-- 12/04 23:29 [financialjuice] ECB's Nagel: Our role is fighting inflation and I believe we are following a rather balanced approach; we are doing what is necessary
-- 12/04 23:31 [financialjuice] ❗ MOO IMBALANCE S&P 500: 17.0 MLN NASDAQ 100: -24.8 MLN DOW 30: -21.3 MLN MAG 7: -18.7 MLN $MACRO
-- 12/04 23:54 [financialjuice] Russian Foreign Ministry: If the British and French sides continue along their current path of escalation, Russia reserves the right to take retaliatory measures.
-- 12/05 00:00 [financialjuice] UNIVERSITY MICHIGAN 5 YR INFLATION PRELIM ACTUAL 3.2% (FORECAST 3.3%, PREVIOUS 3.3%) $MACRO
-- 12/05 00:00 [financialjuice] UNIVERSITY MICHIGAN EXPECTATIONS PRELIM ACTUAL 58.8 (FORECAST 53.6, PREVIOUS 52.9) $MACRO
-- 12/05 00:00 [financialjuice] UNIVERSITY MICHIGAN CONDITION PRELIM ACTUAL 50.8 (FORECAST 53.1, PREVIOUS 49.4) $MACRO
-- 12/05 00:00 [financialjuice] CANADIAN IVEY PMI ACTUAL 55.8 (FORECAST -, PREVIOUS 58.3) $MACRO
-- 12/05 00:00 [financialjuice] UNIVERSITY MICHIGAN 1 YR INFLATION PRELIM ACTUAL 3.5% (FORECAST 3.5%, PREVIOUS 3.7%) $MACRO
-- 12/05 00:01 [financialjuice] University Michigan Sentiment December 2026 Report
-- 12/05 00:07 [financialjuice] Pakistan PM Office: PM Shehbaz Sharif reaffirms resolve to continue diplomatic efforts for resolving regional disputes, invites Iran and US for talks
-- 12/05 00:07 [financialjuice] WH Sr. Adviser Hassett: Job openings number surprised on the upside.
-- 12/05 00:07 [financialjuice] WH Sr. Adviser Hassett: This number surprised on the downside.
-- 12/05 00:08 [financialjuice] Pakistan PM Office: Pakistan invites both Iran and us to come to Islamabad and is ready to host these talks.
-- 12/05 00:09 [financialjuice] WH Sr. Adviser Hassett: Lower Payroll numbers happen even in strong economy.
-- 12/05 00:10 [financialjuice] WH Sr. Adviser Hassett: Productivity may be growing faster than even 2.5
-- 12/05 00:10 [financialjuice] WH Sr. Adviser Hassett: Headline is we've got high GDP growth.
-- 12/05 00:11 [financialjuice] WH Economic Adviser Hassett on Nvidia: In the end, the buck stops with the board - CNBC. $NVDA
-- 12/05 00:12 [financialjuice] AltaGas CEO: Canadian propane exports cut in half by strike
-- 12/05 00:12 [financialjuice] WH Economic Adviser Hassett: Blackwell chips are already yesterday's news. $NVDA
-- 12/05 00:12 [financialjuice] WH Sr. Adviser Hassett: Next generation chip is faster than Blackwells. $NVDA
-- 12/05 00:13 [financialjuice] WH Economic Adviser Hassett: We need to continue to take the lead on AI.
-- 12/05 00:14 [financialjuice] US to allow China critical minerals and magnets despite Trump ban. Pentagon tells contractors it will offer waivers on Jan. 1 ban.
-- 12/05 00:14 [financialjuice] Oracle's 5-year credit default swaps widen to new peak, up 21.27 bps at 384.87 - Markit Data. $ORCL
-- 12/05 00:17 [financialjuice] WH Sr. Adviser Hassett: Capital spending is booming.
-- 12/05 00:18 [financialjuice] Fear & Greed Index: 41/100 - Fear
-- 12/05 00:18 [financialjuice] Crypto Fear & Greed Index: 6/100 - Extreme Fear
-- 12/05 00:19 [financialjuice] National Economic Council's Hassett ends remarks on CNBC
-- 12/05 00:19 [financialjuice] WH Sr. Adviser Hassett: IF AI slows down GDP would be slightly negative
-- 12/05 00:24 [financialjuice] Yield on Oracle's 2031 maturity dollar bond rises to record high of 8.47% - Tradeweb. $ORCL
-- 12/05 00:24 [financialjuice] ❗ Nvidia ignored warning signs of smuggling to China - NYT. $NVDA
-- 12/05 00:43 [financialjuice] WH Sr. Adviser Hassett: US Nov. jobs report isn't a confusing number
-- 12/05 00:43 [financialjuice] WH Sr. Adviser Hassett: This is what full employment looks like;.
-- 12/05 00:46 [financialjuice] WH Sr. Adviser Hassett: Doesn't seem as though there's upward pressure for Fed hikes
-- 12/05 00:47 [financialjuice] WH Sr. Adviser Hassett flags analysis showing low rates could reduce inflation
-- 12/05 00:49 [financialjuice] WH Sr. Adviser Hassett: Treasury could twist to low rates, reducing deficit.
-- 12/05 00:54 [financialjuice] WH Sr. Adviser Hassett on Huang & Nvidia: Want all information to come out. $NVDA
-- 12/05 00:55 [financialjuice] Nvidia "core" partner is part-owned by China, has links to its military - CBS News $NVDA
-- 12/05 00:56 [financialjuice] WH Sr. Adviser Hassett: Probably at the point where wage growth starts quickening
-- 12/05 00:56 [financialjuice] White House's Hassett interview ends
-- 12/05 01:02 [financialjuice] UK and France: Claims made by Russia on call are untrue
-- 12/05 01:03 [financialjuice] OpenAI: New partnership with state of California to make AI tools available to California's state & local government workforce
-- 12/05 01:10 [financialjuice] Bank of England urges lenders to migrate as soon as possible to post-quantum security - sources.
-- 12/05 01:15 [financialjuice] Dai-ichi Life Group will start using Anthropic's Claude Mythos as early as February 2027 - Nikkei $ANT
-- 12/05 01:16 [financialjuice] Nvidia: Senior leaders to represent the company at TSMC Arizona event. $NVDA $TSM
-- 12/05 01:16 [financialjuice] Nvidia: Jensen Huang focused on work in Santa Clara. $NVDA
-- 12/05 01:18 [financialjuice] UK Defence Sec. Streeting: NATO should shoot down Russian missiles over ukraine – The I Paper
-- 12/05 01:23 [financialjuice] Nvidia likely to delay quarterly filing - Semafor. $NVDA
-- 12/05 01:25 [financialjuice] Nvidia filing still not finalized as of late Thursday - Semafor. $NVDA
-- 12/05 01:34 [financialjuice] Initial reports of an ASCM (anti-ship cruise missile) from Qeshm Island, southern Iran - BeamTracker Post on X
-- 12/05 01:43 [financialjuice] Russia to send Lavrov to G20 summit December 14th-15th in Miami - Ifx
-- 12/05 01:52 [financialjuice] China attempted to shoot down missile launched from Earth with weapon fired from orbiting satellite in first known test of its kind - Sources
-- 12/05 01:58 [financialjuice] Germany's Military Chief describes Russian missile incursions into Poland as an 'attack'.
 - 12/05 02:02 [financialjuice] Russia sees no European readiness on security talks - TASS
 - 12/05 02:05 [financialjuice] Russia: Received no European proposals on Ukraine - TASS
 - 12/05 02:11 [financialjuice] Gemini: We're confident that elliptic curve cryptography is not broken - Website.
@@ -229,3 +120,74 @@
 - 12/05 15:40 [financialjuice] Iran's Mehr news agency: US F-16 fighter jet shot down by Iranian air defenses over Strait of Hormuz
 - 12/05 16:02 [financialjuice] Iran's Khatam al-Anbiya Central Headquarters: US F-16 jet shot down by another US F-16 - spokesperson
 - 12/05 16:33 [financialjuice] Iran's Revolutionary Guards navy: It seized U.S. unmanned vessel overnight - Iranian state media
+- 12/05 17:11 [financialjuice] Binance: no public proof quantum computers can crack signature algorithms used by Bitcoin, Ethereum or other major networks
+- 12/05 17:13 [financialjuice] Binance: will make precautionary tweaks to cold wallets, batch consolidate assets into new addresses with unseen public keys on chain
+- 12/05 17:15 [financialjuice] Binance launches post-quantum support program with initial pledge of at least $10 million
+- 12/05 17:29 [financialjuice] Ukmto reports incident 18 nm east of UAE's Fujairah
+- 12/05 17:29 [financialjuice] UKMTO: tanker hit by unidentified projectile causing fire, now extinguished
+- 12/05 17:30 [financialjuice] UKMTO: all crew safe and accounted for, no environmental impact reported
+- 12/05 17:37 [financialjuice] China's central bank deputy governor: China will further boost effective domestic demand during 15 five-year plan
+- 12/05 17:37 [financialjuice] China's central bank deputy governor: China will ensure tight integration of investment in physical and human capital
+- 12/05 17:39 [financialjuice] Saudi-led coalition: yemen's Houthis launch attack on Farasan port marine pier
+- 12/05 17:40 [financialjuice] Saudi-led coalition: strike inflicted minor material damage, no casualties
+- 12/05 17:40 [financialjuice] Saudi-led coalition: to retaliate against Houthi strikes on civilians and infrastructure
+- 12/05 17:45 [financialjuice] UK MI6 spy chief Metreweli: must collaborate with China to handle AI risks
+- 12/05 17:45 [financialjuice] UK MI6 spy chief Metreweli: Expect heightened cognitive warfare from Russia
+- 12/05 17:45 [financialjuice] UK MI6 spy chief Metreweli: Britain has no intent to deliver strategic defeat to Russia
+- 12/05 17:45 [financialjuice] UK MI6 spy chief Metreweli: agency tracking emerging ‘potentially catastrophic’ risks from al
+- 12/05 17:45 [financialjuice] UK MI6 spy chief Metreweli: Iran's aggressive actions could reignite war
+- 12/05 17:50 [financialjuice] Qatar energy minister Kaabi: Qatar's Pearl gas-to-liquids plant to restart in weeks after repairs from Iranian attacks
+- 12/05 17:51 [financialjuice] Qatar energy minister Kaabi: three new gas trains to start in 2027 as part of North Field expansion
+- 12/05 17:52 [financialjuice] Qatar energy minister Kaabi: North Field West project to be delayed as equipment imports blocked by Hormuz disruption
+- 12/05 17:54 [financialjuice] Qatar Energy Minister Kaabi: Qatarenergy to extend force majeure periodically depending on navigation through Strait of Hormuz
+- 12/05 17:56 [financialjuice] Qatar energy minister Kaabi: closure of Strait of Hormuz has caused Qatar billions in losses and severely hit revenues
+- 12/05 18:01 [financialjuice] Qatar energy minister Kaabi: QatarEnergy targets 25-30 mtpa of non-Qatari sourced LNG for global trading portfolio
+- 12/05 18:34 [financialjuice] Binance co-CEO Richard Teng: your assets are secure; no proof quantum computers can crack bitcoin, ethereum or other key networks cryptography
+- 12/05 18:53 [financialjuice] UKMTO receives delayed report of incident 15nm east of UAE's Dibba
+- 12/05 18:53 [financialjuice] UKMTO: military officials report tanker hit by unidentified projectile while at anchor
+- 12/05 18:54 [financialjuice] UKMTO: condition of vessel and crew presently unknown, no environmental impact reported
+- 12/05 19:07 [financialjuice] India finance minister to News18: private sector investment gaining momentum
+- 12/05 19:08 [financialjuice] India finance minister: growth pace will persist
+- 12/05 19:09 [financialjuice] India finance minister: 2026-27 expected to be a strong growth year overall
+- 12/05 19:16 [financialjuice] India finance minister: aims for rupee to be more stable
+- 12/05 19:22 [financialjuice] India finance minister: decline in gold prices not a worry
+- 12/05 19:23 [financialjuice] India finance minister: we don't want tata brand to be impacted at all
+- 12/05 19:25 [financialjuice] India finance minister: Tata group disputes should be resolved amicably, settled privately
+- 12/05 19:25 [financialjuice] Saudi-led coalition: intercepts and neutralizes drone launched by Yemen's Houthis toward southern region
+- 12/05 20:05 [financialjuice] Kremlin: Need to clarify Europeans' stance on Ukraine before adjusting negotiation format - RIA
+- 12/05 20:06 [financialjuice] Kremlin: Russia's proposal for Europeans to visit Moscow remains valid - Ifax
+- 12/05 20:32 [financialjuice] Three people killed in Ukrainian strike on Russian-held part of Luhansk region: RIA
+- 12/05 21:00 [financialjuice] World Bank aims for at least $100 billion for poor nations in next funding round, executive says
+- 12/05 21:03 [financialjuice] Saudi-led coalition: foiled attempted Houthi strike on power station on Farasan Island
+- 12/05 21:07 [financialjuice] India finance minister: confident of achieving fiscal deficit target for fiscal year 2027
+- 12/05 21:07 [financialjuice] India finance minister: aims to achieve revenue goals projected in FY27 budget
+- 12/05 21:08 [financialjuice] India finance minister: inflation requires attention
+- 12/05 21:08 [financialjuice] India finance minister: govt implementing supply-side measures
+- 12/05 21:09 [financialjuice] India finance minister: reviewing proposals on tax alterations for foreign investors
+- 12/05 21:11 [financialjuice] UKMTO: tanker involved in maritime security incident while anchored 10 nautical miles east of UAE's Fujairah
+- 12/05 21:11 [financialjuice] UKMTO: condition of tanker and crew unknown, no environmental impact reported
+- 12/05 21:12 [financialjuice] India finance minister: to smoothly resolve UK bulk scotch imports challenge
+- 12/05 21:12 [financialjuice] India finance minister: spoke to UK chancellor of the exchequer on Friday on UK bulk scotch imports concern
+- 12/05 21:12 [financialjuice] India finance minister: aims to settle UK bulk scotch imports dispute
+- 12/05 21:13 [financialjuice] India finance minister: to meet UK chancellor of the exchequer again on Dec. 10
+- 12/05 22:08 [financialjuice] Bitcoin falls 13.8% to $41,399.77; Ether declines 15.07% to $1,275.44
+- 12/05 22:18 [financialjuice] Hezbollah chief Naim: move to defend existence, will confront authority of guardianship with protests
+- 12/05 22:43 [financialjuice] Saudi-led coalition: has launched decisive military response against Yemen's Houthis - statement
+- 12/05 22:50 [financialjuice] Doha-Iran's foreign minister Araqchi: if US agrees to Iran's conditions, diplomacy can resume
+- 12/05 22:50 [financialjuice] Doha: Iran's Aragchi says Tehran ready for new war or diplomacy, US can decide
+- 12/05 22:51 [financialjuice] Doha – Iran's Aragchi: Nuclear non-proliferation treaty failed to shield Iran
+- 12/05 22:53 [financialjuice] Doha: Aragchi says local debate over nuclear non-proliferation treaty stems from attacks on Iranian nuclear sites
+- 12/05 22:58 [financialjuice] Yemen's Houthis: multiple targets hit on Saudi Arabia’s Farasan Island, military spokesman
+- 12/05 22:58 [financialjuice] Yemen’s Houthis: Farasan attack retaliates against Saudi strikes on Yemeni islands in Red Sea
+- 12/05 22:59 [financialjuice] Saudi-led coalition: to issue evacuation alert to civilians in Yemen's Sanaa ahead of military operation
+- 12/05 23:00 [financialjuice] Israel and US send armed militants to Iran: Iraqchi says 200 police killed
+- 12/05 23:02 [financialjuice] Doha: Iran's Aragchi says Tehran seeks end to Lebanon conflict in interim accord with US
+- 12/05 23:04 [financialjuice] Yemen's Houthis say they struck financial district in Riyadh - military spokesman
+- 12/05 23:10 [financialjuice] Saudi-led coalition urges civilians to evacuate Yemen oil company’s Al-Sabaha central station in Sanaa for safety: statement
+- 12/05 23:21 [financialjuice] Yemen's Houthis threaten to hit Aramco's Riyadh headquarters if Saudi Arabia launches planned strikes in Sanaa: military spokesman
+- 12/05 23:23 [financialjuice] Yemen's Houthis threaten to strike Riyadh's iconic Al-Faisaliah Tower
+- 12/05 23:25 [financialjuice] Yemen’s Houthis warn airlines saudi airspace unsafe due to planned military operations: military spokesman
+- 12/05 23:26 [financialjuice] Venezuela opposition leader Maria Corina Machado's caravan hit by stones, sticks: witness
+- 12/05 23:27 [financialjuice] Machado's caravan proceeds, no injuries reported after objects thrown: witness
+- 12/06 00:19 [financialjuice] Yemen's Houthi-run Al Masirah TV: Saudi Arabia strikes oil firm in Sanaa
+- 12/06 00:36 [financialjuice] Musk: SpaceX sees GPU rental prices rise sharply for large high-quality networked blocks
