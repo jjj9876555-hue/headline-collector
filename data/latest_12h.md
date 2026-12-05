@@ -7,60 +7,23 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近12時間
-生成: 2026-12-06 02:00 JST／対象: 12/05 14:00 〜 12/06 02:00 JST（時刻はすべて日本時間）
+生成: 2026-12-06 08:00 JST／対象: 12/05 20:00 〜 12/06 08:00 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 74 | 12/05 15:40 | 12/06 00:36 | ⚠ 55分（21:13→22:08） |
+| financialjuice | 45 | 12/05 20:05 | 12/06 03:49 | ⚠ 106分（00:36→02:22） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 74 行（統合前 74 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 45 行（統合前 45 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/05 15:40 [financialjuice] Iran's Mehr news agency: US F-16 fighter jet shot down by Iranian air defenses over Strait of Hormuz
-- 12/05 16:02 [financialjuice] Iran's Khatam al-Anbiya Central Headquarters: US F-16 jet shot down by another US F-16 - spokesperson
-- 12/05 16:33 [financialjuice] Iran's Revolutionary Guards navy: It seized U.S. unmanned vessel overnight - Iranian state media
-- 12/05 17:11 [financialjuice] Binance: no public proof quantum computers can crack signature algorithms used by Bitcoin, Ethereum or other major networks
-- 12/05 17:13 [financialjuice] Binance: will make precautionary tweaks to cold wallets, batch consolidate assets into new addresses with unseen public keys on chain
-- 12/05 17:15 [financialjuice] Binance launches post-quantum support program with initial pledge of at least $10 million
-- 12/05 17:29 [financialjuice] Ukmto reports incident 18 nm east of UAE's Fujairah
-- 12/05 17:29 [financialjuice] UKMTO: tanker hit by unidentified projectile causing fire, now extinguished
-- 12/05 17:30 [financialjuice] UKMTO: all crew safe and accounted for, no environmental impact reported
-- 12/05 17:37 [financialjuice] China's central bank deputy governor: China will further boost effective domestic demand during 15 five-year plan
-- 12/05 17:37 [financialjuice] China's central bank deputy governor: China will ensure tight integration of investment in physical and human capital
-- 12/05 17:39 [financialjuice] Saudi-led coalition: yemen's Houthis launch attack on Farasan port marine pier
-- 12/05 17:40 [financialjuice] Saudi-led coalition: strike inflicted minor material damage, no casualties
-- 12/05 17:40 [financialjuice] Saudi-led coalition: to retaliate against Houthi strikes on civilians and infrastructure
-- 12/05 17:45 [financialjuice] UK MI6 spy chief Metreweli: must collaborate with China to handle AI risks
-- 12/05 17:45 [financialjuice] UK MI6 spy chief Metreweli: Expect heightened cognitive warfare from Russia
-- 12/05 17:45 [financialjuice] UK MI6 spy chief Metreweli: Britain has no intent to deliver strategic defeat to Russia
-- 12/05 17:45 [financialjuice] UK MI6 spy chief Metreweli: agency tracking emerging ‘potentially catastrophic’ risks from al
-- 12/05 17:45 [financialjuice] UK MI6 spy chief Metreweli: Iran's aggressive actions could reignite war
-- 12/05 17:50 [financialjuice] Qatar energy minister Kaabi: Qatar's Pearl gas-to-liquids plant to restart in weeks after repairs from Iranian attacks
-- 12/05 17:51 [financialjuice] Qatar energy minister Kaabi: three new gas trains to start in 2027 as part of North Field expansion
-- 12/05 17:52 [financialjuice] Qatar energy minister Kaabi: North Field West project to be delayed as equipment imports blocked by Hormuz disruption
-- 12/05 17:54 [financialjuice] Qatar Energy Minister Kaabi: Qatarenergy to extend force majeure periodically depending on navigation through Strait of Hormuz
-- 12/05 17:56 [financialjuice] Qatar energy minister Kaabi: closure of Strait of Hormuz has caused Qatar billions in losses and severely hit revenues
-- 12/05 18:01 [financialjuice] Qatar energy minister Kaabi: QatarEnergy targets 25-30 mtpa of non-Qatari sourced LNG for global trading portfolio
-- 12/05 18:34 [financialjuice] Binance co-CEO Richard Teng: your assets are secure; no proof quantum computers can crack bitcoin, ethereum or other key networks cryptography
-- 12/05 18:53 [financialjuice] UKMTO receives delayed report of incident 15nm east of UAE's Dibba
-- 12/05 18:53 [financialjuice] UKMTO: military officials report tanker hit by unidentified projectile while at anchor
-- 12/05 18:54 [financialjuice] UKMTO: condition of vessel and crew presently unknown, no environmental impact reported
-- 12/05 19:07 [financialjuice] India finance minister to News18: private sector investment gaining momentum
-- 12/05 19:08 [financialjuice] India finance minister: growth pace will persist
-- 12/05 19:09 [financialjuice] India finance minister: 2026-27 expected to be a strong growth year overall
-- 12/05 19:16 [financialjuice] India finance minister: aims for rupee to be more stable
-- 12/05 19:22 [financialjuice] India finance minister: decline in gold prices not a worry
-- 12/05 19:23 [financialjuice] India finance minister: we don't want tata brand to be impacted at all
-- 12/05 19:25 [financialjuice] India finance minister: Tata group disputes should be resolved amicably, settled privately
-- 12/05 19:25 [financialjuice] Saudi-led coalition: intercepts and neutralizes drone launched by Yemen's Houthis toward southern region
 - 12/05 20:05 [financialjuice] Kremlin: Need to clarify Europeans' stance on Ukraine before adjusting negotiation format - RIA
 - 12/05 20:06 [financialjuice] Kremlin: Russia's proposal for Europeans to visit Moscow remains valid - Ifax
 - 12/05 20:32 [financialjuice] Three people killed in Ukrainian strike on Russian-held part of Luhansk region: RIA
@@ -98,3 +61,11 @@
 - 12/05 23:27 [financialjuice] Machado's caravan proceeds, no injuries reported after objects thrown: witness
 - 12/06 00:19 [financialjuice] Yemen's Houthi-run Al Masirah TV: Saudi Arabia strikes oil firm in Sanaa
 - 12/06 00:36 [financialjuice] Musk: SpaceX sees GPU rental prices rise sharply for large high-quality networked blocks
+- 12/06 02:22 [financialjuice] Anthropic, OpenAI issue joint statement on recent progress in cryptography
+- 12/06 02:23 [financialjuice] Anthropic: recent tests on unreleased models reveal vulnerabilities in internet cryptography, researchers at Anthropic and OpenAI say
+- 12/06 02:24 [financialjuice] Anthropic: promptly notified US government of these vulnerabilities
+- 12/06 02:24 [financialjuice] Anthropic: strongly back accelerating the shift to post-quantum cryptography
+- 12/06 02:24 [financialjuice] Anthropic: promptly notified US government of these vulnerabilities, collaborating closely with them
+- 12/06 02:27 [financialjuice] Anthropic: Both companies are enhancing safeguards around commercial and internal models to stop them from aiding development of new attacks on widely used cryptography
+- 12/06 03:05 [financialjuice] IAEA: essential repairs to power infrastructure near Zaporizhzhia nuclear plant completed
+- 12/06 03:49 [financialjuice] Iran's Revolutionary Guards: five tankers explode after illicit oil transfers via unauthorized routes near Strait of Hormuz - Mehr
