@@ -7,21 +7,22 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近6時間
-生成: 2026-12-06 12:48 JST／対象: 12/06 06:48 〜 12/06 12:48 JST（時刻はすべて日本時間）
+生成: 2026-12-06 21:41 JST／対象: 12/06 15:41 〜 12/06 21:41 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 0 | - | - | - |
+| financialjuice | 2 | 12/06 15:49 | 12/06 21:26 | ⚠ 336分（15:49→21:26） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 0 行（統合前 0 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 2 行（統合前 2 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-（この時間帯の取得なし）
+- 12/06 15:49 [financialjuice] Saudi-led coalition: drone launched by Yemen's Houthis towards Riyadh region destroyed
+- 12/06 21:26 [financialjuice] France, Estonia, Lithuania, Latvia urge Russia for unconditional, immediate ceasefire to begin peace talks on Ukraine: joint statement
