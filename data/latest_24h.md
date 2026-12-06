@@ -7,36 +7,23 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近24時間
-生成: 2026-12-06 08:00 JST／対象: 12/05 08:00 〜 12/06 08:00 JST（時刻はすべて日本時間）
+生成: 2026-12-06 12:48 JST／対象: 12/05 12:48 〜 12/06 12:48 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 97 | 12/05 08:00 | 12/06 03:49 | ⚠ 141分（13:18→15:40） |
+| financialjuice | 84 | 12/05 13:18 | 12/06 03:49 | ⚠ 141分（13:18→15:40） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 97 行（統合前 97 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 84 行（統合前 84 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/05 08:00 [financialjuice] US still working to determine cause of F-16 crash near Iran: WSJ
-- 12/05 08:19 [financialjuice] Cuban armed forces: light aircraft blatantly breached national airspace on Friday morning
-- 12/05 08:19 [financialjuice] Cuban armed forces: pilot failed to contact Havana air traffic control and hid identity
-- 12/05 08:19 [financialjuice] Cuban armed forces: incident happened simultaneously with authorized US cargo plane declaring in-flight emergency
-- 12/05 08:41 [financialjuice] Trump on F-16: pilot is okay
-- 12/05 08:41 [financialjuice] Trump on F-16: Uncertain if Hit or Technical Issue with Aircraft
-- 12/05 09:18 [financialjuice] US Justice Department appeals decision halting Trump triumphal arch - filing
-- 12/05 09:46 [financialjuice] TSMC says its confirmed Arizona investment remains $265 billion
-- 12/05 10:07 [financialjuice] Trump: I would rename Santiago Peak in California to John Wayne Peak
-- 12/05 10:08 [financialjuice] Trump: renaming San Bernardino National Forest to John Wayne forest
-- 12/05 11:09 [financialjuice] Tractor fire in Fujian's Jikeng tunnel kills 22, traps 26: CCTV
-- 12/05 12:00 [financialjuice] Saudi-led coalition: intercepted and destroyed drone launched by Yemen's Houthis towards Riyadh region
-- 12/05 12:36 [financialjuice] US Centcom: successfully rescued a US Air Force F-16 pilot Dec. 4 after ejection near Oman coast
 - 12/05 13:18 [financialjuice] Trump: pleased to announce michael waltz, US ambassador to the UN, will be White House press secretary
 - 12/05 13:18 [financialjuice] Trump: he will begin duties as press secretary on January 1, 2027
 - 12/05 15:40 [financialjuice] Iran's Mehr news agency: US F-16 fighter jet shot down by Iranian air defenses over Strait of Hormuz

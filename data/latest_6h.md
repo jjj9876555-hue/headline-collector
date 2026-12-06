@@ -7,28 +7,21 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近6時間
-生成: 2026-12-06 08:00 JST／対象: 12/06 02:00 〜 12/06 08:00 JST（時刻はすべて日本時間）
+生成: 2026-12-06 12:48 JST／対象: 12/06 06:48 〜 12/06 12:48 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 8 | 12/06 02:22 | 12/06 03:49 | 44分（03:05→03:49） |
+| financialjuice | 0 | - | - | - |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 8 行（統合前 8 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 0 行（統合前 0 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/06 02:22 [financialjuice] Anthropic, OpenAI issue joint statement on recent progress in cryptography
-- 12/06 02:23 [financialjuice] Anthropic: recent tests on unreleased models reveal vulnerabilities in internet cryptography, researchers at Anthropic and OpenAI say
-- 12/06 02:24 [financialjuice] Anthropic: promptly notified US government of these vulnerabilities
-- 12/06 02:24 [financialjuice] Anthropic: strongly back accelerating the shift to post-quantum cryptography
-- 12/06 02:24 [financialjuice] Anthropic: promptly notified US government of these vulnerabilities, collaborating closely with them
-- 12/06 02:27 [financialjuice] Anthropic: Both companies are enhancing safeguards around commercial and internal models to stop them from aiding development of new attacks on widely used cryptography
-- 12/06 03:05 [financialjuice] IAEA: essential repairs to power infrastructure near Zaporizhzhia nuclear plant completed
-- 12/06 03:49 [financialjuice] Iran's Revolutionary Guards: five tankers explode after illicit oil transfers via unauthorized routes near Strait of Hormuz - Mehr
+（この時間帯の取得なし）
