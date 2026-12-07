@@ -7,25 +7,23 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近24時間
-生成: 2026-12-07 11:25 JST／対象: 12/06 11:25 〜 12/07 11:25 JST（時刻はすべて日本時間）
+生成: 2026-12-07 20:52 JST／対象: 12/06 20:52 〜 12/07 20:52 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 48 | 12/06 15:20 | 12/07 11:22 | ⚠ 336分（15:49→21:26） |
+| financialjuice | 83 | 12/06 21:26 | 12/07 20:32 | ⚠ 95分（21:26→23:01） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 48 行（統合前 48 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 83 行（統合前 83 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/06 15:20 [financialjuice] BoJ notifies government of plan to raise policy interest rate to 1.5% from 1.25% at next meeting on Dec. 17-18, Kyodo reports
-- 12/06 15:49 [financialjuice] Saudi-led coalition: drone launched by Yemen's Houthis towards Riyadh region destroyed
 - 12/06 21:26 [financialjuice] France, Estonia, Lithuania, Latvia urge Russia for unconditional, immediate ceasefire to begin peace talks on Ukraine: joint statement
 - 12/06 23:01 [financialjuice] Qatar PM: a stronger region does not replace partnership with the US
 - 12/06 23:13 [financialjuice] IMF: staff reach staff-level agreement on second and third reviews under Ukraine's extended fund facility arrangement
@@ -72,3 +70,40 @@
 - 12/07 11:03 [financialjuice] Nvidia shares dip as May 23 US stock trading begins
 - 12/07 11:15 [financialjuice] S. Korea central bank says sells 91-day monetary stabilization bonds at 3.280% yield
 - 12/07 11:22 [financialjuice] Zhuhai air show: Chinese air force commander Wang Gang says equipment system has become more abundant and complete over past 10 years
+- 12/07 11:26 [financialjuice] South Korea’s Blue House: restrictions on intelligence sharing with U.S. eased significantly
+- 12/07 11:33 [financialjuice] Senate and House Ag Committee leaders unveil negotiated farm bill, urge Congress to act: statement
+- 12/07 11:34 [financialjuice] Farm bill will back year-round E15, protect state and local budgets by giving states two years to cut error rates to address SNAP cost shift: Klobuchar
+- 12/07 12:14 [financialjuice] Shares of Nvidia dip more than 1% to $137.02 as US stocks start 23-hour trading
+- 12/07 12:49 [financialjuice] China finance ministry: to reopen 110 billion yuan of five-year bonds on Dec 14
+- 12/07 13:15 [financialjuice] United Arab Emirates S&P Global November composite PMI at 56.0 versus 54.8 in October
+- 12/07 14:00 [financialjuice] UN seeks $37 billion to aid 148 million people in 2027 budget: statement
+- 12/07 14:12 [financialjuice] BoJ deputy governor Uchida to give speech, hold news conference on January 12
+- 12/07 14:20 [financialjuice] Anthropic shares fall over 2% as US stocks start 23-hour session
+- 12/07 14:34 [financialjuice] Iran foreign minister Araqchi to visit Iraq on Tuesday: ISNA
+- 12/07 14:36 [financialjuice] Russia strikes cargo ship in Ukraine’s Chornomorsk port: IFX
+- 12/07 14:38 [financialjuice] Russia strikes site fixing military boats in Ukraine's Kryvyi Rih: ifx cites Russian defence ministry
+- 12/07 14:41 [financialjuice] South Korean won reaches strongest level since September 2024 vs dollar
+- 12/07 15:07 [financialjuice] China holds economic work meeting for 2027: Xinhua
+- 12/07 15:07 [financialjuice] China's Politburo convenes meeting on economic plans for 2027: Xinhua
+- 12/07 15:11 [financialjuice] JAPANESE LEADING INDICATOR CHANGE ACTUAL 0.4 (FORECAST -, PREVIOUS -1.5) $MACRO
+- 12/07 15:38 [financialjuice] China's Xi: Economy to meet 2026 main goals - Xinhua
+- 12/07 15:45 [financialjuice] Samsung: No decision yet on US data center cooling.
+- 12/07 16:00 [financialjuice] ❗ GERMAN INDUSTRIAL ORDERS MOM ACTUAL -3.1% (FORECAST 1%, PREVIOUS 4.4%) $MACRO
+- 12/07 16:10 [financialjuice] Japan's Dep. Chief Cabinet Sec. Kihara: Monetary policy falls under jurisdiction of BoJ.
+- 12/07 16:11 [financialjuice] Japan's Dep. Chief Cabinet Sec. Kihara: Expect BoJ to conduct appropriate monetary policy to sustainably, stably hit its price target, working closely with government.
+- 12/07 16:26 [financialjuice] UK house prices fell 0.6% on quarter and 0.7% on year in November - Lloyds
+- 12/07 16:51 [financialjuice] BoJ expected to raise policy rate to 1.5% from 1.25% in December, government on board with hike - Sources
+- 12/07 16:51 [financialjuice] BoJ likely cautious of back-to-back rate hike, bigger-than-usual 50-basis-point rate increases - Sources.
+- 12/07 17:00 [financialjuice] SWISS UNEMPLOYMENT RATE ADJUSTED ACTUAL 3.1% (FORECAST 3.1%, PREVIOUS 3.1%) $MACRO
+- 12/07 17:00 [financialjuice] SWISS UNEMPLOYMENT RATE UNADJUSTED ACTUAL 3.1% (FORECAST 3.1%, PREVIOUS 3.0%) $MACRO
+- 12/07 17:27 [financialjuice] Iran: Pakistan, Qatar remain active in mediation with the US.
+- 12/07 18:30 [financialjuice] EUROZONE SENTIX INVESTOR CONFIDENCE INDEX ACTUAL 0.7 (FORECAST 1.9, PREVIOUS 2.4) $MACRO
+- 12/07 19:00 [financialjuice] ❗ EUROZONE GDP YOY REVISED ACTUAL 1.3% (FORECAST 1.3%, PREVIOUS 1.3%) $MACRO
+- 12/07 19:00 [financialjuice] EUROZONE EMPLOYMENT CHANGE QOQ FLASH ACTUAL 0 (FORECAST -, PREVIOUS -) $MACRO
+- 12/07 19:00 [financialjuice] ‼ BREAKING: EUROZONE GDP QOQ REVISED ACTUAL 0.4% (FORECAST 0.4%, PREVIOUS 0.4%) $MACRO
+- 12/07 19:52 [financialjuice] ECB's Nagel: Data since September don't indicate any price improvement.
+- 12/07 19:52 [financialjuice] ECB's Nagel: German economy is developing more robustly than expected.
+- 12/07 20:00 [financialjuice] UK's PM Burnham, Swiss President sign UK-Switzerland free trade deal.
+- 12/07 20:03 [financialjuice] Iran assigns ‘risk’ rankings to 'non-compliant' ships - IRNA
+- 12/07 20:31 [financialjuice] Morgan Stanley cuts target price of IBM to $217.00 from $240.00
+- 12/07 20:32 [financialjuice] Morgan Stanley raises target price of Apple to $373.00 from $350.00
