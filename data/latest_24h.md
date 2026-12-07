@@ -7,17 +7,17 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近24時間
-生成: 2026-12-07 05:56 JST／対象: 12/06 05:56 〜 12/07 05:56 JST（時刻はすべて日本時間）
+生成: 2026-12-07 11:25 JST／対象: 12/06 11:25 〜 12/07 11:25 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 32 | 12/06 15:20 | 12/07 05:32 | ⚠ 336分（15:49→21:26） |
+| financialjuice | 48 | 12/06 15:20 | 12/07 11:22 | ⚠ 336分（15:49→21:26） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 32 行（統合前 32 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 48 行（統合前 48 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
@@ -56,3 +56,19 @@
 - 12/07 05:31 [financialjuice] Centcom: U.S. air force F-16 pilot performed emergency ejection on Dec. 4 after wrong targeting by another U.S. aircraft
 - 12/07 05:32 [financialjuice] Centcom: incident happened in a volatile environment following multiple IRGC drone and missile threats against commercial ships and US forces
 - 12/07 05:32 [financialjuice] Centcom: full inquiry underway into incident; pilot in good condition
+- 12/07 06:00 [financialjuice] Canada's Prime Minister Carney likely to join Indian PM Modi's rally in Toronto on December 11, sources say
+- 12/07 06:07 [financialjuice] Saudi-led coalition: Houthis attack power plant on Farasan Island; no casualties reported
+- 12/07 06:42 [financialjuice] U.S. forces rescue F-16 pilot off Oman coast after friendly fire near Strait of Hormuz: Fox News
+- 12/07 07:07 [financialjuice] Tanboer Group: number of shares offered under global offering 55.8 million H shares
+- 12/07 07:36 [financialjuice] Foresta Group announces torrefied wood pellet production plant at Apple Tree Creek, Queensland
+- 12/07 07:59 [financialjuice] Venezuela deputy finance minister estimates inflation will reach about 80% by end of 2027
+- 12/07 08:50 [financialjuice] US rejects Japan's requests to increase domestic production of Patriot missiles
+- 12/07 09:24 [financialjuice] China PBOC likely to fix yuan midpoint at 6.6663 per dollar: estimate
+- 12/07 10:01 [financialjuice] Taiwan overnight interbank rate starts at 0.805% vs 0.805% in previous session
+- 12/07 10:02 [financialjuice] LG Energy Solution to suspend all of its plants in South Korea and globally
+- 12/07 10:02 [financialjuice] LG Energy Solution to suspend all of its plants in South Korea and globally; suspension due to cyberattacks on December 6
+- 12/07 10:21 [financialjuice] China central bank injects 304.5 billion yuan via overnight reverse repos at 1.25%: statement
+- 12/07 10:30 [financialjuice] China cbank injects 340.5 bln yuan via overnight reverse repos at 1.25%: statement
+- 12/07 11:03 [financialjuice] Nvidia shares dip as May 23 US stock trading begins
+- 12/07 11:15 [financialjuice] S. Korea central bank says sells 91-day monetary stabilization bonds at 3.280% yield
+- 12/07 11:22 [financialjuice] Zhuhai air show: Chinese air force commander Wang Gang says equipment system has become more abundant and complete over past 10 years
