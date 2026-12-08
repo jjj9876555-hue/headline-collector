@@ -7,61 +7,23 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近24時間
-生成: 2026-12-07 20:52 JST／対象: 12/06 20:52 〜 12/07 20:52 JST（時刻はすべて日本時間）
+生成: 2026-12-08 09:50 JST／対象: 12/07 09:50 〜 12/08 09:50 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 83 | 12/06 21:26 | 12/07 20:32 | ⚠ 95分（21:26→23:01） |
+| financialjuice | 307 | 12/07 10:01 | 12/08 09:47 | ⚠ 63分（17:27→18:30） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 83 行（統合前 83 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 307 行（統合前 312 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/06 21:26 [financialjuice] France, Estonia, Lithuania, Latvia urge Russia for unconditional, immediate ceasefire to begin peace talks on Ukraine: joint statement
-- 12/06 23:01 [financialjuice] Qatar PM: a stronger region does not replace partnership with the US
-- 12/06 23:13 [financialjuice] IMF: staff reach staff-level agreement on second and third reviews under Ukraine's extended fund facility arrangement
-- 12/06 23:14 [financialjuice] IMF: staff and Ukrainian authorities reach staff-level agreement on second and third reviews of Ukraine's $8.1 billion EFF
-- 12/06 23:15 [financialjuice] IMF: Pending approval, Ukraine to get about $1.6 billion, total payouts reaching $3.9 billion
-- 12/06 23:18 [financialjuice] US Attorney General Blanché: investigations underway into Nvidia due to its identity and associated companies - ABC
-- 12/06 23:20 [financialjuice] Blanche on Nvidia: Nvidia is a responsible corporate citizen, cooperating with us in various cases - ABC
-- 12/07 00:04 [financialjuice] Riyadh's Faisaliah Tower hit by drone: source witness
-- 12/07 00:19 [financialjuice] Ukraine's Zelenskiy: arrives in Britain for talks with officials, Crimean Platform meeting
-- 12/07 00:45 [financialjuice] Saudi-led coalition: Riyadh tower hit, initial reports indicate no injuries
-- 12/07 00:54 [financialjuice] US attorney general Todd Blanche on Nvidia: not aware of Jensen Huang or any Nvidia official being offered pardon
-- 12/07 00:57 [financialjuice] Todd Blanche: Nvidia, Up to This Point Today, Is ‘a Phenomenal American Company Complying With Our Laws’
-- 12/07 01:26 [financialjuice] Yemen's Houthis take responsibility for strike on Riyadh's Faisaliah Tower
-- 12/07 02:43 [financialjuice] Venezuelan state oil company PDVSA restarts distillation unit at Amuay refinery after brief halt due to fire – sources, documents
-- 12/07 02:44 [financialjuice] Gambia's Barrow wins re-election, securing third presidential term: provisional results
-- 12/07 03:58 [financialjuice] Saudi-led coalition: intercepted and neutralized drone launched by Yemen's Houthis toward Riyadh region
-- 12/07 04:00 [financialjuice] EU's Kallas: We want US to recognize we are its allies
-- 12/07 04:00 [financialjuice] EU's Kallas: painful to witness Trump greeting Putin as his ally
-- 12/07 04:00 [financialjuice] EU foreign policy chief Kallas: US Ukraine envoy Kushner has embraced all Russian narratives
-- 12/07 04:05 [financialjuice] Iran’s foreign minister Araqchi through translator in interview with Qatar broadcaster Al Araby: Ball is in Washington's court to reopen Strait of Hormuz
-- 12/07 04:09 [financialjuice] Iran’s Araqchi through translator in interview with Qatar broadcaster Al Araby: Tehran will not quit negotiation table
-- 12/07 04:14 [financialjuice] Israel's Eisenkot: formed new government, poised to oust Netanyahu
-- 12/07 04:54 [financialjuice] US military disables commercial tanker in Gulf of Oman, Dec. 6: Centcom
-- 12/07 04:54 [financialjuice] Ship's crew repeatedly ignored orders from U.S. forces while attempting to breach naval blockade against Iran: Centcom
-- 12/07 04:54 [financialjuice] US military aircraft disable Angola-flagged M/T Fogas with precision munitions after warning civilian crew: CENTCOM
-- 12/07 05:15 [financialjuice] US Southern Command: strike on vessel along narco-trafficking routes in Caribbean kills two on Dec 5
-- 12/07 05:21 [financialjuice] Clashes in Somalia's southern city Baidoa early Sunday leave more than 30 dead
-- 12/07 05:31 [financialjuice] Centcom: U.S. air force F-16 pilot performed emergency ejection on Dec. 4 after wrong targeting by another U.S. aircraft
-- 12/07 05:32 [financialjuice] Centcom: incident happened in a volatile environment following multiple IRGC drone and missile threats against commercial ships and US forces
-- 12/07 05:32 [financialjuice] Centcom: full inquiry underway into incident; pilot in good condition
-- 12/07 06:00 [financialjuice] Canada's Prime Minister Carney likely to join Indian PM Modi's rally in Toronto on December 11, sources say
-- 12/07 06:07 [financialjuice] Saudi-led coalition: Houthis attack power plant on Farasan Island; no casualties reported
-- 12/07 06:42 [financialjuice] U.S. forces rescue F-16 pilot off Oman coast after friendly fire near Strait of Hormuz: Fox News
-- 12/07 07:07 [financialjuice] Tanboer Group: number of shares offered under global offering 55.8 million H shares
-- 12/07 07:36 [financialjuice] Foresta Group announces torrefied wood pellet production plant at Apple Tree Creek, Queensland
-- 12/07 07:59 [financialjuice] Venezuela deputy finance minister estimates inflation will reach about 80% by end of 2027
-- 12/07 08:50 [financialjuice] US rejects Japan's requests to increase domestic production of Patriot missiles
-- 12/07 09:24 [financialjuice] China PBOC likely to fix yuan midpoint at 6.6663 per dollar: estimate
 - 12/07 10:01 [financialjuice] Taiwan overnight interbank rate starts at 0.805% vs 0.805% in previous session
 - 12/07 10:02 [financialjuice] LG Energy Solution to suspend all of its plants in South Korea and globally
 - 12/07 10:02 [financialjuice] LG Energy Solution to suspend all of its plants in South Korea and globally; suspension due to cyberattacks on December 6
@@ -107,3 +69,265 @@
 - 12/07 20:03 [financialjuice] Iran assigns ‘risk’ rankings to 'non-compliant' ships - IRNA
 - 12/07 20:31 [financialjuice] Morgan Stanley cuts target price of IBM to $217.00 from $240.00
 - 12/07 20:32 [financialjuice] Morgan Stanley raises target price of Apple to $373.00 from $350.00
+- 12/07 20:54 [financialjuice] Poll: SNB to hold policy rate at 0% on December 10, 28 of 29 economists say.
+- 12/07 20:54 [financialjuice] Poll: SNB to hold policy rate at 0% on December 10, 28 of 29 economists say; 16 of 28 see hold through 2027, rest see hike.
+- 12/07 21:30 [financialjuice] SpaceX to continue stand-alone strategy and mission - SEC Filing.
+- 12/07 21:30 [financialjuice] ❗ SpaceX discontinues evaluation of potential combination with Tesla - SEC Filing.
+- 12/07 22:01 [financialjuice] Strategy buys 500 bitcoin for an avg. purchase price $48,270, aggregate purchase price $24.1m, Nov. 30 to Dec. 6
+- 12/07 22:11 [financialjuice] CoreWeave files for offering of 7 mln shares of Class A common stock $CRWV
+- 12/07 22:11 [financialjuice] CoreWeave files 50 mln warrants and 43 mln pre-funded warrants to buy 43 mln shares $CRWV
+- 12/07 22:13 [financialjuice] CoreWeave sees delayed draw term loan amount not exceeding $4.3B $CRWV
+- 12/07 22:15 [financialjuice] Morning Juice - US Session Prep (7th December)
+- 12/07 22:16 [financialjuice] ❗ JP Morgan cuts Tesla target price to $380 from $430. $TSLA
+- 12/07 22:16 [financialjuice] Jane Street invests an additional $3 billion in CoreWeave $CRWV
+- 12/07 22:31 [financialjuice] Quantum Computing announces agreement to support critical US defense technology program
+- 12/07 22:36 [financialjuice] LIVE: ECB's de Cos appear before the European Parliament’s Committee on Economic and Monetary Affairs
+- 12/07 22:39 [financialjuice] CoreWeave prices $3.0 billion equity offering of 7 mln Class A shares and pre-funded warrants for 43 mln shares at $60.00, plus detachable warrants for 50 mln shares at $95.00 $CRWV
+- 12/07 22:40 [financialjuice] CoreWeave: On track to deliver FY2026 guidance
+- 12/07 22:40 [financialjuice] CoreWeave prices $4.30 bln delayed draw term loan facility $CRWV
+- 12/07 22:41 [financialjuice] CoreWeave expects over $1.50 bln in additional customer prepayment from new customer; still sees FY capex $37B to $39B, est. $33.13B $CRWV
+- 12/07 22:43 [financialjuice] ECB's De Cos: Monetary policy can't ignore interplay with other policy
+- 12/07 22:44 [financialjuice] ECB's De Cos: Supply shocks becoming larger, more frequent
+- 12/07 22:44 [financialjuice] ecb's De Cos: Other forces such as competition, AI push in the opposite direction
+- 12/07 22:44 [financialjuice] ECB President nominee De Cos: AI could deliver the largest boost to productivity
+- 12/07 22:46 [financialjuice] ECB President nominee De Cos: Europe must remove barriers to single market
+- 12/07 22:47 [financialjuice] ECB President nominee De Cos: Sound public finances are essential
+- 12/07 22:47 [financialjuice] ECB President nominee De Cos: Where debt is high, a steady adjustment is the best protection against market swings
+- 12/07 22:48 [financialjuice] ECB President nominee De Cos: Must safeguard financial stability
+- 12/07 22:49 [financialjuice] ECB President nominee De Cos: Simplification can support banks' competitiveness
+- 12/07 22:50 [financialjuice] ECB President nominee De Cos: Geopolitics has brought monetary sovereignty to the fore
+- 12/07 22:50 [financialjuice] ECB President nominee De Cos: Part of the ECB's role is to make the euro an attractive currency
+- 12/07 22:50 [financialjuice] ECB President nominee De Cos: Monetary policy is also about who controls the payment structure
+- 12/07 22:51 [financialjuice] ECB President nominee De Cos: Central bank money should stay the anchor of the system
+- 12/07 22:55 [financialjuice] ECB President nominee De Cos: fiscal soundness is key to any economy
+- 12/07 22:56 [financialjuice] ECB President nominee De Cos: Critical that European countries meet fiscal rules
+- 12/07 22:56 [financialjuice] ECB President nominee De Cos: ECB can only act under price stability mandate
+- 12/07 22:57 [financialjuice] ECB President nominee De Cos: TPI has eligibility criteria, should alleviate concerns about moral hazard
+- 12/07 22:59 [financialjuice] ECB President nominee De Cos: Inflation circumstances can change very quickly
+- 12/07 22:59 [financialjuice] ECB President nominee De Cos: ECB framework has to be robust to any circumstances
+- 12/07 23:00 [financialjuice] Effective fed funds rate 3.89% Dec. 4th vs 3.89% Dec. 3rd
+- 12/07 23:02 [financialjuice] ECB President nominee De Cos: Can't compare 2022 shock to current shock
+- 12/07 23:02 [financialjuice] Meta launches Muse personal AI agent in the EU with free and subscription options $META
+- 12/07 23:03 [financialjuice] ECB President nominee De Cos: AI is making our life more difficult
+- 12/07 23:03 [financialjuice] ECB President nominee De Cos: Hard to anticipate the impact of AI on the economy
+- 12/07 23:05 [financialjuice] China's Foreign Minister Wang Yi meets German counterpart in Beijing; encourages Chinese companies to invest in Germany, hopes Germany provides fair, non-discriminatory business environment
+- 12/07 23:05 [financialjuice] ECB President nominee De Cos: In the short run AI is pushing demand more than supply via exports, investment and even consumption
+- 12/07 23:05 [financialjuice] ECB President nominee De Cos: Forward guidance can be a useful tool, must be state dependent
+- 12/07 23:06 [financialjuice] ECB President nominee De Cos: if we use forward guidance again, must have conditions
+- 12/07 23:07 [financialjuice] ECB President nominee De Cos: We cannot renounce steering the market
+- 12/07 23:10 [financialjuice] UK's Trade Secretary Reynolds hints at preparations for China trade talks: Services an 'obvious' area to seek closer China ties
+- 12/07 23:22 [financialjuice] Verizon sees average revenue per account growing in 2027. $VZ
+- 12/07 23:26 [financialjuice] ECB President nominee De Cos: Objective of remuneration of reserves is transmission of monetary policy.
+- 12/07 23:28 [financialjuice] ECB's De Cos: Priority on reserves must be steering money market rate.
+- 12/07 23:31 [financialjuice] ❗ MOO IMBALANCE S&P 500: 56.0 MLN NASDAQ 100: -29.7 MLN DOW 30: 14.7 MLN MAG 7: -38.3 MLN $MACRO
+- 12/07 23:41 [financialjuice] ECB President nominee De Cos: There's a risk AI may be negative for employment
+- 12/07 23:43 [financialjuice] UBS cuts target price for Nvidia to $170 from $220. $NVDA
+- 12/07 23:44 [financialjuice] French PM: to add 60,000 extra posts in higher education, of which 30,000 will be in 2027.
+- 12/07 23:45 [financialjuice] French PM: Financial aid will be given to a further 100,000 students in 2027.
+- 12/07 23:47 [financialjuice] ECB President nominee De Cos: Supervisors must put cyber as a stability priority
+- 12/07 23:51 [financialjuice] ECB President nominee De Cos: I'm fully happy with the measured approach and confident with it.
+- 12/07 23:51 [financialjuice] ECB President nominee De Cos: Must monitor inflation situation very closely.
+- 12/07 23:52 [financialjuice] ECB President nominee De Cos: Indirect, second round effects muted, but will depend on persistence.
+- 12/07 23:55 [financialjuice] ECB President nominee De Cos: Fiscal dominance is not an option in Europe
+- 12/07 23:55 [financialjuice] ECB President nominee De Cos: All ECB decisions have to be justified via the mandate.
+- 12/07 23:57 [financialjuice] China and Russia to hold strategic negotiation in Beijing.
+- 12/07 23:58 [financialjuice] Russia's Shoigu arrives in Beijing Dec 7th night - Chinese state media
+- 12/07 23:59 [financialjuice] China, Russia and Mongolia to hold security affairs meeting - Chinese state media.
+- 12/08 00:00 [financialjuice] IIF: November marks fourth straight monthly outflow for emerging markets, first such run since 2022.
+- 12/08 00:01 [financialjuice] IIF: China equities see $6.7 bln foreign inflow in November, first since August
+- 12/08 00:02 [financialjuice] IIF: Year-To-Date equity outflows hit $165.8 bln, more than double any prior Jan-Nov period since 2005; debt pulls in $266.9 bln.
+- 12/08 00:03 [financialjuice] Iran's Navy: Oil tanker catches fire after hitting mine in eastern Strait of Hormuz - Fars News Agency
+- 12/08 00:08 [financialjuice] US removes some Iran-linked vessels from sanctions list.
+- 12/08 00:17 [financialjuice] Crypto Fear & Greed Index: 6/100 - Extreme Fear
+- 12/08 00:27 [financialjuice] UKMTO: Received a report of an incident within the Strait of Hormuz
+- 12/08 00:27 [financialjuice] UKMTO: Company security officer for a tanker reports being struck by an unknown projectile.
+- 12/08 00:31 [financialjuice] Iran's Foreign Minister Araghchi to Tucker Carlson: If the US adheres to the agreement in Islamabad, Iran will be ready to cancel all restrictions on shipping in the Strait of Hormuz.
+- 12/08 00:33 [financialjuice] US Treasury: Removed defunct firms, dead people from sanctions. Lifted sanctions on some inoperative vessels.
+- 12/08 00:37 [financialjuice] ❗ Iran's nuclear chief Eslami: Supreme Leader has not issued any permission for nuclear negotiations - Iranian Media
+- 12/08 00:39 [financialjuice] Iran Nuclear Chief: IAEA withdrew its inspectors during war, Iran did not expel them.
+- 12/08 00:49 [financialjuice] US Ambassador to Israel: Eisenkot to be invited to the White House after the government is sworn in - Israel Hayom
+- 12/08 01:00 [financialjuice] NY FED 1 YR INFLATION EXPECTATIONS ACTUAL 3.49% (FORECAST 3.7%, PREVIOUS 3.91%) $MACRO
+- 12/08 01:01 [financialjuice] NY Fed: US 3-Yr infl. expectations 3.2% in Nov., down from 3.3%.
+- 12/08 01:01 [financialjuice] NY Fed: Households say finances deteriorated in last year.
+- 12/08 01:01 [financialjuice] NY Fed: Perceived chance of job loss rises, expected quits drop.
+- 12/08 01:01 [financialjuice] NY Fed: In November, household expectations the jobless rate would be higher a year from now eased from October.
+- 12/08 01:01 [financialjuice] NY Fed: In November, survey finds more pessimism about current, future credit access.
+- 12/08 01:01 [financialjuice] NY Fed: November survey finds mixed views on current, future financial situations.
+- 12/08 01:02 [financialjuice] ❗ NY Fed: November expectation of future job loss highest since March 2025
+- 12/08 01:03 [financialjuice] NY Fed November 2026 Report
+- 12/08 01:15 [financialjuice] Fed bids for 3-Month bills total $7.3 bln
+- 12/08 01:16 [financialjuice] Fed bids for 6-Month bills total $6.3 bln
+- 12/08 01:16 [financialjuice] ECB's Boone: Central bank must act swiftly when expectations drift.
+- 12/08 01:17 [financialjuice] ECB's Boone: Markets have remained orderly so far.
+- 12/08 01:17 [financialjuice] ECB's Boone: There's risk of abrupt repricing
+- 12/08 01:18 [financialjuice] ECB's Boone: ECB must monitor financial stability risks closely
+- 12/08 01:18 [financialjuice] ECB's Boone: ECB must stand ready to adjust all instruments
+- 12/08 01:18 [financialjuice] ECB's Boone: Euro has larger role to play in a fragmented world.
+- 12/08 01:18 [financialjuice] ECB's Boone: ECB action can't replace fiscal decline
+- 12/08 01:29 [financialjuice] ECB's Boone: ECB helping by preventing energy from fanning prices
+- 12/08 01:29 [financialjuice] ECB's Boone: Stable rule of law is a strong advantage for the euro area, or euro area
+- 12/08 01:30 [financialjuice] ECB's Boone: Stable rule of law is a strong advantage for the euro area.
+- 12/08 01:30 [financialjuice] ❗ Nvidia, OpenAI and Microsoft unite to make AI agents more useful. $NVDA $MSFT
+- 12/08 01:31 [financialjuice] ECB's Boone: Price stability will be my top priority.
+- 12/08 01:31 [financialjuice] China able to meet energy demand this winter - Xinhua
+- 12/08 01:31 [financialjuice] ECB's Boone: ECB must be independent to fulfil its mandate
+- 12/08 01:32 [financialjuice] US 3-MONTH BILL BID-TO-COVER ACTUAL 2.61 (FORECAST -, PREVIOUS 2.700) $MACRO
+- 12/08 01:32 [financialjuice] US 3-MONTH BILL HIGH YIELD ACTUAL 4.255% (FORECAST -, PREVIOUS 4.220%) $MACRO
+- 12/08 01:32 [financialjuice] US 6-MONTH BILL HIGH YIELD ACTUAL 4.390% (FORECAST -, PREVIOUS 4.370%) $MACRO
+- 12/08 01:32 [financialjuice] US 6-MONTH AWARDED HIGH ACTUAL 29.270% (FORECAST -, PREVIOUS 67.430%) $MACRO
+- 12/08 01:32 [financialjuice] US 6-MONTH BILL BID-TO-COVER ACTUAL 2.830 (FORECAST -, PREVIOUS 2.970) $MACRO
+- 12/08 01:32 [financialjuice] US 3-MONTH AWARDED HIGH ACTUAL 87.670% (FORECAST -, PREVIOUS 13.500%) $MACRO
+- 12/08 01:33 [financialjuice] US 3-Month Bill Auction High Yield 4.255% Sells $95 bln Bid-to-cover 2.61 Awards 87.67% of bids at high
+- 12/08 01:33 [financialjuice] ECB's Boone: No ECB official can take instructions from a government
+- 12/08 01:34 [financialjuice] US 6-Month Bill Auction High Yield 4.390% Bid-to-cover 2.83 Sells $82 bln Awards 29.27% of bids at high
+- 12/08 01:50 [financialjuice] Nvidia, Microsoft, OpenAI form consortium focused on ensuring users can exchange data between various AI agents $NVDA $MSFT
+- 12/08 01:58 [financialjuice] Stocks of crude oil in the US SPR fell to 267.1 mln barrels last week, lowest level on record
+- 12/08 02:03 [financialjuice] JPMorgan in talks to integrate card payments - The Information. $JPM
+- 12/08 02:03 [financialjuice] JPMorgan in talks with AI firms to integrate card payments by personal agents - The Information. $JPM
+- 12/08 02:06 [financialjuice] Nvidia taps Russell Reynolds to find chief compliance officer. $NVDA
+- 12/08 02:07 [financialjuice] OPEC's November crude production slipped on Saudi setback - Survey.
+- 12/08 02:08 [financialjuice] OPEC's November crude production slipped by 610,000 bpd on Saudi setback - Survey
+- 12/08 02:12 [financialjuice] Chinese filings show Nvidia made secret 2020 agreement with Chinese government that helped state-controlled firms bypass US export controls to buy thousands of chips - CBS News. $NVDA
+- 12/08 02:19 [financialjuice] House GOP leaders prepare to advance bare-bones funding bill - Politico
+- 12/08 02:22 [financialjuice] ECB's Brunnermeier: Europe's citizens and firms need stable prices.
+- 12/08 02:22 [financialjuice] ECB's Brunnermeier: ECB must deliver worry-free inflation. ECB must be agile.
+- 12/08 02:24 [financialjuice] ECB's Brunnermeier: No model is a crystal ball, the ECB must be pragmatic
+- 12/08 02:24 [financialjuice] ECB's Brunnermeier: The ECB toolkit is broad.
+- 12/08 02:24 [financialjuice] ECB's Brunnermeier: Affordability will test Europe's resilience
+- 12/08 02:24 [financialjuice] ECB's Brunnermeier: The ECB must bring inflation to 2% in a timely manner
+- 12/08 02:25 [financialjuice] ECB's Brunnermeier: Building up fiscal buffers is crucial
+- 12/08 02:29 [financialjuice] ECB's Brunnermeier: Defense buildup will create demand and inflation.
+- 12/08 02:30 [financialjuice] ECB's Brunnermeier: Defense investment to also create extra supply. More supply could in turn reduce price pressure
+- 12/08 02:30 [financialjuice] ECB's Brunnermeier: Relying on one single model would be a mistake.
+- 12/08 02:39 [financialjuice] Munich Re: Took all internet-facing systems offline worldwide after cyber-attacks on several group entities last week; today performing a controlled restart to bring services back online step by step
+- 12/08 02:42 [financialjuice] ECB's Brunnermeier: Prudent to position the euro as a dollar alternative
+- 12/08 02:51 [financialjuice] WATCH: Tucker Carlson's Interview with Iran's Foreign Minister Araghchi 1 PM ET
+- 12/08 02:52 [financialjuice] IRGC Navy: Three oil tankers exploded and caught fire after colliding with naval mines in the Strait of Hormuz in the past hour - State Media
+- 12/08 02:55 [financialjuice] California Lawmakers Seek to Embed Safety Auditors in AI Companies - WSJ
+- 12/08 02:56 [financialjuice] California Lawmakers Seek to Embed Safety Auditors in AI Companies - WSJ. $ANT
+- 12/08 03:00 [financialjuice] Treasury WI 3y yield 4.827% before $58 billion auction
+- 12/08 03:01 [financialjuice] Congressional Democrats ramp up scrutiny of Elon Musk and data centers - WSJ
+- 12/08 03:02 [financialjuice] US Representative Jamie Raskin sent letters to Musk and GTS seeking details on their data-center projects, including environmental impacts - WSJ
+- 12/08 03:03 [financialjuice] US 3-YEAR NOTE HIGH YIELD ACTUAL 4.819% (FORECAST -, PREVIOUS 4.627%) $MACRO
+- 12/08 03:03 [financialjuice] US 3-YEAR NOTE BID-TO-COVER ACTUAL 2.740 (FORECAST -, PREVIOUS 2.530) $MACRO
+- 12/08 03:04 [financialjuice] US 3-Year Note Auction High Yield 4.819% [Stop-through 0.8 bps] Bid-to-cover 2.74 Sells $58 bln Awards 79.26% of bids at high Primary Dealers take 7.9% Direct 21.9% Indirect 70.2%
+- 12/08 03:24 [financialjuice] US Treasury Secretary Bessent and US Director of National Intelligence Clayton to discuss Iran economy Tuesday - Fox Business
+- 12/08 03:24 [financialjuice] Trump: If Democrats force shutdown, troops will be removed - Truth Social
+- 12/08 03:25 [financialjuice] Trump: If shutdown we move troops from Asia, Europe and Africa
+- 12/08 03:25 [financialjuice] Trump: If there is a shutdown, we won't be able to aid Ukraine - Truth Social
+- 12/08 03:27 [financialjuice] ECB's De Cos backed by EU Economic Committee to become ECB president
+- 12/08 03:27 [financialjuice] Iran foreign minister Araghchi: Possible to reach peaceful settlement on nuclear issue - Tucker Carlson Interview
+- 12/08 03:39 [financialjuice] JD Vance: Huang isn't, and hasn't been, under investigation $NVDA
+- 12/08 03:39 [financialjuice] JD Vance: Would encourage Congress to strengthen export controls
+- 12/08 03:39 [financialjuice] Iran's Foreign Minister Araghchi: Iran and the US now in touch only through mediators
+- 12/08 03:45 [financialjuice] Vance: We don't feel the risk to troops meets the level where major combat operations are justified
+- 12/08 03:46 [financialjuice] JD Vance on downed F-16: Sometimes there is acceleration of activity there that does increase danger
+- 12/08 03:46 [financialjuice] JD Vance on Iran: Not in stage of major combat operations
+- 12/08 04:02 [financialjuice] Iran's Foreign Minister Araghchi: Iran ready for IAEA steps if US nuclear talks resume
+- 12/08 04:31 [financialjuice] NYMEX WTI crude Jan. futures settle at $81.59 a barrel, down $1.56, 1.88%
+- 12/08 04:31 [financialjuice] NYMEX WTI crude Jan. futures settle at $81.59 a barrel
+- 12/08 04:31 [financialjuice] NYMEX diesel Jan. futures settle at $3.3659 a gallon
+- 12/08 04:31 [financialjuice] NYMEX gasoline Jan. futures settle at $2.4385 a gallon
+- 12/08 04:33 [financialjuice] NYMEX Nat Gas Jan. futures settle at $3.4770/MMBtu
+- 12/08 04:50 [financialjuice] Brent crude futures settle at $89.89/bbl, down $1.74, 1.9%
+- 12/08 05:00 [financialjuice] US CONSUMER CREDIT ACTUAL 6.154B (FORECAST 13.1B, PREVIOUS 27.84B) $MACRO
+- 12/08 05:04 [financialjuice] US Consumer Credit October Report
+- 12/08 05:08 [financialjuice] UKMTO: Received a report of an incident 9 nm northeast of Oman's Khasab; LNG tanker struck by an unknown projectile while transiting the Strait of Hormuz outbound
+- 12/08 05:14 [financialjuice] Putin allows ING Bank to sell stake in Russian unit
+- 12/08 05:18 [financialjuice] Canada's PM Carney: More steps may be needed to support the domestic auto industry
+- 12/08 05:19 [financialjuice] LIVE: Trump hosts the Kennedy Center Honors Medallion Ceremony from the Oval Office
+- 12/08 05:23 [financialjuice] Tuesday FX Options Expiries
+- 12/08 05:30 [financialjuice] Iran's Foreign Minister Araghchi: Iran does not want war, seeks a deal ensuring real peace, but is more prepared than ever to fight back hard
+- 12/08 05:30 [financialjuice] Iran's Foreign Minister Araghchi: A fair and equitable plan is on the table, it is time for a decision
+- 12/08 05:49 [financialjuice] US Senate Minority Leader Schumer: Democrats to write a new tax code
+- 12/08 05:51 [financialjuice] ❗ MOC IMBALANCE S&P 500: 746.1 MLN NASDAQ 100: 606.7 MLN DOW 30: 623.2 MLN MAG 7: 392.0 MLN $MACRO
+- 12/08 05:56 [financialjuice] Nvidia's Teter December 2nd house interview transcript is released $NVDA
+- 12/08 05:57 [financialjuice] Nvidia's Teter: I don't know what Jensen was thinking on devices $NVDA
+- 12/08 05:57 [financialjuice] Nvidia's Teter confirmed Megaspeed cut off to Huang immediately $NVDA
+- 12/08 05:58 [financialjuice] Nvidia's Teter refers to Jensen taking personal devices to China $NVDA
+- 12/08 05:59 [financialjuice] Nvidia's Teter: Employees get training on device security
+- 12/08 05:59 [financialjuice] Nvidia's Teter: Little surprised Jensen took devices to China
+- 12/08 06:00 [financialjuice] Nvidia's Teter: Employees usually take loaners to China trips $NVDA
+- 12/08 06:01 [financialjuice] Nvidia's Teter: I'd heard Jensen had clearance $NVDA
+- 12/08 06:02 [financialjuice] Nvidia's Teter: Nvidia has rejected firms wanting to do military work $NVDA
+- 12/08 06:02 [financialjuice] Nvidia's Teter: Found Alice Huang had Hong Kong residence in 2025 $NVDA
+- 12/08 06:03 [financialjuice] Nvidia General Counsel Teter: Company did not inform us govt Megaspeed was placed on its no sell list in June 2025 $NVDA
+- 12/08 06:05 [financialjuice] Nvidia General Counsel Teter: Company added Megaspeed to its no sell list after Megaspeed denied Nvidia access to its Malaysian facilities for compliance checks $NVDA
+- 12/08 06:10 [financialjuice] Nvidia's Teter: Singapore Government unhappy with Nvidia SEC filings $NVDA
+- 12/08 06:11 [financialjuice] Nvidia's Teter: US requested records on Megaspeed in late 2024, was doing post-shipment verification on Megaspeed $NVDA
+- 12/08 06:11 [financialjuice] Nvidia: Did not try to prevent US Govt Megaspeed blacklisting $NVDA
+- 12/08 06:12 [financialjuice] Nvidia's Teter: Nvidia gave Megaspeed shipping records to US agency $NVDA
+- 12/08 06:12 [financialjuice] Nvidia's Teter: Block of Megaspeed might not block affiliates $NVDA
+- 12/08 06:13 [financialjuice] Nvidia General Counsel: Megaspeed ownership structure and lack of revenue did not raise red flags while being onboarded as Nvidia customer $NVDA
+- 12/08 06:14 [financialjuice] Nvidia General Counsel: Megaspeed ownership structure and lack of revenue did not raise red flags while being onboarded as Nvidia customer - Transcript. $NVDA
+- 12/08 06:15 [financialjuice] Nvidia General Counsel: Learned of Alice Huang in spring or summer 2025 when notified of meeting involving CEO Jensen Huang and Megaspeed lawyer about Singaporean investigation into her - Transcript. $NVDA
+- 12/08 06:17 [financialjuice] Nvidia General Counsel: Raised concerns with Commerce Department that Chinese companies might object to extensive licensing conditions for Nvidia's H200 chips - Transcript. $NVDA
+- 12/08 06:18 [financialjuice] Stocks Drop as Nvidia Faces Increasing Pressure – US Market Wrap
+- 12/08 06:21 [financialjuice] Nvidia's Teter: I've spoken to Lutnick a few times - Transcript. $NVDA
+- 12/08 06:24 [financialjuice] AT&T – Updated 2026 Outlook
+- 12/08 06:25 [financialjuice] Stifel initiates Meta at Buy, top pick; PT $765 $META
+- 12/08 06:25 [financialjuice] Stifel initiates Amazon at Buy, top pick; PT $325 $AMZN
+- 12/08 06:26 [financialjuice] Nvidia's Teter: I've spoken with FBI agents on a number of occasions, conversations were related to other things $NVDA
+- 12/08 06:27 [financialjuice] Nvidia has sold "a tiny bit" of H20 chips to China $NVDA
+- 12/08 06:28 [financialjuice] Nvidia's Teter: Jensen didn't support Alice getting Nvidia job $NVDA
+- 12/08 06:31 [financialjuice] Nvidia's Teter: Megaspeed told Nvidia it was under Malaysia probe $NVDA
+- 12/08 06:35 [financialjuice] Nvidia's Teter: US didn't raise national security concerns to him $NVDA
+- 12/08 06:35 [financialjuice] Nvidia's Teter: I don't have security clearance $NVDA
+- 12/08 06:39 [financialjuice] Nvidia's Teter: Nvidia employees have flagged chip diversion concerns $NVDA
+- 12/08 06:45 [financialjuice] NEW ZEALAND MANUFACTURING SALES ACTUAL 0% (FORECAST -, PREVIOUS 0.8%) $MACRO
+- 12/08 06:46 [financialjuice] Nvidia's Teter surprised when Huang doesn't remember something. $NVDA
+- 12/08 06:47 [financialjuice] NEW Zealand Q3 Manufacturing Sales Report
+- 12/08 06:48 [financialjuice] Top US commander asks what 'victory' in Iran looks like, underscoring confusion over Trump's strategy - CNN
+- 12/08 06:50 [financialjuice] Senate Democrat Blumenthal: Nvidia upped donation for Trump ballroom from $5 million to $25 million around time of H200 China authorization $NVDA
+- 12/08 06:52 [financialjuice] SK Hynix Considers In-Memory Computing for Next-Gen HBM - Chosun news
+- 12/08 07:06 [financialjuice] JPJ (TCM): number of offer shares under global offering 145 million H-shares
+- 12/08 07:16 [financialjuice] US State Department payment tool shuts down after hack - NBC News
+- 12/08 07:42 [financialjuice] Neso issues electricity margin alert from 07:00 to 12:00, December 8
+- 12/08 07:57 [financialjuice] Amazon set to develop UK’s largest data center on former Redcar steelworks site - ITV News
+- 12/08 08:00 [financialjuice] S. KOREAN CURRENT ACCOUNT BAL NSA ACTUAL 50.359B (FORECAST -, PREVIOUS 61.46B) $MACRO
+- 12/08 08:00 [financialjuice] S. Korea jan-oct current account surplus at provisional $391.02 billion vs $91.45 billion year earlier:
+- 12/08 08:00 [financialjuice] S.Korea October current account surplus provisional $50.36 billion vs $61.46 billion in September: central bank
+- 12/08 08:03 [financialjuice] Colombia inflation stood at 0.37% last month: government statistics agency
+- 12/08 08:03 [financialjuice] Colombia annual inflation stood at 6.62% through last month: government statistics agency
+- 12/08 08:25 [financialjuice] US defense secretary Pete Hegseth: military support for Ukraine to stop if Congress fails budget deal - WSJ
+- 12/08 08:30 [financialjuice] JAPANESE AVERAGE CASH EARNINGS YOY ACTUAL 3.6% (FORECAST 3.8%, PREVIOUS 4.6%) $MACRO
+- 12/08 08:30 [financialjuice] JAPANESE OVERTIME PAY ACTUAL 4.0% (FORECAST -, PREVIOUS 3.6% ,REVISION 5.0%) $MACRO
+- 12/08 08:30 [financialjuice] JAPANESE ALL HOUSEHOLD SPENDING YOY ACTUAL -1.5% (FORECAST -2.2%, PREVIOUS -6.8%) $MACRO
+- 12/08 08:30 [financialjuice] Japan October overtime pay rises 4% yr/yr: govt
+- 12/08 08:30 [financialjuice] Japan October total cash earnings rise 3.6% year-on-year: govt
+- 12/08 08:30 [financialjuice] Japan October inflation-adjusted real wages rise 0.9% yr/yr: govt
+- 12/08 08:30 [financialjuice] Japan Oct household spending falls 1.5% year/year: govt
+- 12/08 08:30 [financialjuice] Japan October household spending down 1.4% year/year: govt (poll -2.1%)
+- 12/08 08:30 [financialjuice] JAPANESE ALL HOUSEHOLD SPENDING MOM ACTUAL 1.9% (FORECAST -, PREVIOUS -2.8%) $MACRO
+- 12/08 08:31 [financialjuice] Japan October household spending rises 1.9% month-on-month: government (Poll: +0.5%)
+- 12/08 08:33 [financialjuice] Japan Oct household spending falls 1.4% year/year, government says vs poll of -2.1%
+- 12/08 08:40 [financialjuice] Mexico's avocado producers association: US Department of Agriculture operations continue as usual in Michoacan
+- 12/08 08:40 [financialjuice] Mexico's avocado producers association: measures taken earlier today are purely preventive, not a halt of operations
+- 12/08 08:50 [financialjuice] ❗ JAPANESE CURRENT ACCOUNT NSA YEN ACTUAL 1903.4B (FORECAST 2762.7B, PREVIOUS 2,372.3B) $MACRO
+- 12/08 08:50 [financialjuice] ‼ BREAKING: JAPANESE GDP REV QOQ ANNUALISED ACTUAL -0.8% (FORECAST -0.1%, PREVIOUS -0.1%) $MACRO
+- 12/08 08:50 [financialjuice] Japan Oct unadjusted current account surplus 1.9 trillion yen: MOF (poll +2.77 trillion yen)
+- 12/08 08:50 [financialjuice] Japan Q3 revised real GDP annualized declines 0.8% (preliminary -0.1%, poll 0.0%)
+- 12/08 08:50 [financialjuice] ❗ JAPANESE GDP REVISED QOQ ACTUAL -0.2% (FORECAST 0%, PREVIOUS 0.0%) $MACRO
+- 12/08 08:50 [financialjuice] Japan Q3 revised real GDP contracts 0.2% qtr/qtr (prelim 0.0%, poll 0.0%)
+- 12/08 08:50 [financialjuice] Japan Q3 revised capex rises 1.8% quarter-on-quarter (prelim 1.6%, poll 1.7%)
+- 12/08 08:50 [financialjuice] JAPANESE GDP DEFLATOR FINAL YOY ACTUAL 2.5% (FORECAST 2.4%, PREVIOUS 2.4%) $MACRO
+- 12/08 08:51 [financialjuice] Japan Q3 revised private consumption down 0.2% quarter on quarter (prelim -0.3%)
+- 12/08 08:51 [financialjuice] Japan Q3 revised external demand contribution to GDP -0.7 percentage point (prelim -0.6 percentage point)
+- 12/08 08:51 [financialjuice] JAPANESE BANK LENDING YOY ACTUAL 5.1% (FORECAST -, PREVIOUS 5.2%) $MACRO
+- 12/08 08:51 [financialjuice] Japan November outstanding bank loans rise 5.1% year on year: BOJ
+- 12/08 08:51 [financialjuice] Japan Q3 revised domestic demand contribution +0.5 percentage point preliminary +0.6 percentage point
+- 12/08 09:01 [financialjuice] UK BRC RETAIL SALES YOY ACTUAL 0.2% (FORECAST 1.2%, PREVIOUS 1.1%) $MACRO
+- 12/08 09:01 [financialjuice] Barclays: UK November consumer spending rises 2.6% yy, fastest since April 2025, up from 2.3% in October
+- 12/08 09:01 [financialjuice] Barclays: Consumer confidence in personal finance drops to lowest since October 2025
+- 12/08 09:01 [financialjuice] British Retail Consortium like-for-like sales in November up 0.2% year-on-year vs 1.1% in October
+- 12/08 09:01 [financialjuice] British Retail Consortium total sales in November rise 0.6% year on year versus 1.5% in October
+- 12/08 09:20 [financialjuice] Trump administration acts to enhance cyber threat disclosure
+- 12/08 09:25 [financialjuice] China PBOC forecast to fix yuan midpoint at 6.6635 per dollar: estimate
+- 12/08 09:28 [financialjuice] Pentagon official Brigadier General Tad Clark and Air Force staff officer attend Zhuhai airshow to bolster military communications and strategic stability with China
+- 12/08 09:30 [financialjuice] AUSTRALIAN NAB BUSINESS CONFIDENCE ACTUAL -19 (FORECAST -, PREVIOUS -15) $MACRO
+- 12/08 09:30 [financialjuice] AUSTRALIAN NAB BUSINESS CONDITIONS ACTUAL -11 (FORECAST -, PREVIOUS -2) $MACRO
+- 12/08 09:30 [financialjuice] Australia Nov business confidence index drops to -19 from -15 in Oct: NAB
+- 12/08 09:30 [financialjuice] Australia Nov business conditions index drops to -11 from -1 in Oct: NAB
+- 12/08 09:35 [financialjuice] Trump on using TikTok settlement for arch: I am entitled to use it to enhance Washington
+- 12/08 09:43 [financialjuice] Trump: government shutdown means no funds for Ukraine, Japan, South Korea
+- 12/08 09:47 [financialjuice] Trump: if Fed hikes rates, I would respond unhappily
