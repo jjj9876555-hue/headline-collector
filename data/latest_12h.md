@@ -7,163 +7,227 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近12時間
-生成: 2026-12-09 16:02 JST／対象: 12/09 04:02 〜 12/09 16:02 JST（時刻はすべて日本時間）
+生成: 2026-12-10 07:17 JST／対象: 12/09 19:17 〜 12/10 07:17 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 143 | 12/09 04:02 | 12/09 16:00 | 39分（14:10→14:49） |
+| financialjuice | 207 | 12/09 19:37 | 12/10 05:51 | 39分（19:37→20:17） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 143 行（統合前 143 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 207 行（統合前 211 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/09 04:02 [financialjuice] New Zealand Treasury to offer NZ$700m bonds in January
-- 12/09 04:06 [financialjuice] US November budget deficit $184b - CBO Estimate.
-- 12/09 04:31 [financialjuice] NYMEX WTI Crude Jan. futures settle at $82.29 a barrel, up 70 cents, 0.86%.
-- 12/09 04:31 [financialjuice] NYMEX Gasoline Jan. futures settle at $2.4876 a gallon.
-- 12/09 04:31 [financialjuice] NYMEX Diesel Jan. futures settle at $3.4046 a gallon.
-- 12/09 04:32 [financialjuice] NYMEX Nat Gas Jan. futures settle at $3.6070/MMBtu.
-- 12/09 04:54 [financialjuice] Afghanistan Ministry of Defense: Afghanistan carried out airstrikes in Pakistan’s Balochistan province in retaliation for Pakistani strikes on Monday night.
-- 12/09 04:57 [financialjuice] Brent Crude futures settle at $90.75/bbl, up 86 cents, 0.96%.
-- 12/09 05:02 [financialjuice] The US invites oil traders to discuss boosting Middle East energy flows.
-- 12/09 05:06 [financialjuice] Citi: Made significant progress in strengthening our risk management, controls and data capabilities across firm $C
-- 12/09 05:13 [financialjuice] Apple engineers working to resolve software and hardware snags. $AAPL
-- 12/09 05:13 [financialjuice] Apple aims for consumer release of higher-end HomeView in 2027 $AAPL
-- 12/09 05:13 [financialjuice] Apple pushes to launch its AI-powered tabletop robot next year $AAPL
-- 12/09 05:18 [financialjuice] Sen. Warren expects chip measures to make it into defense bill - Politico
-- 12/09 05:19 [financialjuice] Elizabeth Warren expects chip measures to make it into defense bill - Politico
-- 12/09 05:20 [financialjuice] US Intelligence Chief Clayton: Need to move ASAP to post-quantum encryption
-- 12/09 05:23 [financialjuice] Wednesday FX Options Expiries
-- 12/09 05:31 [financialjuice] Bill Gates was spotted saying hello to Sen. Bernie Sanders in the Senate subway - Punchbowl Reporter.
-- 12/09 06:01 [financialjuice] Morgan Stanley cuts Q1 Dated Brent forecast by $5 to $95/barrel $MS
-- 12/09 06:02 [financialjuice] Supermicro not charged in US DoJ superseding indictment: Did not sell export-controlled products to restricted parties or locations; blocked Megaspeed in February 2025, never a customer $SMCI
-- 12/09 06:04 [financialjuice] Supermicro: 3 individuals charged no longer tied to company $SMCI
-- 12/09 06:16 [financialjuice] S&P 500 Rebounds as Tech Volatility Keeps Traders Cautious Ahead of Fed Decision – US Market Wrap
-- 12/09 06:22 [financialjuice] ServiceNow expects post-quantum cryptography product in Q1 2027
-- 12/09 06:45 [financialjuice] US API CRUDE STOCK CHANGE ACTUAL 2.2M (FORECAST 1.5M, PREVIOUS -1.191M) $MACRO
-- 12/09 06:45 [financialjuice] US API CUSHING STOCK CHANGE ACTUAL -0.4M (FORECAST -, PREVIOUS -0.8M) $MACRO
-- 12/09 06:46 [financialjuice] US API DISTILLATE STOCK CHANGE ACTUAL 5.3M (FORECAST -, PREVIOUS 1.6M) $MACRO
-- 12/09 06:46 [financialjuice] US API GASOLINE STOCK CHANGE ACTUAL 5.1M (FORECAST -, PREVIOUS 2.908M) $MACRO
-- 12/09 06:46 [financialjuice] Fitch Ratings North America Technology Outlook: Rising AI capex benefits semiconductors, IT hardware
-- 12/09 07:05 [financialjuice] Meta: no changes to Andrew Bosworth’s responsibilities as CTO overseeing AI transformation, Reality Labs, and future bets like robotics
-- 12/09 07:06 [financialjuice] Meta: aligned with current practice at most peer firms, which don’t designate their CTOs as section 16 officers
-- 12/09 07:07 [financialjuice] Meta spokesperson: board reviews section 16 officer designations annually, determines specific designation no longer needed
-- 12/09 07:17 [financialjuice] Saudi civil defense issues warning of possible threat in Riyadh
-- 12/09 07:22 [financialjuice] Saudi civil defense issues warning of possible hazard in Eastern Province
-- 12/09 07:24 [financialjuice] IDB approves Venezuela loan under special development finance window, register shows
-- 12/09 07:24 [financialjuice] IDB authorized $2.87 billion loan for Venezuela on December 4, project register shows
-- 12/09 07:25 [financialjuice] Reporter observes missile descending over central Riyadh
-- 12/09 07:26 [financialjuice] Altagas CEO: Ridley Island energy export terminal may reach full 500,000 bpd capacity by late 2030s
-- 12/09 07:29 [financialjuice] Smoke rises above central Riyadh Olaya neighborhood: witness source
-- 12/09 07:31 [financialjuice] Saudi civil defense: danger subsided in Riyadh and Eastern Province
-- 12/09 07:34 [financialjuice] Reserve Bank of NZ: governor attended and led all monetary policy committee meetings
-- 12/09 07:56 [financialjuice] Trump's AI task force to hold cybersecurity and critical infrastructure roundtable at White House Wednesday: Politico citing administration officials
-- 12/09 07:56 [financialjuice] Trump's al task force to hold cybersecurity and critical infrastructure roundtable at White House on Wednesday: Politico, citing administration officials
-- 12/09 07:58 [financialjuice] Roundtable led by DNI Clayton, OPM Director Kupor with VP Vance, JPMorgan's Dimon and Goldman Sachs' Solomon attending: Politico
-- 12/09 08:00 [financialjuice] S. KOREAN GDP QOQ REVISED ACTUAL 1.1% (FORECAST 1%, PREVIOUS 1.0%) $MACRO
-- 12/09 08:00 [financialjuice] S. KOREAN GDP YOY REVISED ACTUAL 3.5% (FORECAST 3.4%, PREVIOUS 3.4%) $MACRO
-- 12/09 08:00 [financialjuice] S. Korea revises Q3 GDP up 1.1% q/q vs 1.0% estimated earlier: central bank
-- 12/09 08:00 [financialjuice] Tankan: Japan non-manufacturing index steady at +35 in December
-- 12/09 08:00 [financialjuice] Tankan: Japan manufacturers index rises 23 in December vs 27 in November
-- 12/09 08:00 [financialjuice] S. Korea revises Q3 GDP growth to 3.5% y/y vs 3.4% earlier estimate: central bank
-- 12/09 08:00 [financialjuice] S.Korea revises Q3 facilities investment to +4.6% q/q versus earlier 4.1% estimate: central bank
-- 12/09 08:00 [financialjuice] Tankan: Japan manufacturers’ March index projected at 21, non-manufacturers at 30
-- 12/09 08:00 [financialjuice] S. Korea revises Q3 private consumption q/q to -0.2% from earlier estimate of -0.2%, central bank
-- 12/09 08:25 [financialjuice] Saudi-led coalition: air defences intercept and destroy two Houthi ballistic missiles targeting Riyadh
-- 12/09 08:26 [financialjuice] Saudi-led coalition: tower suffers significant damage
-- 12/09 08:48 [financialjuice] US Senate blocks attempt to halt Trump’s Saudi civilian nuclear deal
-- 12/09 08:49 [financialjuice] Venezuela's interim president Delcy Rodriguez appoints Ricardo Gomez as new electricity minister
-- 12/09 09:22 [financialjuice] China PBOC set yuan midpoint at 6.6698 per dollar: estimate
-- 12/09 09:43 [financialjuice] IMF: board approves $203 million under new extended credit facility for Niger
-- 12/09 09:53 [financialjuice] Taiwan overnight interbank rate starts at 0.814% versus 0.805% in prior session opening
-- 12/09 10:00 [financialjuice] ‼ BREAKING: NEW ZEALAND CASH RATE ACTUAL 3.00% (FORECAST 3%, PREVIOUS 2.75%) $MACRO
-- 12/09 10:01 [financialjuice] New Zealand Reserve Bank lifts OCR to 3.00%
-- 12/09 10:01 [financialjuice] OCR rises 25 basis points to 3%
-- 12/09 10:01 [financialjuice] Reserve Bank of New Zealand sets official cash rate at 3.0%
-- 12/09 10:02 [financialjuice] RBNZ: additional hikes in OCR likely needed
-- 12/09 10:02 [financialjuice] rbnz: future hikes depend on medium-term inflation outlook
-- 12/09 10:02 [financialjuice] RBNZ forecasts OCR at 3.23% in June 2027
-- 12/09 10:02 [financialjuice] RBNZ forecasts OCR at 3.42% in December 2027
-- 12/09 10:02 [financialjuice] RBNZ: Committee judges 25 basis point OCR hike at this meeting appropriate to guard against higher near-term inflation risk
-- 12/09 10:02 [financialjuice] rbnz: projects OCR at 3.47% in June 2028, 3.49% in December 2028
-- 12/09 10:02 [financialjuice] RBNZ: Risks to global economy remain significant, New Zealand recovery may be stronger or weaker than expected
-- 12/09 10:02 [financialjuice] RBNZ: inflation forecast to hit 4.3% in December quarter before easing into target range by mid-2027
-- 12/09 10:02 [financialjuice] RBNZ: earlier OCR hikes gradually reflecting in borrowing costs for households and companies
-- 12/09 10:02 [financialjuice] RBNZ: inflation expectations at longer horizons stay near 2%, wage growth remains contained
-- 12/09 10:02 [financialjuice] RBNZ: labour market weak with high unemployment and modest wage growth limiting inflation pressure
-- 12/09 10:02 [financialjuice] RBNZ minutes: members agree further hikes likely if inflation pressures develop as expected
-- 12/09 10:03 [financialjuice] RBNZ minutes: committee agrees to raise OCR by 25 basis points to 3 percent
-- 12/09 10:03 [financialjuice] RBNZ minutes: central projection indicates more tightening soon, timing and scale of increases remain uncertain
-- 12/09 10:03 [financialjuice] RBNZ minutes: committee observed rise would lift OCR near central estimate of long-term neutral rate
-- 12/09 10:03 [financialjuice] RBNZ minutes: further hikes likely if inflation pressures develop as expected
-- 12/09 10:03 [financialjuice] RBNZ minutes: judged financial stability concerns did not limit this monetary policy decision
-- 12/09 10:04 [financialjuice] Rbnz minutes: domestic financial conditions stay relatively accommodative
-- 12/09 10:04 [financialjuice] RBNZ minutes: excess capacity continues in economy
-- 12/09 10:04 [financialjuice] RBNZ minutes: inflation forecast to return within target band by mid-2027
-- 12/09 10:21 [financialjuice] China cbank pumps 242.5 billion yuan via overnight reverse repos at 1.25%: statement
-- 12/09 10:30 [financialjuice] ‼ BREAKING: CHINESE CPI YOY ACTUAL 0.6% (FORECAST 0.6%, PREVIOUS 0.7%) $MACRO
-- 12/09 10:30 [financialjuice] ❗ CHINESE PPI YOY ACTUAL 5.3% (FORECAST 5.2%, PREVIOUS 5.7%) $MACRO
-- 12/09 10:30 [financialjuice] China November consumer price index rises 0.6% from year ago in line with poll
-- 12/09 10:30 [financialjuice] China November producer prices fall 0.3% month-on-month
-- 12/09 10:30 [financialjuice] CHINESE CPI MOM ACTUAL -0.2% (FORECAST -, PREVIOUS 0.0%) $MACRO
-- 12/09 10:30 [financialjuice] China: November food CPI down 3.7% from a year earlier; non-food CPI up 1.6%
-- 12/09 10:31 [financialjuice] China November CPI declines 0.2% from prior month in line with poll
-- 12/09 10:32 [financialjuice] Saudi civil defence: 13 injured in projectile strike on Riyadh tower
-- 12/09 10:34 [financialjuice] Saudi civil defence: Riyadh tower attack wounds seven Saudis, six foreign residents
-- 12/09 10:34 [financialjuice] Japan chief cabinet secretary Kihara: currency fluctuations driven by multiple factors
-- 12/09 10:34 [financialjuice] Japan chief cabinet secretary Kihara: will not comment on currency fluctuations
-- 12/09 10:34 [financialjuice] Japan chief cabinet secretary Kihara: closely monitoring forex moves with heightened urgency
-- 12/09 10:35 [financialjuice] Japan chief cabinet secretary Kihara: BoJ monetary policy not aimed at forex market
-- 12/09 10:35 [financialjuice] Japan chief cabinet secretary Kihara: expect BoJ to implement suitable monetary policy to sustainably, stably achieve 2% inflation target, collaborating closely with government
-- 12/09 10:37 [financialjuice] Japan chief cabinet secretary Kihara: will oversee forex market following Japan-US statement
-- 12/09 10:39 [financialjuice] Japan chief cabinet secretary Kihara: up to BoJ to determine monetary policy details
-- 12/09 10:40 [financialjuice] S.Korea central bank says sells two-year monetary stabilization bonds at 3.760% yield
-- 12/09 11:03 [financialjuice] China's six-month and one-year yuan implied volatility hit highest level since June
-- 12/09 11:09 [financialjuice] RBNZ's Silk: higher OCR path is a forecast, not a guarantee
-- 12/09 11:10 [financialjuice] RBNZ's Silk: risks present on both sides for OCR path
-- 12/09 11:13 [financialjuice] RBNZ’s Silk: monitoring impact of weaker NZ$ on inflation
-- 12/09 11:14 [financialjuice] RBNZ’s Silk: New Zealand dollar backing export industries
-- 12/09 11:15 [financialjuice] RBNZ's Silk: economy has significant unused capacity
-- 12/09 11:16 [financialjuice] RBNZ's Conway: increase in NZ$ today is pleasing
-- 12/09 11:17 [financialjuice] RBNZ's Silk: several factors must align before considering intervention on NZ$
-- 12/09 11:17 [financialjuice] RBNZ’s Silk: not something under consideration now
-- 12/09 11:19 [financialjuice] RBNZ’s Silk: economic rebound is slowly expanding
-- 12/09 11:27 [financialjuice] RBNZ's Silk: hoping for greater transmission from increased OCR to deposit rates
-- 12/09 11:27 [financialjuice] RBNZ's Conway: not starting an aggressive rate hike cycle, a measured rise
-- 12/09 11:28 [financialjuice] RBNZ's Conway: Not aiming to suppress demand in economy
-- 12/09 11:31 [financialjuice] Senate unveils text of temporary funding bill to prevent government shutdown
-- 12/09 11:31 [financialjuice] RBNZ's Silk: financial conditions remain generally accommodative
-- 12/09 11:34 [financialjuice] RBNZ's Conway: Don’t anticipate hikes at each meeting
-- 12/09 11:49 [financialjuice] US lawmakers propose $12.5 billion for FAA air traffic control upgrades after nationwide groundstop last month
-- 12/09 11:58 [financialjuice] Trump aide Natalie Harp emailed Fed board members demanding interest-rate reductions: CNBC
-- 12/09 12:02 [financialjuice] Saudi-led coalition: air defences intercept and destroy Houthi cruise missile targeting western Saudi Arabia
-- 12/09 12:03 [financialjuice] Saudi-led coalition: intercepts and destroys two Houthi drones aimed at Riyadh
-- 12/09 12:37 [financialjuice] China finance ministry offers 7-year bonds at 1.3281% yield: traders
-- 12/09 12:38 [financialjuice] China finance ministry offers 3-month bills at 1.0980% yield: traders
-- 12/09 13:08 [financialjuice] Kazakhstan's net gold and foreign currency reserves $60.01 billion in November, down 3.2% month on month: Crank
-- 12/09 13:33 [financialjuice] China finance ministry issues extra 2-year treasury bonds tendered in Hong Kong with minimum acceptance price of RMB 100.23: statement
-- 12/09 13:58 [financialjuice] China to restart issuing electronic border area permits for Tibet's Shigatse from Dec. 10
-- 12/09 14:03 [financialjuice] Japan lodges formal protest against U.S. demands for funding nuclear small modular reactors and critical mineral projects - FT
-- 12/09 14:04 [financialjuice] Japanese trade minister Ryosei Akazawa sends US commerce secretary Howard Lutnick two letters urging withdrawal of funding request - FT
-- 12/09 14:10 [financialjuice] Alchera lands 898 mln won contract
-- 12/09 14:49 [financialjuice] Iran’s foreign minister Aragchi: confident Iraqi allies won’t permit US sanctions or blockade on Iran - SNN
-- 12/09 14:49 [financialjuice] Iran's foreign minister Aragchi: we won't meddle in Iraqi affairs but ready to assist unity between Baghdad and Kurdistan region if requested - SNN
-- 12/09 15:19 [financialjuice] BoJ's Governor Ueda: I can't say in advance what treasury payments will be
-- 12/09 15:20 [financialjuice] BoJ's Ueda: A 25 bps rate hike will increase the interest the BoJ pays on reserves piled with the central bank by 1 trillion Yen per year
-- 12/09 15:24 [financialjuice] BoJ Gov Ueda: Japan needs to boost supply capacity to achieve sustained growth
-- 12/09 15:26 [financialjuice] BoJ Gov Ueda: Raising rates will contribute to stably achieving 2% inflation
-- 12/09 15:45 [financialjuice] RBC cuts Micron's target price to $1000 from $1500
-- 12/09 15:57 [financialjuice] French finance minister Lescure: 2026 GDP growth will be close to 0.2%
-- 12/09 15:58 [financialjuice] France Fin. Min. Lescure: GDP growth in 2027 will likely be 0.5%
-- 12/09 15:58 [financialjuice] French Finance Minister Lescure: Given slower growth, the government needs €3 billion-€4 billion more
-- 12/09 15:59 [financialjuice] France Fin. Min. Lescure: Budget deficit in 2026 likely at 5.4% of GDP
-- 12/09 16:00 [financialjuice] GERMAN IMPORTS MOM SA ACTUAL 0.4% (FORECAST 0.3%, PREVIOUS 4.2%) $MACRO
-- 12/09 16:00 [financialjuice] GERMAN TRADE BALANCE SA ACTUAL 11.9B (FORECAST 17B, PREVIOUS 15.6B) $MACRO
-- 12/09 16:00 [financialjuice] GERMAN EXPORTS MOM SA ACTUAL -2.1% (FORECAST 0.3%, PREVIOUS 2.0%) $MACRO
+- 12/09 19:37 [financialjuice] Putin: Complete russian control over the Donetsk region remains one of the priority tasks
+- 12/09 19:37 [financialjuice] Putin: It is necessary to continue attacks on Ukraine's military-industrial complex and logistics facilities
+- 12/09 20:17 [financialjuice] ECB's Nagel: ECB may need another rate hike -Wirtschaftswoche reports
+- 12/09 20:52 [financialjuice] ECB's Nagel: Long-term inflation expectations are strongly anchored
+- 12/09 20:52 [financialjuice] ECB's Nagel: The ECB potentially has to act again in December.
+- 12/09 21:00 [financialjuice] US MBA MORTGAGE APPLICATIONS ACTUAL -0.8% (FORECAST -, PREVIOUS -3.6%) $MACRO
+- 12/09 21:17 [financialjuice] Poll: ECB deposit rate to peak at 3.00%, said 39 of 73 economists (vs 25 of 71 in November poll)
+- 12/09 21:17 [financialjuice] Poll: ECB to raise deposit rate to 2.75% in December, said all 73 economists.
+- 12/09 21:50 [financialjuice] House Intelligence Chairman Crawford: I won't prejudge the outcome of Huang's hearing $NVDA
+- 12/09 21:54 [financialjuice] House Intelligence Chairman Crawford, on Lutnick: I hope he'll respond to our invitation
+- 12/09 21:58 [financialjuice] Iran lets governors decide on office closures till December 21st - Fars
+- 12/09 22:00 [financialjuice] Secured Overnight Financing Rate 3.91% December 8 vs 3.91% December 7
+- 12/09 22:04 [financialjuice] Morning Juice - US Session Prep (9th December)
+- 12/09 22:09 [financialjuice] ECB’s Lane: Consumers convinced inflation will get to 2% in the mid-term
+- 12/09 22:10 [financialjuice] Megaspeed: Shuwei Shao has never been an employee of the company.
+- 12/09 22:21 [financialjuice] Oppenheimer cuts Oracle target price to $225 from $275
+- 12/09 22:23 [financialjuice] Megaspeed: Shuwei Shao is not, and has never been, an employee of the company. The company has never authorized Shao to act on its behalf in any capacity. Any activities conducted by Shao under the name of Megaspeed are entirely unrelated t…
+- 12/09 22:24 [financialjuice] US CPI Prep (December 10th)
+- 12/09 22:26 [financialjuice] Iran's Araghchi holds talks with the Iraqi president and Foreign Minister in Baghdad
+- 12/09 22:30 [financialjuice] Iran claims tanker hit mine in eastern Hormuz on Wednesday - Mehr.
+- 12/09 22:36 [financialjuice] EU proposes emergency 'kill switch’ cutoff to counter Chinese imports - WSJ
+- 12/09 22:36 [financialjuice] EU measures could respond to economic retaliation, interference from another country - WSJ.
+- 12/09 22:37 [financialjuice] Europe Readies ‘Kill Switch’ to Counter Chinese Imports - WSJ
+- 12/09 22:37 [financialjuice] EU would also press companies to diversify away from high-risk dependencies - WSJ
+- 12/09 22:37 [financialjuice] EU trade proposals don't explicitly mention China, and could also be used against the US - WSJ
+- 12/09 22:40 [financialjuice] German Chancellor Merz: Want to increase the control density in the Baltic Sea next year against the Russian shadow fleet
+- 12/09 22:45 [financialjuice] EU chiefs plan to meet China’s Xi at the G20 as trade tensions grow.
+- 12/09 22:55 [financialjuice] ASML's Reyn: The MATCH Act could lead to China countermeasures.
+- 12/09 22:55 [financialjuice] ASML's Reyn: China market access important for tech leadership.
+- 12/09 23:00 [financialjuice] Effective Fed Funds Rate 3.89% December 8 vs 3.89% December 7.
+- 12/09 23:02 [financialjuice] Google Gemini Agent to tap OpenAI and Anthropic models - Axios. %GOOGL $ANT
+- 12/09 23:22 [financialjuice] German Transport Minister: We see a good chance of European agreement on Tesla self-driving approval. $TSLA
+- 12/09 23:30 [financialjuice] Google teases new AI 'minis' to handle recurring business tasks. $GOOGL
+- 12/09 23:31 [financialjuice] ❗ MOO IMBALANCE S&P 500: -50.4 MLN NASDAQ 100: -43.3 MLN DOW 30: 14.6 MLN MAG 7: -53.7 MLN $MACRO
+- 12/09 23:32 [financialjuice] Salesforce: Google Cloud and Salesforce launch GeminiForce, $CRM $GOOGL
+- 12/09 23:37 [financialjuice] NVIDIA on track to file 10-Q by the 5:30 PM deadline - Semafor. $NVDA
+- 12/09 23:45 [financialjuice] ‼ BREAKING: BOC RATE DECISION ACTUAL 2.75% (FORECAST 2.75%, PREVIOUS 2.50%) $MACRO
+- 12/09 23:45 [financialjuice] BoC: Lower oil prices have improved near-term inflation outlook.
+- 12/09 23:45 [financialjuice] BoC Rate Statement
+- 12/09 23:45 [financialjuice] BoC's Gov. Macklem: inflation is too high and growth has rebounded more than expected this year.
+- 12/09 23:48 [financialjuice] BoC's Gov. Macklem: Timing and extent of that pass-through is uncertain; businesses could find other ways to offset higher input costs.
+- 12/09 23:48 [financialjuice] BoC's Gov. Macklem: Past experience and BoC surveys suggest we will see more cost pass-through over the coming year.
+- 12/09 23:48 [financialjuice] BoC's Gov. Macklem: On the other hand, with stronger economic activity, businesses may feel they have more scope to raise prices.
+- 12/09 23:48 [financialjuice] BoC: Elevated producer and import price inflation is expected to put upward pressure on consumer prices in the months ahead.
+- 12/09 23:48 [financialjuice] BoC: Lower energy prices have improved near-term outlook for inflation.
+- 12/09 23:48 [financialjuice] ❗ BoC statement removes October mention of possible need to raise policy rate further.
+- 12/09 23:48 [financialjuice] BoC: Rate hike removes stimulus that the economy previously needed and reduces the risk that cost pressures spread broadly and become persistent inflation.
+- 12/09 23:48 [financialjuice] BoC: Economy has proven resilient while inflation is too high and cost pressures are still elevated.
+- 12/09 23:48 [financialjuice] BoC: Canada's economy grew at a pace of 2.4% in the first three quarters, suggesting there was less slack than initially assessed.
+- 12/09 23:48 [financialjuice] BoC: Q4 growth likely to slow as exports are dragged down by new US tariffs. Growth still expected to pick up in early 2027.
+- 12/09 23:59 [financialjuice] Google: Rolling out global access to the Gemini Agent for organizations of every size, along with expanded capabilities - Blog. $GOOGL
+- 12/10 00:00 [financialjuice] ❗ US EXISTING HOME SALES ACTUAL 3.49M (FORECAST 3.65M, PREVIOUS 3.75M) $MACRO
+- 12/10 00:00 [financialjuice] US EXISTING HOME SALES CHANGE ACTUAL -6.2% (FORECAST -2.7%, PREVIOUS -5.5%) $MACRO
+- 12/10 00:00 [financialjuice] US WHOLESALE SALES MOM ACTUAL 1.1% (FORECAST 0.8%, PREVIOUS 2.8%) $MACRO
+- 12/10 00:00 [financialjuice] US WHOLESALE INVENTORIES MOM REVISED ACTUAL 1% (FORECAST 0.9%, PREVIOUS 0.9%) $MACRO
+- 12/10 00:01 [financialjuice] US Existing Home Sales November Report
+- 12/10 00:12 [financialjuice] Mexico's President Sheinbaum: Meeting with Trump at G20 depends on whether or not a trade agreement is reached.
+- 12/10 00:14 [financialjuice] UK's CMA investigating whether Meta abused dominant position by blocking third-party AI assistants and agents on WhatsApp; minded to impose interim measures to prevent the restriction while probe is ongoing. $META
+- 12/10 00:22 [financialjuice] Crypto Fear and Greed Index: 5/100 = Extreme Fear
+- 12/10 00:31 [financialjuice] EIA Crude Oil Inventories: +2.361M, Forecast +1.5M, Prior +3.288M
+- 12/10 00:32 [financialjuice] EIA Gasoline Inventories: +4.415M, Forecast: 1.681M, Prior: 1.138M
+- 12/10 00:33 [financialjuice] EIA Distillate Inventories: 5.894M, Forecast: 1.62M, Prior: 1.193M
+- 12/10 00:34 [financialjuice] EIA Cushing Inventories: -0.532M, Prior: -0.59M
+- 12/10 00:36 [financialjuice] EIA CRUDE OIL INVENTORIES ACTUAL 2.360M (FORECAST 1.5M, PREVIOUS 3.288M) $MACRO
+- 12/10 00:37 [financialjuice] US House Speaker Johnson: Not sure if Senate's Megabill will get done.
+- 12/10 00:38 [financialjuice] EIA GASOLINE INVENTORIES ACTUAL 4.420M (FORECAST 1.681M, PREVIOUS 1.138M) $MACRO
+- 12/10 00:38 [financialjuice] EIA DISTILLATE INVENTORIES ACTUAL 5.890M (FORECAST 1.62M, PREVIOUS 1.193M) $MACRO
+- 12/10 00:39 [financialjuice] Senate Republican Leader Thune: Talks continue on Megabill, not discussing House CR.
+- 12/10 00:41 [financialjuice] BoC's Gov. Macklem: There are reasons to be optimistic a US-Canada trade deal will be achieved.
+- 12/10 00:41 [financialjuice] Iran claims 2 tankers caught fire in Hormuz oil transfer - IRIB.
+- 12/10 00:41 [financialjuice] BoC's Gov. Macklem: Lower tariffs would be good for exports and would lower costs.
+- 12/10 00:42 [financialjuice] EIA CRUDE CUSHING INVENTORIES ACTUAL -0.530M (FORECAST -, PREVIOUS -0.590M) $MACRO
+- 12/10 00:45 [financialjuice] BoC's Gov. Macklem: We're in neutral and neutral is a good place to be.
+- 12/10 00:45 [financialjuice] BoC's Gov. Macklem: If neutral does change, it won't change very quickly.
+- 12/10 00:46 [financialjuice] BoC's Gov. Macklem: We'll reassess neutral zone in April, likelihood it goes down is fairly low.
+- 12/10 00:47 [financialjuice] US House Speaker Johnson: If senate works out Megabill contents, we'll consider
+- 12/10 00:50 [financialjuice] Hargreaves Lansdown hit by cyber attack - Daily Mail
+- 12/10 00:54 [financialjuice] Hargreaves Lansdown Hit by Cyberattack, Unauthorised Third Party Accesses Client Data – Daily Mail
+- 12/10 00:54 [financialjuice] Hargreaves Lansdown Hit by Cyberattack, Unauthorised Third Party Accesses Client Data – Daily Mail Hargreaves Lansdown warns that an unauthorised third party gained access to some client data through its app The extent of the data breach ha…
+- 12/10 00:57 [financialjuice] BoC's Gov. Macklem: We expect December CPI inflation to be a little bit lower because of sinking gas prices.
+- 12/10 01:08 [financialjuice] BoC's Macklem: Took historical GDP revisions into account for first two quarters when deciding what to do with rates
+- 12/10 01:09 [financialjuice] BoC's Gov. Macklem: The council had a clear consensus to hike rate.
+- 12/10 01:23 [financialjuice] UK's NCSC: Urging UK organisations to take immediate action to mitigate active exploitation of vulnerability affecting Microsoft .NET Framework . $MSFT
+- 12/10 01:23 [financialjuice] BoC's Macklem press conference ends
+- 12/10 01:27 [financialjuice] Ukraine, US and E8 partners hold talks - Umerov; Ukraine says positions agreed on negotiation process.
+- 12/10 01:38 [financialjuice] FCC's Carr: More data center approvals in space are coming. $SPCX
+- 12/10 01:38 [financialjuice] Fitch Ratings: AI financing complexity raises contagion risks.
+- 12/10 01:39 [financialjuice] AI Financing Complexity Raises Contagion Risks - Fitch Ratings
+- 12/10 02:05 [financialjuice] Claude: Security Center now generally available on Claude Enterprise.
+- 12/10 02:13 [financialjuice] US plans space-based missile interceptor test in 2027 as part of Golden Dome program, if funded - Air Force Chief
+- 12/10 02:20 [financialjuice] Senator Hawley to propose a 1-yr ban on building AI data centers - NBC.
+- 12/10 02:33 [financialjuice] Blackstone President Jon Gray: Best capitalized players operating at the highest standards will be able to get data center projects done
+- 12/10 02:38 [financialjuice] Greenland PM: No timeline yet for two new US bases.
+- 12/10 02:38 [financialjuice] Fitch Ratings: AI and quantum advances raise cryptographic transition risks.
+- 12/10 02:40 [financialjuice] France's far-right National Rally (RN) party will not file no-confidence motion against government - BFM TV
+- 12/10 02:41 [financialjuice] Fitch Ratings: Advances in AI & quantum computing raising perceived threat to encryption systems & pressure on companies to strengthen cryptographic security.
+- 12/10 02:47 [financialjuice] US Secretary of State Rubio: Export controls on advanced chips need to be enforced.
+- 12/10 02:47 [financialjuice] WATCH LIVE: US Secretary of State Rubio Speaks
+- 12/10 02:50 [financialjuice] US Secretary of State Rubio: We should hope for a full and fulsome investigation on chips to China.
+- 12/10 02:59 [financialjuice] US Secretary of State Rubio: US Iran strategy will continue for the foreseeable future.
+- 12/10 03:03 [financialjuice] Rubio on Ukraine: Told NATO allies that we should always operate under the assumption there is no quick and imminent end to this war
+- 12/10 03:06 [financialjuice] BofA CEO Moynihan: Q4 investment banking revenue to be down approx 10%; markets revenue expected flat to up 1% or 2%. $BAC
+- 12/10 03:08 [financialjuice] JPMorgan CEO Jamie Dimon arrived at White House for AI roundtable - CNBC. $JPM
+- 12/10 03:16 [financialjuice] US Secretary of State Rubio: There's been some cooperation between Israel and Syria.
+- 12/10 03:25 [financialjuice] US Trade Rep Greer: Shift in Congress doesn't change negotiation with Canada
+- 12/10 03:26 [financialjuice] US Trade Rep Greer on Canada: Don't know how close we are to a deal
+- 12/10 03:28 [financialjuice] US Trade Rep Greer: Tariffs on oil and gas not in the works.
+- 12/10 03:29 [financialjuice] USTR Greer: Tariffs on Canadian oil and gas not in works.
+- 12/10 03:30 [financialjuice] USTR Greer's interview on CNBC ends
+- 12/10 03:33 [financialjuice] House is on track to pass Stopgap bill to avoid shutdown.
+- 12/10 03:39 [financialjuice] US House passes stopgap funding bill in step towards avoiding shutdown
+- 12/10 03:40 [financialjuice] JPMorgan's Michele: it's hard to see rate cut or stay flat.
+- 12/10 03:40 [financialjuice] JPMorgan's Michele: Don't see extended capex cycle slowing down materially
+- 12/10 03:44 [financialjuice] JPMorgan's Michele: Market would be disappointed by one dot next year
+- 12/10 03:49 [financialjuice] SocGen's Rajappa: Messaging generally is going to be hawkish.
+- 12/10 03:52 [financialjuice] JPMorgan's Michele: Underlying economy looks pretty healthy.
+- 12/10 03:52 [financialjuice] JPMorgan's Michele: There are price pressures in the pipeline.
+- 12/10 03:53 [financialjuice] Societe Generale US Research Head Rajappa: Broader concern is on inflation, been high and sticky.
+- 12/10 03:53 [financialjuice] Societe Generale US Research Head Rajappa: Going to have to keep rates higher for a lot longer.
+- 12/10 03:54 [financialjuice] Societe Generale US Research Head Rajappa: Front-end to be somewhat pegged, long-end could rally.
+- 12/10 04:00 [financialjuice] ‼ BREAKING: US INTEREST RATE DECISION ACTUAL 4.25% (FORECAST 4.25%, PREVIOUS 4%) $MACRO
+- 12/10 04:00 [financialjuice] FED MEDIAN RATE FORECAST (CURRENT) ACTUAL 4.125% (FORECAST 4.125%, PREVIOUS 4.125%) $MACRO
+- 12/10 04:00 [financialjuice] FED MEDIAN RATE FORECAST (LONG RUN) ACTUAL 3.438% (FORECAST 3.375%, PREVIOUS 3.25%) $MACRO
+- 12/10 04:01 [financialjuice] Fed Policymakers see 2.5% GDP growth in 2027 versus 2.4% in September, see longer-run growth at 2.2% vs 2.0% in September
+- 12/10 04:02 [financialjuice] ❗ Federal Reserve raises key overnight interest rate 25 basis points to 4.00-4.25% range, policymakers project 50 bps of hikes in 2027
+- 12/10 04:02 [financialjuice] Fed: Vote in favour of policy decision was unanimous
+- 12/10 04:02 [financialjuice] Fed: Continuing policy of ample banking system reserves
+- 12/10 04:02 [financialjuice] Fed: Economic activity expanding at a 'strong pace'; productivity growth strong with 'robust' capital investment
+- 12/10 04:03 [financialjuice] Fed: Inflation 'elevated' amid uncertainty over economic outlook
+- 12/10 04:03 [financialjuice] The Fed raises IOR to 4.15%, discount rate to 4.25%
+- 12/10 04:03 [financialjuice] ❗ Traders maintain bets on two more Fed hikes in 2027
+- 12/10 04:12 [financialjuice] FOMC Rate Statement
+- 12/10 04:12 [financialjuice] Fed median projection sees 2.7% core PCE in '27, 2.3% in '28
+- 12/10 04:12 [financialjuice] Fed repeats job gains have kept pace with workforce
+- 12/10 04:12 [financialjuice] ❗ Fed median projection shows rates at 4.1% in '28, 3.6% in '29
+- 12/10 04:12 [financialjuice] Fed median projection for longer-run funds rate rises to 3.4%
+- 12/10 04:12 [financialjuice] Fed median projection for longer-run GDP growth rises to 2.2%.
+- 12/10 04:13 [financialjuice] Fed: Uncertainty tied to geopolitical developments, but domestic spending 'resilient'
+- 12/10 04:13 [financialjuice] ❗ Federal Reserve raises key overnight interest rate 25 basis points to 4.00-4.25% range, policymakers project 50 bps of hikes in 2027; fed raises IOR to 4.15%, discount rate to 4.25%.
+- 12/10 04:13 [financialjuice] Nvidia spokesperson: Majority of information presented by threat actor is technical information from a third-party supplier's environment; no indication threat actor possesses Nvidia customer or employee data $NVDA
+- 12/10 04:13 [financialjuice] Rubio: There have been preliminary discussions with China on AI
+- 12/10 04:13 [financialjuice] ❗ Traders fully price in two more fed rate hikes by April.
+- 12/10 04:13 [financialjuice] Rubio on AI: We share some concerns and areas to work on with China
+- 12/10 04:13 [financialjuice] JPMorgan's Michele: 2.7% inflation expectation next year is pretty nasty.
+- 12/10 04:13 [financialjuice] JPMorgan's Michele: The Fed doesn't feel have to go over 5% on fed funds rate
+- 12/10 04:20 [financialjuice] WATCH LIVE: FOMC Press Conference 2:30 PM ET
+- 12/10 04:31 [financialjuice] NYMEX WTI crude futures settle at $82.01 a barrel, down 28 cents, 0.34%
+- 12/10 04:31 [financialjuice] NYMEX diesel Jan. futures settle at $3.3687 a gallon
+- 12/10 04:32 [financialjuice] Fed Chair Warsh: Fed voted to raise rate in support of dual mandate
+- 12/10 04:32 [financialjuice] Fed Chair Warsh: Uncertainty elevated, in part due to geopolitics
+- 12/10 04:33 [financialjuice] Fed's Chair Warsh: Did not submit a dot
+- 12/10 04:34 [financialjuice] Fed's Chair Warsh: Did not submit a dot; will report on the dot plot until a new practice is determined, anticipated for the new year
+- 12/10 04:34 [financialjuice] Fed's Chair Warsh: Growth in the fourth quarter appears to be quite strong
+- 12/10 04:35 [financialjuice] Fed's Chair Warsh: Business fixed investment expanding at a remarkable pace
+- 12/10 04:35 [financialjuice] Fed's Chair Warsh: Consumer spending remains resilient
+- 12/10 04:35 [financialjuice] Fed's Chair Warsh: Advances in super intelligence having a significant effect
+- 12/10 04:36 [financialjuice] Fed's Chair Warsh: Fed is alert to super intelligence risks, actively engaged in preparedness and resiliency on AI, working with government counterparts to defend against bad actors
+- 12/10 04:36 [financialjuice] Fed's Chair Warsh: We're observing a labor market close to full employment
+- 12/10 04:37 [financialjuice] Fed's Chair Warsh: Friday's report shows jobless rate is a testament to economic strength
+- 12/10 04:37 [financialjuice] Fed's Chair Warsh: Payroll gains consistent with modest labor force growth
+- 12/10 04:37 [financialjuice] Fed's Chair Warsh: Inflation too high
+- 12/10 04:38 [financialjuice] Fed's Chair Warsh: we at Fed are working to do something about inflation
+- 12/10 04:38 [financialjuice] Fed's Chair Warsh: 52% of PCE components showed price increases above 3%
+- 12/10 04:39 [financialjuice] Fed's Chair Warsh: six-month PCE measure has shown a bit of improvement
+- 12/10 04:40 [financialjuice] Fed Chair Warsh: Dollar's appreciation since September rate hike has put downward pressure on inflation
+- 12/10 04:40 [financialjuice] Fed's Chair Warsh: Hard-pressed to characterize overall financial conditions as tight
+- 12/10 04:41 [financialjuice] Fed Chair Warsh: Forward-looking market-based measures of inflation have moved in the right direction
+- 12/10 04:41 [financialjuice] Fed's Chair Warsh: No escaping uncertainties
+- 12/10 04:42 [financialjuice] Fed's Chair Warsh: The fed must be serious, steady, deliberative, decisive
+- 12/10 04:42 [financialjuice] Fed Chair Warsh: Have to be confident that underlying inflation is moving to objective clearly, and at sufficient speed
+- 12/10 04:42 [financialjuice] Fed Chair Warsh: Trends going into today's meeting showed further action was needed
+- 12/10 04:42 [financialjuice] Fed Chair Warsh: Our aim is to make the period of expansion longer, durable and far reaching
+- 12/10 04:42 [financialjuice] Fed Chair Warsh: Today we removed a second dose of accommodation
+- 12/10 04:43 [financialjuice] Fed Chair Warsh: Other central banks are making similar judgments; inflation is a problem not confined to the US, so synchronous tightening is to be expected
+- 12/10 04:43 [financialjuice] Fed Chair Warsh: Will start receiving task-force findings in coming weeks
+- 12/10 04:43 [financialjuice] Fed Chair Warsh: Will consider more changes to improve conduct of monetary policy with results of task forces in new year
+- 12/10 04:43 [financialjuice] Fed Chair Warsh: Would say it's wrong that the Fed is behind the curve
+- 12/10 04:44 [financialjuice] Fed's Chair Warsh: Economy strong, labor markets largely in balance
+- 12/10 04:44 [financialjuice] US 2-year yield exceeds 5-year for first time since July 2025
+- 12/10 04:44 [financialjuice] Fed Chair Warsh: Prepared to do what we have to about inflation
+- 12/10 04:44 [financialjuice] Fed Chair Warsh: Haven't over-read signals from recent labor readings
+- 12/10 04:46 [financialjuice] Fed's Chair Warsh: I periodically have discussions with the president
+- 12/10 04:46 [financialjuice] Fed's Chair Warsh: I personally am happy to engage with the president
+- 12/10 04:47 [financialjuice] Brent crude futures settle at $89.70/bbl, down $1.05, 1.16%
+- 12/10 04:48 [financialjuice] Fed Chair Warsh: Don't want to say that the equity markets are irrelevant; they affect wealth, confidence and consumption
+- 12/10 04:48 [financialjuice] Fed's Chair Warsh: But look at financial conditions with a much broader measure than the equity markets,
+- 12/10 04:49 [financialjuice] Fed Chair Warsh: Last six weeks turned out to be pretty information-rich
+- 12/10 04:51 [financialjuice] Fed's Chair Warsh: trend going into today showed further action was needed
+- 12/10 04:51 [financialjuice] Fed Chair Warsh: A lot of confidence in the judgment of BoJ's Ueda
+- 12/10 04:52 [financialjuice] Multilanguage FJ 2.0 killing it on the FOMC presser! Now with voice and test in 12 languages!
+- 12/10 04:56 [financialjuice] Fed's Chair Warsh: Don't think inflation has gotten worse since I arrived
+- 12/10 04:57 [financialjuice] Fed Chair Warsh: Inflation is from a mix of shocks and past policy decisions
+- 12/10 04:57 [financialjuice] Fed Chair Warsh: Productivity has been moving up, expect that trend to continue
+- 12/10 04:58 [financialjuice] Fed Chair Warsh: There is a positive supply shock affecting the US economy
+- 12/10 04:58 [financialjuice] Fed Chair Warsh: Inflation doesn't look as good and that's what we're focused on
+- 12/10 04:59 [financialjuice] Fed's Chair Warsh: US economic growth is on a very strong trajectory now
+- 12/10 04:59 [financialjuice] Fed Chair Warsh: Housing market is strained
+- 12/10 05:01 [financialjuice] Fed Chair Warsh: See pretty tight conditions for a subset of data centers
+- 12/10 05:03 [financialjuice] Fed Chair Warsh: We just had a good family fight
+- 12/10 05:03 [financialjuice] Fed's Chair Walsh: Impressed by the deliberation at the FOMC table
+- 12/10 05:06 [financialjuice] Fed Chair Warsh: Rising job postings suggest some churn could be coming
+- 12/10 05:06 [financialjuice] Fed Chair Warsh: Feel pretty comfortable about the state of the labor market
+- 12/10 05:07 [financialjuice] Fed's Chair warns: Monetary policy is helping bring inflation down
+- 12/10 05:09 [financialjuice] Fed's Chair Warsh: at January FOMC one of task forces will report their findings
+- 12/10 05:10 [financialjuice] Fed Chair Warsh ends news conference
+- 12/10 05:35 [financialjuice] GM CEO Barra wrote letter in support of China car ban bill $GM
+- 12/10 05:51 [financialjuice] ❗ MOC IMBALANCE S&P 500: 918.9 MLN NASDAQ 100: 559.4 MLN DOW 30: 597.4 MLN MAG 7: 435.6 MLN $MACRO
