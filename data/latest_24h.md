@@ -7,146 +7,23 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近24時間
-生成: 2026-12-10 07:17 JST／対象: 12/09 07:17 〜 12/10 07:17 JST（時刻はすべて日本時間）
+生成: 2026-12-10 19:31 JST／対象: 12/09 19:31 〜 12/10 19:31 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 330 | 12/09 07:17 | 12/10 05:51 | ⚠ 59分（17:01→18:00） |
+| financialjuice | 270 | 12/09 19:37 | 12/10 19:03 | ⚠ 341分（09:58→15:40） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 330 行（統合前 334 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 270 行（統合前 274 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/09 07:17 [financialjuice] Saudi civil defense issues warning of possible threat in Riyadh
-- 12/09 07:22 [financialjuice] Saudi civil defense issues warning of possible hazard in Eastern Province
-- 12/09 07:24 [financialjuice] IDB approves Venezuela loan under special development finance window, register shows
-- 12/09 07:24 [financialjuice] IDB authorized $2.87 billion loan for Venezuela on December 4, project register shows
-- 12/09 07:25 [financialjuice] Reporter observes missile descending over central Riyadh
-- 12/09 07:26 [financialjuice] Altagas CEO: Ridley Island energy export terminal may reach full 500,000 bpd capacity by late 2030s
-- 12/09 07:29 [financialjuice] Smoke rises above central Riyadh Olaya neighborhood: witness source
-- 12/09 07:31 [financialjuice] Saudi civil defense: danger subsided in Riyadh and Eastern Province
-- 12/09 07:34 [financialjuice] Reserve Bank of NZ: governor attended and led all monetary policy committee meetings
-- 12/09 07:56 [financialjuice] Trump's AI task force to hold cybersecurity and critical infrastructure roundtable at White House Wednesday: Politico citing administration officials
-- 12/09 07:56 [financialjuice] Trump's al task force to hold cybersecurity and critical infrastructure roundtable at White House on Wednesday: Politico, citing administration officials
-- 12/09 07:58 [financialjuice] Roundtable led by DNI Clayton, OPM Director Kupor with VP Vance, JPMorgan's Dimon and Goldman Sachs' Solomon attending: Politico
-- 12/09 08:00 [financialjuice] S. KOREAN GDP QOQ REVISED ACTUAL 1.1% (FORECAST 1%, PREVIOUS 1.0%) $MACRO
-- 12/09 08:00 [financialjuice] S. KOREAN GDP YOY REVISED ACTUAL 3.5% (FORECAST 3.4%, PREVIOUS 3.4%) $MACRO
-- 12/09 08:00 [financialjuice] S. Korea revises Q3 GDP up 1.1% q/q vs 1.0% estimated earlier: central bank
-- 12/09 08:00 [financialjuice] Tankan: Japan non-manufacturing index steady at +35 in December
-- 12/09 08:00 [financialjuice] Tankan: Japan manufacturers index rises 23 in December vs 27 in November
-- 12/09 08:00 [financialjuice] S. Korea revises Q3 GDP growth to 3.5% y/y vs 3.4% earlier estimate: central bank
-- 12/09 08:00 [financialjuice] S.Korea revises Q3 facilities investment to +4.6% q/q versus earlier 4.1% estimate: central bank
-- 12/09 08:00 [financialjuice] Tankan: Japan manufacturers’ March index projected at 21, non-manufacturers at 30
-- 12/09 08:00 [financialjuice] S. Korea revises Q3 private consumption q/q to -0.2% from earlier estimate of -0.2%, central bank
-- 12/09 08:25 [financialjuice] Saudi-led coalition: air defences intercept and destroy two Houthi ballistic missiles targeting Riyadh
-- 12/09 08:26 [financialjuice] Saudi-led coalition: tower suffers significant damage
-- 12/09 08:48 [financialjuice] US Senate blocks attempt to halt Trump’s Saudi civilian nuclear deal
-- 12/09 08:49 [financialjuice] Venezuela's interim president Delcy Rodriguez appoints Ricardo Gomez as new electricity minister
-- 12/09 09:22 [financialjuice] China PBOC set yuan midpoint at 6.6698 per dollar: estimate
-- 12/09 09:43 [financialjuice] IMF: board approves $203 million under new extended credit facility for Niger
-- 12/09 09:53 [financialjuice] Taiwan overnight interbank rate starts at 0.814% versus 0.805% in prior session opening
-- 12/09 10:00 [financialjuice] ‼ BREAKING: NEW ZEALAND CASH RATE ACTUAL 3.00% (FORECAST 3%, PREVIOUS 2.75%) $MACRO
-- 12/09 10:01 [financialjuice] New Zealand Reserve Bank lifts OCR to 3.00%
-- 12/09 10:01 [financialjuice] OCR rises 25 basis points to 3%
-- 12/09 10:01 [financialjuice] Reserve Bank of New Zealand sets official cash rate at 3.0%
-- 12/09 10:02 [financialjuice] RBNZ: additional hikes in OCR likely needed
-- 12/09 10:02 [financialjuice] rbnz: future hikes depend on medium-term inflation outlook
-- 12/09 10:02 [financialjuice] RBNZ forecasts OCR at 3.23% in June 2027
-- 12/09 10:02 [financialjuice] RBNZ forecasts OCR at 3.42% in December 2027
-- 12/09 10:02 [financialjuice] RBNZ: Committee judges 25 basis point OCR hike at this meeting appropriate to guard against higher near-term inflation risk
-- 12/09 10:02 [financialjuice] rbnz: projects OCR at 3.47% in June 2028, 3.49% in December 2028
-- 12/09 10:02 [financialjuice] RBNZ: Risks to global economy remain significant, New Zealand recovery may be stronger or weaker than expected
-- 12/09 10:02 [financialjuice] RBNZ: inflation forecast to hit 4.3% in December quarter before easing into target range by mid-2027
-- 12/09 10:02 [financialjuice] RBNZ: earlier OCR hikes gradually reflecting in borrowing costs for households and companies
-- 12/09 10:02 [financialjuice] RBNZ: inflation expectations at longer horizons stay near 2%, wage growth remains contained
-- 12/09 10:02 [financialjuice] RBNZ: labour market weak with high unemployment and modest wage growth limiting inflation pressure
-- 12/09 10:02 [financialjuice] RBNZ minutes: members agree further hikes likely if inflation pressures develop as expected
-- 12/09 10:03 [financialjuice] RBNZ minutes: committee agrees to raise OCR by 25 basis points to 3 percent
-- 12/09 10:03 [financialjuice] RBNZ minutes: central projection indicates more tightening soon, timing and scale of increases remain uncertain
-- 12/09 10:03 [financialjuice] RBNZ minutes: committee observed rise would lift OCR near central estimate of long-term neutral rate
-- 12/09 10:03 [financialjuice] RBNZ minutes: further hikes likely if inflation pressures develop as expected
-- 12/09 10:03 [financialjuice] RBNZ minutes: judged financial stability concerns did not limit this monetary policy decision
-- 12/09 10:04 [financialjuice] Rbnz minutes: domestic financial conditions stay relatively accommodative
-- 12/09 10:04 [financialjuice] RBNZ minutes: excess capacity continues in economy
-- 12/09 10:04 [financialjuice] RBNZ minutes: inflation forecast to return within target band by mid-2027
-- 12/09 10:21 [financialjuice] China cbank pumps 242.5 billion yuan via overnight reverse repos at 1.25%: statement
-- 12/09 10:30 [financialjuice] ‼ BREAKING: CHINESE CPI YOY ACTUAL 0.6% (FORECAST 0.6%, PREVIOUS 0.7%) $MACRO
-- 12/09 10:30 [financialjuice] ❗ CHINESE PPI YOY ACTUAL 5.3% (FORECAST 5.2%, PREVIOUS 5.7%) $MACRO
-- 12/09 10:30 [financialjuice] China November consumer price index rises 0.6% from year ago in line with poll
-- 12/09 10:30 [financialjuice] China November producer prices fall 0.3% month-on-month
-- 12/09 10:30 [financialjuice] CHINESE CPI MOM ACTUAL -0.2% (FORECAST -, PREVIOUS 0.0%) $MACRO
-- 12/09 10:30 [financialjuice] China: November food CPI down 3.7% from a year earlier; non-food CPI up 1.6%
-- 12/09 10:31 [financialjuice] China November CPI declines 0.2% from prior month in line with poll
-- 12/09 10:32 [financialjuice] Saudi civil defence: 13 injured in projectile strike on Riyadh tower
-- 12/09 10:34 [financialjuice] Saudi civil defence: Riyadh tower attack wounds seven Saudis, six foreign residents
-- 12/09 10:34 [financialjuice] Japan chief cabinet secretary Kihara: currency fluctuations driven by multiple factors
-- 12/09 10:34 [financialjuice] Japan chief cabinet secretary Kihara: will not comment on currency fluctuations
-- 12/09 10:34 [financialjuice] Japan chief cabinet secretary Kihara: closely monitoring forex moves with heightened urgency
-- 12/09 10:35 [financialjuice] Japan chief cabinet secretary Kihara: BoJ monetary policy not aimed at forex market
-- 12/09 10:35 [financialjuice] Japan chief cabinet secretary Kihara: expect BoJ to implement suitable monetary policy to sustainably, stably achieve 2% inflation target, collaborating closely with government
-- 12/09 10:37 [financialjuice] Japan chief cabinet secretary Kihara: will oversee forex market following Japan-US statement
-- 12/09 10:39 [financialjuice] Japan chief cabinet secretary Kihara: up to BoJ to determine monetary policy details
-- 12/09 10:40 [financialjuice] S.Korea central bank says sells two-year monetary stabilization bonds at 3.760% yield
-- 12/09 11:03 [financialjuice] China's six-month and one-year yuan implied volatility hit highest level since June
-- 12/09 11:09 [financialjuice] RBNZ's Silk: higher OCR path is a forecast, not a guarantee
-- 12/09 11:10 [financialjuice] RBNZ's Silk: risks present on both sides for OCR path
-- 12/09 11:13 [financialjuice] RBNZ’s Silk: monitoring impact of weaker NZ$ on inflation
-- 12/09 11:14 [financialjuice] RBNZ’s Silk: New Zealand dollar backing export industries
-- 12/09 11:15 [financialjuice] RBNZ's Silk: economy has significant unused capacity
-- 12/09 11:16 [financialjuice] RBNZ's Conway: increase in NZ$ today is pleasing
-- 12/09 11:17 [financialjuice] RBNZ's Silk: several factors must align before considering intervention on NZ$
-- 12/09 11:17 [financialjuice] RBNZ’s Silk: not something under consideration now
-- 12/09 11:19 [financialjuice] RBNZ’s Silk: economic rebound is slowly expanding
-- 12/09 11:27 [financialjuice] RBNZ's Silk: hoping for greater transmission from increased OCR to deposit rates
-- 12/09 11:27 [financialjuice] RBNZ's Conway: not starting an aggressive rate hike cycle, a measured rise
-- 12/09 11:28 [financialjuice] RBNZ's Conway: Not aiming to suppress demand in economy
-- 12/09 11:31 [financialjuice] Senate unveils text of temporary funding bill to prevent government shutdown
-- 12/09 11:31 [financialjuice] RBNZ's Silk: financial conditions remain generally accommodative
-- 12/09 11:34 [financialjuice] RBNZ's Conway: Don’t anticipate hikes at each meeting
-- 12/09 11:49 [financialjuice] US lawmakers propose $12.5 billion for FAA air traffic control upgrades after nationwide groundstop last month
-- 12/09 11:58 [financialjuice] Trump aide Natalie Harp emailed Fed board members demanding interest-rate reductions: CNBC
-- 12/09 12:02 [financialjuice] Saudi-led coalition: air defences intercept and destroy Houthi cruise missile targeting western Saudi Arabia
-- 12/09 12:03 [financialjuice] Saudi-led coalition: intercepts and destroys two Houthi drones aimed at Riyadh
-- 12/09 12:37 [financialjuice] China finance ministry offers 7-year bonds at 1.3281% yield: traders
-- 12/09 12:38 [financialjuice] China finance ministry offers 3-month bills at 1.0980% yield: traders
-- 12/09 13:08 [financialjuice] Kazakhstan's net gold and foreign currency reserves $60.01 billion in November, down 3.2% month on month: Crank
-- 12/09 13:33 [financialjuice] China finance ministry issues extra 2-year treasury bonds tendered in Hong Kong with minimum acceptance price of RMB 100.23: statement
-- 12/09 13:58 [financialjuice] China to restart issuing electronic border area permits for Tibet's Shigatse from Dec. 10
-- 12/09 14:03 [financialjuice] Japan lodges formal protest against U.S. demands for funding nuclear small modular reactors and critical mineral projects - FT
-- 12/09 14:04 [financialjuice] Japanese trade minister Ryosei Akazawa sends US commerce secretary Howard Lutnick two letters urging withdrawal of funding request - FT
-- 12/09 14:10 [financialjuice] Alchera lands 898 mln won contract
-- 12/09 14:49 [financialjuice] Iran’s foreign minister Aragchi: confident Iraqi allies won’t permit US sanctions or blockade on Iran - SNN
-- 12/09 14:49 [financialjuice] Iran's foreign minister Aragchi: we won't meddle in Iraqi affairs but ready to assist unity between Baghdad and Kurdistan region if requested - SNN
-- 12/09 15:19 [financialjuice] BoJ's Governor Ueda: I can't say in advance what treasury payments will be
-- 12/09 15:20 [financialjuice] BoJ's Ueda: A 25 bps rate hike will increase the interest the BoJ pays on reserves piled with the central bank by 1 trillion Yen per year
-- 12/09 15:24 [financialjuice] BoJ Gov Ueda: Japan needs to boost supply capacity to achieve sustained growth
-- 12/09 15:26 [financialjuice] BoJ Gov Ueda: Raising rates will contribute to stably achieving 2% inflation
-- 12/09 15:45 [financialjuice] RBC cuts Micron's target price to $1000 from $1500
-- 12/09 15:57 [financialjuice] French finance minister Lescure: 2026 GDP growth will be close to 0.2%
-- 12/09 15:58 [financialjuice] France Fin. Min. Lescure: GDP growth in 2027 will likely be 0.5%
-- 12/09 15:58 [financialjuice] French Finance Minister Lescure: Given slower growth, the government needs €3 billion-€4 billion more
-- 12/09 15:59 [financialjuice] France Fin. Min. Lescure: Budget deficit in 2026 likely at 5.4% of GDP
-- 12/09 16:00 [financialjuice] GERMAN IMPORTS MOM SA ACTUAL 0.4% (FORECAST 0.3%, PREVIOUS 4.2%) $MACRO
-- 12/09 16:00 [financialjuice] GERMAN TRADE BALANCE SA ACTUAL 11.9B (FORECAST 17B, PREVIOUS 15.6B) $MACRO
-- 12/09 16:00 [financialjuice] GERMAN EXPORTS MOM SA ACTUAL -2.1% (FORECAST 0.3%, PREVIOUS 2.0%) $MACRO
-- 12/09 16:09 [financialjuice] China: Hopeful the EU will refrain from more restrictions on trade
-- 12/09 17:01 [financialjuice] Currency Strength Chart: Strongest: NZD, AUD, GBP, CHF, CAD, USD, EUR, GBP - Weakest
-- 12/09 18:00 [financialjuice] German economic institute DIW sees German GDP growth at +1.3% in 2026, +0.9% in 2027, +0.4% in 2028.
-- 12/09 18:14 [financialjuice] RBI: partial allocation of 48.5357% on 4 bids at 91-day treasury bill auction
-- 12/09 18:14 [financialjuice] RBI announces partial allocation of 40.4333% on single bid in 182-day T-bill auction
-- 12/09 18:44 [financialjuice] NScale axes $1.65b anyscale deal in deepening cash crunch.
-- 12/09 19:11 [financialjuice] Moody's downgrades Dallas County MHMR Center's revenue bonds to caa2 from aa3; outlook negative
-- 12/09 19:11 [financialjuice] Austria sells EU517.5 million 3.2% 2036 bond at 3.388% average
-- 12/09 19:11 [financialjuice] Austria launches €920 million of 2.9% 2033 bonds at 3.23% average
-- 12/09 19:14 [financialjuice] Mexico extends tariffs on cold-rolled steel sheets from China
-- 12/09 19:14 [financialjuice] Stryker on 90-day positive catalyst watch at Citi
 - 12/09 19:37 [financialjuice] Putin: Complete russian control over the Donetsk region remains one of the priority tasks
 - 12/09 19:37 [financialjuice] Putin: It is necessary to continue attacks on Ukraine's military-industrial complex and logistics facilities
 - 12/09 20:17 [financialjuice] ECB's Nagel: ECB may need another rate hike -Wirtschaftswoche reports
@@ -354,3 +231,66 @@
 - 12/10 05:10 [financialjuice] Fed Chair Warsh ends news conference
 - 12/10 05:35 [financialjuice] GM CEO Barra wrote letter in support of China car ban bill $GM
 - 12/10 05:51 [financialjuice] ❗ MOC IMBALANCE S&P 500: 918.9 MLN NASDAQ 100: 559.4 MLN DOW 30: 597.4 MLN MAG 7: 435.6 MLN $MACRO
+- 12/10 07:39 [financialjuice] Australia communications minister: eSafety commissioner Julie Inman Grant to leave when term ends
+- 12/10 07:40 [financialjuice] Australia communications minister: eSafety commissioner Julie Inman Grant to step down at term end
+- 12/10 07:53 [financialjuice] RBNZ confirms four acting assistant governor appointments
+- 12/10 07:53 [financialjuice] RBNZ: Kate Le Quesne named acting assistant governor for monetary policy
+- 12/10 08:01 [financialjuice] S&P 500 futures gain 0.04%, Nasdaq futures advance 0.6% as Nvidia, Broadcom rise after bell
+- 12/10 08:30 [financialjuice] Hong Kong Monetary Authority hikes base rate 25 basis points to 4.50%, matching US Federal Reserve move
+- 12/10 08:50 [financialjuice] US Senate fails to pass government funding measure, hampering Republican hopes for year-end megabill
+- 12/10 08:50 [financialjuice] JAPANESE BUSINESS SURVEY INDEX ACTUAL 7.5% (FORECAST -, PREVIOUS 7.6%) $MACRO
+- 12/10 08:50 [financialjuice] ❗ JAPANESE PPI YOY ACTUAL 7.7% (FORECAST 7.1%, PREVIOUS 7.1%) $MACRO
+- 12/10 08:50 [financialjuice] ❗ JAPANESE PPI MOM ACTUAL 0.6% (FORECAST 0.4%, PREVIOUS 0.7%) $MACRO
+- 12/10 08:50 [financialjuice] JAPANESE FOREIGN BOND INVESTMENT ACTUAL -789.6B (FORECAST -, PREVIOUS -37.1B) $MACRO
+- 12/10 08:50 [financialjuice] FOREIGN INVESTMENT JAPANESE STOCKS ACTUAL -260.8B (FORECAST -, PREVIOUS -468.4B) $MACRO
+- 12/10 08:50 [financialjuice] Japan Nov domestic corporate goods price inflation rises 0.6% m/m: BoJ (Poll: +0.4%)
+- 12/10 08:50 [financialjuice] Japan Nov. domestic corporate goods price index rises 7.7% yr/yr: BOJ (Poll: 7.2%)
+- 12/10 08:51 [financialjuice] nscale halts building of major data center for Anthropic
+- 12/10 08:51 [financialjuice] JAPANESE FOREIGN STOCK INVESTMENT ACTUAL 682.6B (FORECAST -, PREVIOUS 305.5B) $MACRO
+- 12/10 08:51 [financialjuice] FOREIGN INVESTMENT JAPANESE BONDS ACTUAL 1940.3B (FORECAST -, PREVIOUS 128.6B) $MACRO
+- 12/10 09:01 [financialjuice] UK RICS HOUSING SURVEY ACTUAL -41 (FORECAST -38, PREVIOUS -36) $MACRO
+- 12/10 09:01 [financialjuice] UK November Rics house price balance at -41, lowest since October 2023, vs October revised -37 (Poll: -38)
+- 12/10 09:26 [financialjuice] China PBOC forecast to fix yuan midpoint at 6.6665 per dollar: estimate
+- 12/10 09:58 [financialjuice] Taiwan overnight interbank rate opens at 0.813% versus 0.814% in prior session
+- 12/10 15:40 [financialjuice] Broadcom: RBC cuts target price to $350 from $400.
+- 12/10 16:00 [financialjuice] ❗ GERMAN CPI FINAL MOM ACTUAL -0.5% (FORECAST -0.5%, PREVIOUS -0.5%) $MACRO
+- 12/10 16:00 [financialjuice] ❗ GERMAN CPI FINAL YOY ACTUAL 2.6% (FORECAST 2.6%, PREVIOUS 2.6%) $MACRO
+- 12/10 16:00 [financialjuice] ❗ GERMAN HICP FINAL YOY ACTUAL 2.7% (FORECAST 2.7%, PREVIOUS 2.7%) $MACRO
+- 12/10 16:00 [financialjuice] ❗ GERMAN HICP FINAL MOM ACTUAL -0.6% (FORECAST -0.6%, PREVIOUS -0.6%) $MACRO
+- 12/10 16:00 [financialjuice] NORWEGIAN CPI MOM ACTUAL -0.1% (FORECAST -0.1%, PREVIOUS 0.3%) $MACRO
+- 12/10 16:00 [financialjuice] NORWEGIAN CPI YOY ACTUAL 3.3% (FORECAST 3.3%, PREVIOUS 3.6%) $MACRO
+- 12/10 16:42 [financialjuice] China's Li: China is ready to talk with parties on industry subsidies
+- 12/10 17:01 [financialjuice] Currency Strength Chart: Strongest: CHF, JPY, USD, CAD, GBP, EUR, AUD, NZD - Weakest
+- 12/10 17:10 [financialjuice] Italy's PM Meloni: I see the possibility of an agreement on the EU budget as still far off
+- 12/10 17:30 [financialjuice] ‼ BREAKING: SWISS INTEREST RATE ACTUAL 0% (FORECAST 0%, PREVIOUS 0.00%) $MACRO
+- 12/10 17:30 [financialjuice] SNB: Sight deposits will be remunerated at the policy rate up to a certain threshold
+- 12/10 17:30 [financialjuice] SNB sees 2026 inflation at 0.7% (previous forecast was for 0.7%)
+- 12/10 17:31 [financialjuice] SNB: Prepared to intervene in currency markets if needed
+- 12/10 17:31 [financialjuice] SNB Rate Statement
+- 12/10 17:31 [financialjuice] SNB: Willing to be active in the foreign exchange market as necessary
+- 12/10 17:31 [financialjuice] SNB sees Q3 2029 inflation at +1.1%
+- 12/10 17:31 [financialjuice] SNB sees 2026 Swiss GDP growth at 1.7% (previously 1.5-2.0%)
+- 12/10 17:31 [financialjuice] SNB sees 2027 Swiss GDP growth at 1.5% (previously 1.5%)
+- 12/10 17:31 [financialjuice] SNB: Seeing initial signs of broader inflation dynamics
+- 12/10 17:31 [financialjuice] SNB: Swiss economy is likely to move largely in step with the global economy over the coming quarters.
+- 12/10 17:31 [financialjuice] SNB sees inflation at 1.1% in Q3/2029
+- 12/10 17:32 [financialjuice] SNB: Closely monitoring potential second-round effects
+- 12/10 17:32 [financialjuice] SNB: Closely monitoring developments of inflationary pressure.
+- 12/10 17:32 [financialjuice] SNB: Medium-term inflationary pressure has increased only slightly so far
+- 12/10 17:32 [financialjuice] SNB: Won't hesitate to adjust monetary policy if necessary
+- 12/10 17:32 [financialjuice] SNB: Main risk to the economic outlook for Switzerland stems from developments in the global economy.
+- 12/10 17:32 [financialjuice] SNB: We will not hesitate to adjust monetary policy if necessary, in order to ensure price stability over the medium term.
+- 12/10 17:33 [financialjuice] SNB: Energy inflation likely to decline in coming quarters.
+- 12/10 17:33 [financialjuice] SNB: Baseline scenario remains subject to high uncertainty.
+- 12/10 17:34 [financialjuice] SNB: Growth momentum in Switzerland is currently solid.
+- 12/10 18:00 [financialjuice] SNB's Tschudin: There has been an improvement in capacity utilisation.
+- 12/10 18:00 [financialjuice] SNB's Tschudin: Exchange rate developments remain a source of uncertainty.
+- 12/10 18:00 [financialjuice] SNB's Tschudin: Growth momentum in Switzerland is currently solid.
+- 12/10 18:01 [financialjuice] SNB's Tschudin: Q3 slowdown was due to fluctuations in chemicals and pharma sector
+- 12/10 18:03 [financialjuice] UBS expects Fed to deliver an additional 25 bp rate hike in March 2027 vs prior forecast of a single hike in January.
+- 12/10 18:03 [financialjuice] EU Commission proposes European product act.
+- 12/10 18:23 [financialjuice] SK Hynix plans memory chip packaging plant in Malaysia - Chosun
+- 12/10 18:24 [financialjuice] SNB's Chairman Schlegel: SNB rate is currently expansive.
+- 12/10 18:31 [financialjuice] SNB's Chairman Schlegel: SNB is active in forex market to ensure adequate monetary conditions, not to unfairly support swiss companies.
+- 12/10 19:03 [financialjuice] UK 3 YR GILT YIELD ACTUAL 4.852% (FORECAST -, PREVIOUS 4.463%) $MACRO
+- 12/10 19:03 [financialjuice] UK 3 YR GILT BID-TO-COVER ACTUAL 3.24 (FORECAST -, PREVIOUS 3.42) $MACRO
