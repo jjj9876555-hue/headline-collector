@@ -7,108 +7,170 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近12時間
-生成: 2026-12-11 12:46 JST／対象: 12/11 00:46 〜 12/11 12:46 JST（時刻はすべて日本時間）
+生成: 2026-12-12 05:12 JST／対象: 12/11 17:12 〜 12/12 05:12 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 88 | 12/11 00:47 | 12/11 07:43 | 32分（02:15→02:47） |
+| financialjuice | 150 | 12/11 17:19 | 12/12 05:03 | ⚠ 99分（19:37→21:16） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 88 行（統合前 90 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 150 行（統合前 150 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/11 00:47 [financialjuice] Canada's PM Carney: US and Canada have made no progress in trade talks since last month, there has been no setback
-- 12/11 00:51 [financialjuice] Israel's Prime Minister Eisenkot: Iran still poses a threat to the State of Israel.
-- 12/11 00:51 [financialjuice] Israel's Prime Minister Eisenkot: Overarching goal of the next government is to change the direction in which the country is heading and to calm things down.
-- 12/11 01:01 [financialjuice] IMF: US Fed is appropriately in tightening cycle, fully supports Fed's focus on price stability and willingness to act to bring down inflation
-- 12/11 01:02 [financialjuice] Upcoming US Treasury Auctions December 14 auctions (settle December 17): US to sell $95 bln 3-month bills US to sell $82 bln 6-month bills
-- 12/11 01:11 [financialjuice] Trump ends remarks at the FBI Academy
-- 12/11 01:15 [financialjuice] Fed bids for 4-Week bills total $9.9 bln.
-- 12/11 01:33 [financialjuice] US 4-WEEK BILL BID-TO-COVER ACTUAL 2.92 (FORECAST -, PREVIOUS 2.960) $MACRO
-- 12/11 01:33 [financialjuice] US 4-WEEK BILL HIGH YIELD ACTUAL 4.105% (FORECAST -, PREVIOUS 4.100%) $MACRO
-- 12/11 01:34 [financialjuice] US 4-Week Bill Auction High Yield 4.105% Bid-to-cover 2.92 Sells $100 bln Awards 67.44% of bids at high
-- 12/11 01:36 [financialjuice] ❗ US Cyber Command was hacked by foreign adversary - NBC.
-- 12/11 01:37 [financialjuice] Hack involved 2 internal cyber command networks - NBC.
-- 12/11 01:39 [financialjuice] IBM CEO Arvind Krishna: It is time to be worried about cybersecurity - CNBC Interview. $IBM
-- 12/11 01:43 [financialjuice] Hackers recently accessed two US Cyber Command networks and have attempted to target software platforms used by the Pentagon - NBC, citing two sources familiar.
-- 12/11 01:49 [financialjuice] UK's Healey: UK government hasn't given up on cutting benefits bill.
-- 12/11 01:52 [financialjuice] FDIC Board approves final rule implementing GENIUS Act. Rule takes effect Jan 18th, 2027
-- 12/11 02:01 [financialjuice] WASDE CORN END STOCKS ACTUAL 1858M (FORECAST 1783M, PREVIOUS 1783M) $MACRO
-- 12/11 02:01 [financialjuice] WASDE COTTON END STOCKS ACTUAL 3M (FORECAST 3.4M, PREVIOUS 3.7M) $MACRO
-- 12/11 02:01 [financialjuice] WASDE SOYBEAN END STOCKS ACTUAL 300M (FORECAST 300M, PREVIOUS 300M) $MACRO
-- 12/11 02:01 [financialjuice] WASDE WHEAT END STOCKS ACTUAL 748M (FORECAST 743M, PREVIOUS 743M) $MACRO
-- 12/11 02:02 [financialjuice] Freddie Mac: US 30-year fixed-rate mortgage averages 7.23% in Dec 10 week vs 7.21% prior week
-- 12/11 02:03 [financialjuice] Google: Gemini adds over 70 connected apps to its platform. $GOOGL
-- 12/11 02:05 [financialjuice] US 3Q household net worth falls to $1.329 trln
-- 12/11 02:08 [financialjuice] Google launches Gemini Transcribe Live 1, Transcribe 1; Transcribe Live 1 built for real-time streaming voice agents and live phone calls. $GOOGL
-- 12/11 02:12 [financialjuice] JPMorgan's Dimon: Speaking with lawmakers on cybersecurity risks. speaks to reporters at the Capitol. $JPM
-- 12/11 02:15 [financialjuice] US Military: Aware of North Korea missile launches Dec. 10th.
-- 12/11 02:47 [financialjuice] US Air Force locks down software delivery system 'Platform One' after AI firm finds Chinese code inside - Sources
-- 12/11 03:00 [financialjuice] Treasury WI 30 Yr yield 5.289% before $22 billion auction
-- 12/11 03:00 [financialjuice] Fitch Ratings: World growth revised up on AI boom but monetary tightening gathers pace
-- 12/11 03:02 [financialjuice] US 30-YEAR BOND HIGH YIELD ACTUAL 5.3% (FORECAST -, PREVIOUS 5.441%) $MACRO
-- 12/11 03:03 [financialjuice] US 30 Yr Bond Auction High Yield 5.300% [Tail 1.1 BPS] Bid-to-cover 2.57 Awards 56.65% of bids at high Primary Dealers take 8.1% Direct 21.1% Indirect 70.8%
-- 12/11 03:03 [financialjuice] US 30-YEAR BOND BID-TO-COVER ACTUAL 2.570 (FORECAST -, PREVIOUS 2.360) $MACRO
-- 12/11 03:04 [financialjuice] Fitch Ratings revises near-term oil and gas price assumptions
-- 12/11 03:16 [financialjuice] Republican Senator Moreno: Expects Senate to take up Chinese connected vehicle bill as soon as Friday
-- 12/11 03:28 [financialjuice] Nvidia CEO Jensen Huang arrives at US House for closed-door testimony. $NVDA
-- 12/11 03:29 [financialjuice] EU's Pierrakakis: Inflation has risen, driven by geopolitics.
-- 12/11 03:30 [financialjuice] EU's Pierrakakis: War in middle east has damaged growth.
-- 12/11 03:34 [financialjuice] Huang doesn't talk to reporters on his way to hearing. $NVDA
-- 12/11 03:42 [financialjuice] Nvidia set to erase gain since Huang returned as CEO. $NVDA
-- 12/11 03:47 [financialjuice] ❗ Nvidia's CEO Huang: Nvidia to own computers sent to regional cloud customers. $NVDA
-- 12/11 03:52 [financialjuice] Claude: Claude Duet is out of research preview.
-- 12/11 03:52 [financialjuice] Claude: Claude Duet is out of research preview, available on iOS, Android, Mac and web to all Pro, Max, Ultra, Team subscribers, except in EEA, UK, Switzerland.
-- 12/11 04:00 [financialjuice] US FEDERAL BUDGET BALANCE ACTUAL -183.00B (FORECAST -241.5B, PREVIOUS -404.00B) $MACRO
-- 12/11 04:02 [financialjuice] US Federal Budget Balance November 2026 Report
-- 12/11 04:10 [financialjuice] EU Commission's Von der Leyen: I will not seek a third term as president.
-- 12/11 04:13 [financialjuice] Trump: The Federal Reserve Board just drove down the stock market 1500 points, or $2.3 trillion - Truth Social.
-- 12/11 04:22 [financialjuice] Iran shuts all schools and universities due to a gas shortage - Reports.
-- 12/11 04:24 [financialjuice] Microsoft releases an out-of-band IIS security update. $MSFT
-- 12/11 04:27 [financialjuice] South Korea, US agree to resume talks on nuclear-powered submarines and nuclear fuel enrichment - Yonhap, citing National Security Adviser Wi Sung-lac.
-- 12/11 04:30 [financialjuice] French PM Lecornu: Spending cuts in planned 2027 budget raised to €58 billion to bring deficit to 5%
-- 12/11 04:31 [financialjuice] NYMEX WTI crude futures settle at $81.91 a barrel, down 10 cents, 0.12%
-- 12/11 04:31 [financialjuice] NYMEX diesel January futures settle at $3.3501 a gallon.
-- 12/11 04:31 [financialjuice] NYMEX gasoline January futures settle at $2.4785 a gallon
-- 12/11 04:32 [financialjuice] Nscale board considers selling off flagship West Virginia site - FT.
-- 12/11 04:32 [financialjuice] NYMEX Nat Gas January futures settle at $3.9740/MMBTU
-- 12/11 04:33 [financialjuice] Nscale’s board is holding talks on urgently raising capital, including the option of selling its flagship West Virginia data centre site - FT.
-- 12/11 04:35 [financialjuice] Nscale also mulls bridge financing and a credit backstop with NVIDIA - FT.
-- 12/11 04:44 [financialjuice] Brent crude futures settle at $90.18/bbl, up 48 cents, 0.54%.
-- 12/11 05:15 [financialjuice] Israel's Eisenkot wins parliament confidence vote - Channel 12.
-- 12/11 05:26 [financialjuice] Friday FX Option Expiries
-- 12/11 05:29 [financialjuice] Records show Megaspeed authorized a Chinese businessman accused of Nvidia chip smuggling to sell its services in Southeast Asia.
-- 12/11 05:32 [financialjuice] US Secretary of State Rubio is going to attend the G20 leaders’ summit in Miami.
-- 12/11 05:34 [financialjuice] US House of Representatives blocks defense policy and surveillance bills, complicating chances of passage this year
-- 12/11 05:43 [financialjuice] White House touts $700 million in savings from EU methane delay
-- 12/11 05:46 [financialjuice] US Attorney General Blanche: This week's indictment shows elaborate chip diversion.
-- 12/11 05:48 [financialjuice] US Commerce Secretary Lutnick: We have increased end-use checks by 40% this year.
-- 12/11 05:50 [financialjuice] US Commerce Secretary Lutnick on chip diversions: We will see more indictments.
-- 12/11 05:50 [financialjuice] US Commerce Secretary Lutnick ends remarks to reporters.
-- 12/11 05:51 [financialjuice] ❗ MOC IMBALANCE S&P 500: 1546.3 MLN NASDAQ 100: 2062.2 MLN DOW 30: 546.7 MLN MAG 7: 777.9 MLN $MACRO
-- 12/11 05:57 [financialjuice] Iran: Ships visiting Israeli ports face 2-year Hormuz ban.
-- 12/11 06:07 [financialjuice] North Korea condemns South Korea-US Nuclear Consultative Group - KCNA
-- 12/11 06:10 [financialjuice] Commerce: Merchants now can make sales in Google Search and Gemini. $GOOGL
-- 12/11 06:10 [financialjuice] Commerce links BigcOmmerce merchants to Google AI via UCP. $GOOGL
-- 12/11 06:25 [financialjuice] US Representative Crow: I personally would want the FBI director to come before the House Intel Committee.
-- 12/11 06:29 [financialjuice] Tech Rout Rattles Wall Street as AI Funding Fears Meet Rising Rates - US Market Wrap
-- 12/11 06:30 [financialjuice] NEW ZEALAND MANUFACTURING PMI ACTUAL 54.1 (FORECAST -, PREVIOUS 54.9) $MACRO
-- 12/11 06:30 [financialjuice] Australia raises CPI inflation forecast to 3.5% in 2026/27, sees 2.5% through 2029/30; lifts unemployment rate forecast to 5.0% in 2026/27, 5.25% for 2027/28.
-- 12/11 06:30 [financialjuice] Australia MYEFO: Government finds net savings of A$13.2 bln in 2026/27, sees budget deficit at A$25.1 bln vs A$31.5 bln projected in May, but deficit to widen from there
-- 12/11 06:35 [financialjuice] Australia Treasurer: Recent cyber attacks in Australia add to volatility and vulnerability in the economy.
-- 12/11 06:36 [financialjuice] Australia Treasurer: Cyber attacks have become more automated, more aggressive, and more frequent.
-- 12/11 06:50 [financialjuice] Huang leaves the Capitol after the House Intel Committee hearing.
-- 12/11 06:52 [financialjuice] North Korea: Nuclear weapons are inviolable and irreversible
-- 12/11 06:55 [financialjuice] House Intel Committee Ranking Democrat Himes: Ability to protect supply chains, especially in chips, is about as leaky as it can get; retrospective view is one of negligence.
-- 12/11 07:01 [financialjuice] IMF: executive board approves $105 million in urgent financial aid for Nepal
-- 12/11 07:03 [financialjuice] Earthquake magnitude 4.6 hits Caraballeda, Venezuela: USGS
-- 12/11 07:23 [financialjuice] US House intelligence committee chairman Crawford: disappointed by Nvidia CEO Jensen Huang's failure to answer some questions
-- 12/11 07:39 [financialjuice] U.S. House backs resolution limiting Trump’s war powers on Iran
-- 12/11 07:43 [financialjuice] Microchip and PMC Solutions accelerate transition to post-quantum cryptography
+- 12/11 17:19 [financialjuice] UBS Global Wealth Management expects the US Fed to deliver two 25 bps rate hikes each in January and March 2027 vs. the prior forecast of a single rate hike in March
+- 12/11 18:01 [financialjuice] IEA: Member countries plan to release a further 50 million barrels of emergency oil stocks through end-February 2027, broadly split between US SPR crude and products in Europe
+- 12/11 18:01 [financialjuice] ITALIAN INDUSTRIAL PRODUCTION MOM ACTUAL 0.2% (FORECAST -0.3%, PREVIOUS 1.2%) $MACRO
+- 12/11 18:01 [financialjuice] IEA: Fully restoring crude and condensate stocks drawn down in 2026 could take until 2028 in its base case
+- 12/11 18:01 [financialjuice] IEA sees world oil demand in 2027 rising by 2.18 million bpd, up 170,000 bpd from previous forecast
+- 12/11 18:01 [financialjuice] IEA expects world oil supply to exceed demand by 2.5 million bpd in 2027 in its base case (vs. 3.8 million bpd prev. forecast)
+- 12/11 18:01 [financialjuice] IEA cuts global oil supply forecast in 2027 by 1.3 million bpd to 106.9 million bpd, citing rising pace of attacks on Middle East and Russian energy infrastructure
+- 12/11 18:01 [financialjuice] IEA: Russia's gasoil and diesel exports increased for the second month in a row in November from October, by 120,000 bpd to 390,000 bpd
+- 12/11 18:01 [financialjuice] IEA: Russian oil production fell by 760,000 bpd in November from October to 8.06 million bpd due to Ukrainian drone attacks
+- 12/11 18:32 [financialjuice] BoE: Savanta survey in November showed year-ahead inflation expectations of 3.5%, up from 3.2% in August
+- 12/11 18:49 [financialjuice] Iran's Revolutionary Guards Navy: Two oil tankers hit naval mines in Strait of Hormuz, causing explosions and fires - State TV
+- 12/11 19:24 [financialjuice] BoJ is said to see conditions for more hikes after December move - Sources
+- 12/11 19:35 [financialjuice] BoE: New rules on funded reinsurance will take effect from 1st July 2027, retaining the underlying structure of proposals made in April
+- 12/11 19:37 [financialjuice] French government survives first of two no-confidence motions
+- 12/11 21:16 [financialjuice] Poll: BoE to raise bank rate to 4.25% on December 17th, said 34 of 60 economists, majority shifts from no move in updated December 10th poll
+- 12/11 21:28 [financialjuice] Yemen's Houthis: Saudi arabia's Jeddah port has become a 'legitimate target' and calls for its immediate evacuation
+- 12/11 21:30 [financialjuice] Poll: US 30-year mortgage rate to average 6.62% in 2026, 7.02% in 2027, and 6.63% in 2028 (vs 6.43%, 6.40%, and 6.25% respectively in Q3 poll)
+- 12/11 21:30 [financialjuice] Poll: Average US home prices to rise 1.8% in 2026, 1.5% in 2027 (vs 1.5% and 2.3% in Q3 poll)
+- 12/11 21:47 [financialjuice] Japan Government: Additional funding to be secured through 900 billion Yen in tax measures sometime during the five years
+- 12/11 21:48 [financialjuice] Japan Government: Funding to be secured through budget reform, rising tax revenue, spending reform, temporary non-tax revenue, etc for the time being
+- 12/11 21:48 [financialjuice] Japan Government: To raise 5-year defence spending budget to 66.3 trillion yen from fy2027/28.
+- 12/11 22:00 [financialjuice] Secured overnight financing rate: 4.15% Dec. 10th vs 3.91% Dec. 9th
+- 12/11 22:09 [financialjuice] Morning Juice – US Session Prep (11th December)
+- 12/11 22:30 [financialjuice] CANADIAN BUILDING PERMITS MOM ACTUAL 9% (FORECAST 1%, PREVIOUS -4.1%) $MACRO
+- 12/11 22:50 [financialjuice] Germany October current account surplus €14.178B
+- 12/11 22:50 [financialjuice] GERMAN CURRENT ACCOUNT BALANCE NSA ACTUAL 14.178B (FORECAST -, PREVIOUS 18.7B) $MACRO
+- 12/11 23:00 [financialjuice] Effective Fed Funds Rate 4.14% December 10 vs 3.89% December 9
+- 12/11 23:03 [financialjuice] US exporters sell 106,000 tons of soybeans to China.
+- 12/11 23:31 [financialjuice] ❗ MOO IMBALANCE S&P 500: -133.5 MLN NASDAQ 100: 3.9 MLN DOW 30: -11.6 MLN MAG 7: 6.2 MLN $MACRO
+- 12/11 23:36 [financialjuice] Amazon invests $3 billion in Sidney, Ohio data center campus. $AMZN
+- 12/11 23:46 [financialjuice] Fed's Goolsbee: Economic growth has been solid.
+- 12/11 23:47 [financialjuice] Fed's Goolsbee: Job market stable.
+- 12/11 23:47 [financialjuice] Fed's Goolsbee: The problem area has been inflation.
+- 12/11 23:47 [financialjuice] Fed's Goolsbee: Inflation at best has stalled out, maybe going the wrong way.
+- 12/11 23:48 [financialjuice] Fed's Goolsbee: It's definitely possible that the Fed is late.
+- 12/11 23:49 [financialjuice] Fed's Goolsbee: Earlier favorable inflation readings were a blip.
+- 12/11 23:50 [financialjuice] Fed's Goolsbee: Disturbing that inflation is shifting to excess demand.
+- 12/11 23:55 [financialjuice] Fed's Goolsbee: Warsh has brought his level-headedness to the Fed
+- 12/11 23:56 [financialjuice] Fed's Goolsbee: It's good for organizations with a lot of traditions and history to 'shake it up'
+- 12/11 23:57 [financialjuice] Fed's Goolsbee: Did not get an email from Trump's aide
+- 12/12 00:01 [financialjuice] Fed's Goolsbee: The more hype there is about the future, the more you could be overheating the economy now.
+- 12/12 00:03 [financialjuice] US Rep. Waters raises concern on Trump owning Nvidia shares - WSJ.
+- 12/12 00:03 [financialjuice] US Rep. Waters asks SEC to probe Huang reinstatement - WSJ $NVDA
+- 12/12 00:06 [financialjuice] Fed's Goolsbee: The Fed has to act and reestablish credibility.
+- 12/12 00:07 [financialjuice] Fed's Goolsbee: If we had known 6 months ago that inflation wasn't starting to come down and would be persistent, we would have acted differently.
+- 12/12 00:09 [financialjuice] Fed's Goolsbee: Not in a situation where there is a tradeoff with the employment mandate.
+- 12/12 00:10 [financialjuice] Fed's Goolsbee: CPI services inflation still very high, not improving.
+- 12/12 00:11 [financialjuice] US House Democratic Leader Jeffries: NDAA not moving forward because we refuse Iran funds.
+- 12/12 00:12 [financialjuice] Fed's Goolsbee: It's not obvious that we are overheated.
+- 12/12 00:13 [financialjuice] Fed's Goolsbee: I think data center inflation is starting to spread out
+- 12/12 00:14 [financialjuice] House Minority Leader Jeffries on Nvidia: Still a lot we need to learn. $NVDA
+- 12/12 00:14 [financialjuice] Fed's Barkin: Consumer spending has remained vibrant, people have jobs and wages are flat to up
+- 12/12 00:15 [financialjuice] Fed's Barkin: Consumption and AI investment boom has kept the economy growing
+- 12/12 00:18 [financialjuice] Crypto Fear & Greed Index: 5/100 - Extreme Fear
+- 12/12 00:18 [financialjuice] House Minority Leader Jeffries: Will move to end Iran war and also end tariffs in new Congress.
+- 12/12 00:19 [financialjuice] House Minority Leader Jeffries: New Congress will move to raise minimum wage.
+- 12/12 00:19 [financialjuice] Fear & Greed Index: 24/100 - Extreme Fear
+- 12/12 00:19 [financialjuice] Fed's Barkin: In an "odd" labor market with the workforce not growing
+- 12/12 00:20 [financialjuice] Fed's Goolsbee: I still think the job market is pretty strong
+- 12/12 00:21 [financialjuice] Fed's Barkin: Employers today regard the labor market as balanced.
+- 12/12 00:21 [financialjuice] Fed's Barkin: AI will be transformative to the labor market, but so far has had a narrow impact in particular occupations
+- 12/12 00:22 [financialjuice] Fed's Barkin: The key issue for the AI workforce transition is how fast it happens and how much job-to-skills mismatch there is.
+- 12/12 00:25 [financialjuice] White House: Anthropic's Brown donating stock to Trump Accounts. $ANT
+- 12/12 00:27 [financialjuice] Fed's Barkin: As long as the job market stays healthy, it is hard to see what would make people pull back
+- 12/12 00:31 [financialjuice] Russia's Novak: Russia to expand gas export capacity to Central Asia
+- 12/12 00:32 [financialjuice] French PM forces part of state budget bill through parliament without a vote, invoking Article 49.3 of the Constitution
+- 12/12 00:34 [financialjuice] Russia's Novak: Russia to expand gas export capacity to Central Asia to 11 BCM.
+- 12/12 00:39 [financialjuice] US House has enough votes to pass five-year farm bill; voting continues
+- 12/12 00:40 [financialjuice] Israel's Ambassador to US to step down in coming weeks.
+- 12/12 00:42 [financialjuice] France Unbowed to call new no-confidence motion in Govt.
+- 12/12 00:54 [financialjuice] US House passes five-year farm bill, sends it to the Senate for a vote
+- 12/12 00:58 [financialjuice] French National Rally's (RN) Tanguy: No reason to back no-confidence motion against government
+- 12/12 01:00 [financialjuice] Fed's Barkin: Businesses are experiencing broad-based price pressures and are determined to pass them along.
+- 12/12 01:01 [financialjuice] Fed's Barkin: I expect that trend to have a significant impact on prices in the first quarter of the year.
+- 12/12 01:01 [financialjuice] Fed's Barkin: The degree of further tightening remains a judgment call as officials assess sources of inflation, impact of demand.
+- 12/12 01:01 [financialjuice] Fed's Barkin: I do not see broad overheating in the economy right now, but demand and consumption are strong on a broad basis.
+- 12/12 01:01 [financialjuice] Fed's Barkin: Fed has to be attentive to broad-based financial conditions, but nothing yet in stock or other market action to argue against Wednesday's rate hike.
+- 12/12 01:01 [financialjuice] Fed's Barkin: I did not get an email from Trump aide about monetary policy.
+- 12/12 01:02 [financialjuice] Fed's Barkin: Key question about any equity decline is how it effects real variables like consumer spending and investment.
+- 12/12 01:02 [financialjuice] Fed's Barkin: Fed must take a big picture view of market conditions, not focus on day-to-day changes.
+- 12/12 01:14 [financialjuice] ❗ Traders mostly erase wagers on more than two Fed hikes in 2027.
+- 12/12 01:26 [financialjuice] CENTCOM: US forces continue to enforce blockade against Iran.
+- 12/12 01:29 [financialjuice] JPMorgan cuts target price of SK Hynix to $175 from $260
+- 12/12 01:52 [financialjuice] French PM Lecornu: We have avoided, for now, risk of a financial crisis.
+- 12/12 02:06 [financialjuice] Trump: Putin agreed to a holiday ceasefire December 31-January 2nd.
+- 12/12 02:07 [financialjuice] Trump: We have additionally asked for ceasefires on December 24th, 25th, and 26th, and that is being considered by both sides.
+- 12/12 02:10 [financialjuice] Senate is poised to take key procedural step to fund the government; senate procedural vote on stopgap funding bill is ongoing. Voting continues
+- 12/12 02:31 [financialjuice] France’s President Macron: Confirms March EU summit cannot be used for budget.
+- 12/12 02:31 [financialjuice] US Senate advances funding bill to avert shutdown, passage expected later on Friday.
+- 12/12 02:53 [financialjuice] Cloudflare CEO Matthew Prince: Added a Cloudflare WAF rule to protect customers against Microsoft's IIS flaw. $MSFT $NET
+- 12/12 03:01 [financialjuice] US BAKER HUGHES TOTAL RIG COUNT ACTUAL 608 (FORECAST -, PREVIOUS 607) $MACRO
+- 12/12 03:01 [financialjuice] US BAKER HUGHES OIL RIG COUNT ACTUAL 472 (FORECAST -, PREVIOUS 470) $MACRO
+- 12/12 03:04 [financialjuice] Senate Appropriations Committee to hold Dec. 17 hearing on AI
+- 12/12 03:10 [financialjuice] WATCH LIVE: US Energy Secretary Wright Speaks
+- 12/12 03:11 [financialjuice] France's Lescure: French government faces six no-confidence votes, two on Monday.
+- 12/12 03:12 [financialjuice] US backs LATAM tech fund with up to $400 mln to counter China.
+- 12/12 03:12 [financialjuice] TikTok no longer banned on Senate devices or network - Punchbowl
+- 12/12 03:16 [financialjuice] US Energy Secretary Wright sees permitting law speeding mines, pipes and transmission.
+- 12/12 03:23 [financialjuice] US Energy Secretary Wright: Mines are not a 'zero' issue in the Strait of Hormuz
+- 12/12 03:25 [financialjuice] US Energy Secretary Wright: There is 'room' for US fuel prices to decrease further
+- 12/12 03:26 [financialjuice] US Energy Secretary Wright: US wants more oil tankers in the Strait of Hormuz.
+- 12/12 03:27 [financialjuice] US Energy Secretary Wright: The US asked for more ships in meeting with oil traders.
+- 12/12 03:37 [financialjuice] Fitch Ratings: Global oil & gas prices will ease but support solid credit profiles
+- 12/12 03:43 [financialjuice] Senator seeks Nvidia answer on preservation hold by Dec. 18. $NVDA
+- 12/12 03:52 [financialjuice] WATCH LIVE: Fed's Waller Speaks 2 PM ET
+- 12/12 04:01 [financialjuice] OpenAI debuts new Astra AI model after backlash to prior update; GPT-6.3 Astra rolling out in API starting today, prices per mln tokens unchanged from GPT-6.2 Astra
+- 12/12 04:03 [financialjuice] US: Implementing licensing requirement on certain critical quantum and semiconductor commodities, software and technologies essential to US national security - Federal Register.
+- 12/12 04:12 [financialjuice] Fed's Waller: I supported a 25 bps hike without dissent because the dot plot showed an appropriately hawkish signal.
+- 12/12 04:13 [financialjuice] Fed's Waller: A quarter point in December and a quarter point in January was equivalent to a larger hike in December.
+- 12/12 04:13 [financialjuice] Fed's Waller: I won't say whether I expect two or three hikes in 2027.
+- 12/12 04:13 [financialjuice] Fed's Waller: Fed has been waiting for several years for price shocks to subside; that could still happen but Fed needs to make sure it would stick
+- 12/12 04:15 [financialjuice] Fed's Waller: Need to see inflation declines sticking before cuts.
+- 12/12 04:15 [financialjuice] Fed's Cook: AI stability considerations include buildout, cyber risks.
+- 12/12 04:15 [financialjuice] Fed's Cook does not comment on monetary policy outlook
+- 12/12 04:16 [financialjuice] Fed's Cook: Markets are more volatile but the financial system 'remains resilient'; resilience tied to strong household and business balance sheets.
+- 12/12 04:16 [financialjuice] Fed's Waller: Can't assume more supply shocks won't emerge; 'looking through' individual supply shocks assumes no further shocks will arrive, could put inflation expectations at risk.
+- 12/12 04:19 [financialjuice] Fed's Waller: Core inflation has not changed much and is still not getting where the Fed needs it to be.
+- 12/12 04:19 [financialjuice] Fed's Waller: The Fed can 'do a few' rate hikes and see if inflation falls; if it does not, the Fed may have to do more.
+- 12/12 04:20 [financialjuice] Fed's Waller: As long as the Fed is signalling to markets it is leaning towards higher rates, it will have the impact the Fed needs; shows communications helps.
+- 12/12 04:20 [financialjuice] Fed's Waller: CPI report was softer but not where it needs to be
+- 12/12 04:21 [financialjuice] Fed's Waller: The Fed is 'on it' when it comes to cyber risk.
+- 12/12 04:23 [financialjuice] Fed's Waller: Interest in CBDCs has waned; many countries are no longer seriously exploring the idea
+- 12/12 04:26 [financialjuice] Fed's Waller: If there is a correction in AI through equities or corporate bonds that is fine, and involves losses that are part of capitalism
+- 12/12 04:26 [financialjuice] Fed's Waller: Biggest concern is how regulated banks are exposed to the AI boom and financing
+- 12/12 04:27 [financialjuice] Fed's Waller: On communications, don't see the need to throw out what is a useful tool.
+- 12/12 04:30 [financialjuice] Fed's Waller: US households are facing a very high price-to-income ratio when it comes to buying a house; cutting interest rates won't automatically improve affordability
+- 12/12 04:31 [financialjuice] NYMEX WTI crude futures settle at $77.20 a barrel, down $4.71, 5.75%
+- 12/12 04:31 [financialjuice] NYMEX gasoline Jan. futures settle at $2.3563 a gallon
+- 12/12 04:31 [financialjuice] NYMEX diesel Jan. futures settle at $3.2193 a gallon
+- 12/12 04:32 [financialjuice] NYMEX Nat Gas Jan. futures settle at $3.9710/MMBTU
+- 12/12 04:39 [financialjuice] Fed's Waller: Q4 growth may be around 2.5% range
+- 12/12 04:40 [financialjuice] Fed's Waller: Concerned there is not enough churn in the labor market, but that is not a problem monetary policy can address.
+- 12/12 04:40 [financialjuice] Fed's Waller: Monthly job growth of zero to 50k may be the "new normal"
+- 12/12 04:41 [financialjuice] Fed's Cook: Fed has to get inflation under control.
+- 12/12 04:41 [financialjuice] Fed's Waller: US must rely on productivity gains for growth
+- 12/12 04:41 [financialjuice] Fed's Cook: Inflation has become more broad-based
+- 12/12 04:41 [financialjuice] Fed's Cook: Job market is broadly balanced
+- 12/12 04:41 [financialjuice] Fed's Cook: Fed's main focus is on inflation, that drove decision on rates
+- 12/12 04:43 [financialjuice] Fed's Cook: Payroll signal has been hard to read, mainly watching the jobless rate right now.
+- 12/12 04:43 [financialjuice] Fed's Cook: It seems as if the labor market is 'fairly stable'.
+- 12/12 04:46 [financialjuice] Fed's Cook: Markets are functioning based on a broad range of indicators
+- 12/12 04:53 [financialjuice] Brent crude futures settle at $84.77/bbl, down $5.41, 6%.
+- 12/12 04:54 [financialjuice] Fed's Cook: My biggest fear is inflation expectations becoming unanchored
+- 12/12 04:55 [financialjuice] Fed's Cook: Does not see inflation expectations becoming unanchored in the US so far.
+- 12/12 04:59 [financialjuice] Fed's Cook: Having regular conversations about AI-related cyber risk.
+- 12/12 05:02 [financialjuice] fed's cook: fed rate hikes so far have not been 'enough'.
+- 12/12 05:02 [financialjuice] Fed's Cook: At least two or three more hikes are in order.
+- 12/12 05:03 [financialjuice] Week Ahead: Economic Indicators 14th – 18th December (US)
+- 12/12 05:03 [financialjuice] New York Fed: Plans $12.4 bln of reinvestment purchases and $10 bln of reserve management purchases between Dec 14 and Jan 14.
+- 12/12 05:03 [financialjuice] Fed to buy $10 billion of bills for reserve management.
