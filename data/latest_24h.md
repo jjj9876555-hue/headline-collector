@@ -7,80 +7,23 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近24時間
-生成: 2026-12-12 05:12 JST／対象: 12/11 05:12 〜 12/12 05:12 JST（時刻はすべて日本時間）
+生成: 2026-12-12 19:32 JST／対象: 12/11 19:32 〜 12/12 19:32 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 195 | 12/11 05:15 | 12/12 05:03 | ⚠ 447分（07:43→15:11） |
+| financialjuice | 176 | 12/11 19:35 | 12/12 18:52 | ⚠ 167分（14:08→16:56） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 195 行（統合前 195 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 176 行（統合前 178 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/11 05:15 [financialjuice] Israel's Eisenkot wins parliament confidence vote - Channel 12.
-- 12/11 05:26 [financialjuice] Friday FX Option Expiries
-- 12/11 05:29 [financialjuice] Records show Megaspeed authorized a Chinese businessman accused of Nvidia chip smuggling to sell its services in Southeast Asia.
-- 12/11 05:32 [financialjuice] US Secretary of State Rubio is going to attend the G20 leaders’ summit in Miami.
-- 12/11 05:34 [financialjuice] US House of Representatives blocks defense policy and surveillance bills, complicating chances of passage this year
-- 12/11 05:43 [financialjuice] White House touts $700 million in savings from EU methane delay
-- 12/11 05:46 [financialjuice] US Attorney General Blanche: This week's indictment shows elaborate chip diversion.
-- 12/11 05:48 [financialjuice] US Commerce Secretary Lutnick: We have increased end-use checks by 40% this year.
-- 12/11 05:50 [financialjuice] US Commerce Secretary Lutnick on chip diversions: We will see more indictments.
-- 12/11 05:50 [financialjuice] US Commerce Secretary Lutnick ends remarks to reporters.
-- 12/11 05:51 [financialjuice] ❗ MOC IMBALANCE S&P 500: 1546.3 MLN NASDAQ 100: 2062.2 MLN DOW 30: 546.7 MLN MAG 7: 777.9 MLN $MACRO
-- 12/11 05:57 [financialjuice] Iran: Ships visiting Israeli ports face 2-year Hormuz ban.
-- 12/11 06:07 [financialjuice] North Korea condemns South Korea-US Nuclear Consultative Group - KCNA
-- 12/11 06:10 [financialjuice] Commerce: Merchants now can make sales in Google Search and Gemini. $GOOGL
-- 12/11 06:10 [financialjuice] Commerce links BigcOmmerce merchants to Google AI via UCP. $GOOGL
-- 12/11 06:25 [financialjuice] US Representative Crow: I personally would want the FBI director to come before the House Intel Committee.
-- 12/11 06:29 [financialjuice] Tech Rout Rattles Wall Street as AI Funding Fears Meet Rising Rates - US Market Wrap
-- 12/11 06:30 [financialjuice] NEW ZEALAND MANUFACTURING PMI ACTUAL 54.1 (FORECAST -, PREVIOUS 54.9) $MACRO
-- 12/11 06:30 [financialjuice] Australia raises CPI inflation forecast to 3.5% in 2026/27, sees 2.5% through 2029/30; lifts unemployment rate forecast to 5.0% in 2026/27, 5.25% for 2027/28.
-- 12/11 06:30 [financialjuice] Australia MYEFO: Government finds net savings of A$13.2 bln in 2026/27, sees budget deficit at A$25.1 bln vs A$31.5 bln projected in May, but deficit to widen from there
-- 12/11 06:35 [financialjuice] Australia Treasurer: Recent cyber attacks in Australia add to volatility and vulnerability in the economy.
-- 12/11 06:36 [financialjuice] Australia Treasurer: Cyber attacks have become more automated, more aggressive, and more frequent.
-- 12/11 06:50 [financialjuice] Huang leaves the Capitol after the House Intel Committee hearing.
-- 12/11 06:52 [financialjuice] North Korea: Nuclear weapons are inviolable and irreversible
-- 12/11 06:55 [financialjuice] House Intel Committee Ranking Democrat Himes: Ability to protect supply chains, especially in chips, is about as leaky as it can get; retrospective view is one of negligence.
-- 12/11 07:01 [financialjuice] IMF: executive board approves $105 million in urgent financial aid for Nepal
-- 12/11 07:03 [financialjuice] Earthquake magnitude 4.6 hits Caraballeda, Venezuela: USGS
-- 12/11 07:23 [financialjuice] US House intelligence committee chairman Crawford: disappointed by Nvidia CEO Jensen Huang's failure to answer some questions
-- 12/11 07:39 [financialjuice] U.S. House backs resolution limiting Trump’s war powers on Iran
-- 12/11 07:43 [financialjuice] Microchip and PMC Solutions accelerate transition to post-quantum cryptography
-- 12/11 15:11 [financialjuice] DUTCH TRADE BALANCE ACTUAL 8.605B (FORECAST -, PREVIOUS 12.262B) $MACRO
-- 12/11 16:00 [financialjuice] UK CONSTRUCTION OUTPUT MOM ACTUAL 0.7% (FORECAST -0.2%, PREVIOUS 0.8%) $MACRO
-- 12/11 16:00 [financialjuice] UK SERVICES MOM ACTUAL -0.1% (FORECAST 0.1%, PREVIOUS 0.2%) $MACRO
-- 12/11 16:00 [financialjuice] ❗ UK GDP ESTIMATE 3M/3M ACTUAL 0.6% (FORECAST 0.6%, PREVIOUS 0.7%) $MACRO
-- 12/11 16:00 [financialjuice] ‼ BREAKING: UK GDP ESTIMATE MOM ACTUAL 0% (FORECAST 0.1%, PREVIOUS 0.2%) $MACRO
-- 12/11 16:00 [financialjuice] UK MANUFACTURING PRODUCTION YOY ACTUAL 3.6% (FORECAST -, PREVIOUS 4.4%) $MACRO
-- 12/11 16:00 [financialjuice] SWEDISH CPI YOY ACTUAL 1.9% (FORECAST 1.9%, PREVIOUS 1.9%) $MACRO
-- 12/11 16:01 [financialjuice] UK GOODS TRADE BALANCE NON-EU ACTUAL -9.772B (FORECAST -, PREVIOUS -8.985B) $MACRO
-- 12/11 16:02 [financialjuice] UK GDP Estimate October 2026 Report
-- 12/11 16:43 [financialjuice] China and the US held a defence work meeting - China's defence ministry
-- 12/11 16:45 [financialjuice] ❗ FRENCH HICP YOY FINAL ACTUAL 3.1% (FORECAST 3.2%, PREVIOUS 3.2%) $MACRO
-- 12/11 16:45 [financialjuice] ❗ FRENCH HICP MOM FINAL ACTUAL -0.8% (FORECAST -0.7%, PREVIOUS -0.7%) $MACRO
-- 12/11 16:46 [financialjuice] ❗ FRENCH CPI MOM NSA ACTUAL -0.7% (FORECAST -0.7%, PREVIOUS -0.7%) $MACRO
-- 12/11 16:46 [financialjuice] ❗ FRENCH CPI YOY NSA ACTUAL 2.8% (FORECAST 2.9%, PREVIOUS 2.9%) $MACRO
-- 12/11 17:01 [financialjuice] Currency Strength Chart: Strongest: CHF, NZD, EUR, JPY, GBP, CAD, AUD, USD - Weakest
-- 12/11 17:19 [financialjuice] UBS Global Wealth Management expects the US Fed to deliver two 25 bps rate hikes each in January and March 2027 vs. the prior forecast of a single rate hike in March
-- 12/11 18:01 [financialjuice] IEA: Member countries plan to release a further 50 million barrels of emergency oil stocks through end-February 2027, broadly split between US SPR crude and products in Europe
-- 12/11 18:01 [financialjuice] ITALIAN INDUSTRIAL PRODUCTION MOM ACTUAL 0.2% (FORECAST -0.3%, PREVIOUS 1.2%) $MACRO
-- 12/11 18:01 [financialjuice] IEA: Fully restoring crude and condensate stocks drawn down in 2026 could take until 2028 in its base case
-- 12/11 18:01 [financialjuice] IEA sees world oil demand in 2027 rising by 2.18 million bpd, up 170,000 bpd from previous forecast
-- 12/11 18:01 [financialjuice] IEA expects world oil supply to exceed demand by 2.5 million bpd in 2027 in its base case (vs. 3.8 million bpd prev. forecast)
-- 12/11 18:01 [financialjuice] IEA cuts global oil supply forecast in 2027 by 1.3 million bpd to 106.9 million bpd, citing rising pace of attacks on Middle East and Russian energy infrastructure
-- 12/11 18:01 [financialjuice] IEA: Russia's gasoil and diesel exports increased for the second month in a row in November from October, by 120,000 bpd to 390,000 bpd
-- 12/11 18:01 [financialjuice] IEA: Russian oil production fell by 760,000 bpd in November from October to 8.06 million bpd due to Ukrainian drone attacks
-- 12/11 18:32 [financialjuice] BoE: Savanta survey in November showed year-ahead inflation expectations of 3.5%, up from 3.2% in August
-- 12/11 18:49 [financialjuice] Iran's Revolutionary Guards Navy: Two oil tankers hit naval mines in Strait of Hormuz, causing explosions and fires - State TV
-- 12/11 19:24 [financialjuice] BoJ is said to see conditions for more hikes after December move - Sources
 - 12/11 19:35 [financialjuice] BoE: New rules on funded reinsurance will take effect from 1st July 2027, retaining the underlying structure of proposals made in April
 - 12/11 19:37 [financialjuice] French government survives first of two no-confidence motions
 - 12/11 21:16 [financialjuice] Poll: BoE to raise bank rate to 4.25% on December 17th, said 34 of 60 economists, majority shifts from no move in updated December 10th poll
@@ -219,3 +162,41 @@
 - 12/12 05:03 [financialjuice] Week Ahead: Economic Indicators 14th – 18th December (US)
 - 12/12 05:03 [financialjuice] New York Fed: Plans $12.4 bln of reinvestment purchases and $10 bln of reserve management purchases between Dec 14 and Jan 14.
 - 12/12 05:03 [financialjuice] Fed to buy $10 billion of bills for reserve management.
+- 12/12 05:22 [financialjuice] Monday FX Options Expiries
+- 12/12 05:30 [financialjuice] CFTC Positions in the Week Ended December 8th
+- 12/12 05:33 [financialjuice] Zelenskiy: Ukraine supports holiday ceasefire proposed by Trump
+- 12/12 05:48 [financialjuice] White House weighs new industry-backed AI safety group - Politico
+- 12/12 05:50 [financialjuice] White House Reviewing Plan For AI Safety Institute - Politico
+- 12/12 05:50 [financialjuice] ❗ MOC IMBALANCE S&P 500: -2076.5 MLN NASDAQ 100: -1087.4 MLN DOW 30: -562.5 MLN MAG 7: -270.1 MLN $MACRO
+- 12/12 06:07 [financialjuice] AI Rebound and Oil Slide Lift Stocks to Close a Volatile Week - US Market Wrap
+- 12/12 06:21 [financialjuice] Fitch Ratings: Neutral 2027 North American corporate outlook amid rising AI and policy uncertainty
+- 12/12 06:23 [financialjuice] US SEC proposes changes to Biden-era short selling rules that responded to GameStop issue. $GME
+- 12/12 06:36 [financialjuice] Nvidia is giving newer hires extra stock - Business Insider. $NVDA
+- 12/12 06:42 [financialjuice] Microsoft tracks active exploit of two critical vulnerabilities. $MSFT
+- 12/12 06:43 [financialjuice] White House issues memo on AI, bolstering US cybersecurity.
+- 12/12 06:44 [financialjuice] Microsoft released patches for two critical vulnerabilities. $MSFT
+- 12/12 06:59 [financialjuice] Cuba military action plan awaits Rubio and Trump approval - The Atlantic.
+- 12/12 07:07 [financialjuice] US commerce secretary launches probe into national security impact of battery imports and derivatives – Federal Register
+- 12/12 07:15 [financialjuice] US Commerce department launches trade probe into imports of batteries and derivatives
+- 12/12 08:05 [financialjuice] IMF: board finalizes select evaluations for Egypt
+- 12/12 08:06 [financialjuice] IMF: arrangement permits Egypt authorities to access roughly $2.3 billion
+- 12/12 09:11 [financialjuice] ❗ OpenAI trails Q4 business product revenue goal by 42% - WSJ
+- 12/12 09:26 [financialjuice] UKMTO: received delayed report of incident 15nm northeast of Khasab, Oman
+- 12/12 09:27 [financialjuice] Ukmto: tanker hit on port side by unidentified projectile while leaving Strait of Hormuz
+- 12/12 09:27 [financialjuice] UKMTO: all crew reported safe and accounted for, no environmental impact reported
+- 12/12 09:32 [financialjuice] OpenAI won't disclose hardware device in 2026 as planned: Fortune
+- 12/12 09:37 [financialjuice] US judge halts Trump administration rule ending housing aid for families with mixed immigration status
+- 12/12 09:52 [financialjuice] IMF: Pakistan allowed to draw around $1 billion and $205 million
+- 12/12 10:50 [financialjuice] US legislation to avoid government shutdown Saturday secures enough Senate votes for passage; voting continues
+- 12/12 10:56 [financialjuice] US Senate approves bill to finance government through March 19, avoiding shutdown, sends to Trump to sign into law
+- 12/12 12:01 [financialjuice] Saudi-led coalition: intercepted and destroyed two drones launched by Yemen's Houthis towards Riyadh, western regions
+- 12/12 13:57 [financialjuice] USTR makes rulings in Section 301 probe of Mexico on structural overcapacity and manufacturing output
+- 12/12 13:58 [financialjuice] USTR: releasing detailed report on Mexico's acts, policies, practices contributing to structural excess capacity and production
+- 12/12 13:58 [financialjuice] USTR on Mexico: to propose responsive measures in investigation at later date
+- 12/12 14:08 [financialjuice] USTR: Mexico's manufacturing practices are unreasonable restrictions on U.S. trade, subject to action under Section 301 of Trade Act
+- 12/12 16:56 [financialjuice] 700 injured in blast at Serbia's defense industry plant, official says
+- 12/12 16:56 [financialjuice] Deaths reported in explosion at Serbia's defense industry facility, official says
+- 12/12 18:05 [financialjuice] Catalan separatist leader Puigdemont arrives in Spain, concluding nine years of exile
+- 12/12 18:30 [financialjuice] EU's Von der Leyen: deeply moved by the devastating blast in Baric this morning, Europe expresses full solidarity with Serbia
+- 12/12 18:50 [financialjuice] Saudi civil defense issues warning of possible threat in Farasan governorate
+- 12/12 18:52 [financialjuice] Saudi civil defense: danger over in Farasan governorate
