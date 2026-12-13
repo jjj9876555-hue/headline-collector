@@ -7,14 +7,14 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近6時間
-生成: 2026-12-12 19:32 JST／対象: 12/12 13:32 〜 12/12 19:32 JST（時刻はすべて日本時間）
+生成: 2026-12-13 11:13 JST／対象: 12/13 05:13 〜 12/13 11:13 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 10 | 12/12 13:57 | 12/12 18:52 | ⚠ 167分（14:08→16:56） |
+| financialjuice | 10 | 12/13 05:33 | 12/13 07:10 | ⚠ 66分（05:40→06:46） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
 - 統合後 10 行（統合前 10 件）。同文は1行にまとめ、アカウントを併記しています
@@ -24,13 +24,13 @@
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/12 13:57 [financialjuice] USTR makes rulings in Section 301 probe of Mexico on structural overcapacity and manufacturing output
-- 12/12 13:58 [financialjuice] USTR: releasing detailed report on Mexico's acts, policies, practices contributing to structural excess capacity and production
-- 12/12 13:58 [financialjuice] USTR on Mexico: to propose responsive measures in investigation at later date
-- 12/12 14:08 [financialjuice] USTR: Mexico's manufacturing practices are unreasonable restrictions on U.S. trade, subject to action under Section 301 of Trade Act
-- 12/12 16:56 [financialjuice] 700 injured in blast at Serbia's defense industry plant, official says
-- 12/12 16:56 [financialjuice] Deaths reported in explosion at Serbia's defense industry facility, official says
-- 12/12 18:05 [financialjuice] Catalan separatist leader Puigdemont arrives in Spain, concluding nine years of exile
-- 12/12 18:30 [financialjuice] EU's Von der Leyen: deeply moved by the devastating blast in Baric this morning, Europe expresses full solidarity with Serbia
-- 12/12 18:50 [financialjuice] Saudi civil defense issues warning of possible threat in Farasan governorate
-- 12/12 18:52 [financialjuice] Saudi civil defense: danger over in Farasan governorate
+- 12/13 05:33 [financialjuice] Yemen's Houthis: pumping station targeted on Saudi Arabia's east-west pipeline
+- 12/13 05:34 [financialjuice] Yemen's Houthis: attack on Saudi Arabia's Jeddah port
+- 12/13 05:35 [financialjuice] Yemen's Houthis: Attack on financial hub in Saudi capital Riyadh
+- 12/13 05:39 [financialjuice] Yemen's Houthis: attack on Gasco gas plant supplying Riyadh
+- 12/13 05:40 [financialjuice] no immediate Saudi confirmation of Houthi claim
+- 12/13 06:46 [financialjuice] Canada's PM Carney: Canada and India conclude talks on broad free trade deal
+- 12/13 06:46 [financialjuice] Tariffs on over 95% of Canada-India trade to be cut or removed: Carney
+- 12/13 07:07 [financialjuice] Israel's PM Eisenkot has appointed Ron Prosor as Israel's next ambassador to US - Israel's Channel 14 News
+- 12/13 07:09 [financialjuice] India govt: Canada and India finalize talks on comprehensive economic partnership agreement
+- 12/13 07:10 [financialjuice] India govt: Canada-India trade pact targets bilateral commerce of CAD 70 billion by 2030

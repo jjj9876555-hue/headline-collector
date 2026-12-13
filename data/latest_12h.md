@@ -7,42 +7,56 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近12時間
-生成: 2026-12-12 19:32 JST／対象: 12/12 07:32 〜 12/12 19:32 JST（時刻はすべて日本時間）
+生成: 2026-12-13 11:13 JST／対象: 12/12 23:13 〜 12/13 11:13 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 22 | 12/12 08:05 | 12/12 18:52 | ⚠ 167分（14:08→16:56） |
+| financialjuice | 36 | 12/12 23:34 | 12/13 07:10 | ⚠ 134分（03:19→05:33） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 22 行（統合前 23 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 36 行（統合前 36 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/12 08:05 [financialjuice] IMF: board finalizes select evaluations for Egypt
-- 12/12 08:06 [financialjuice] IMF: arrangement permits Egypt authorities to access roughly $2.3 billion
-- 12/12 09:11 [financialjuice] ❗ OpenAI trails Q4 business product revenue goal by 42% - WSJ
-- 12/12 09:26 [financialjuice] UKMTO: received delayed report of incident 15nm northeast of Khasab, Oman
-- 12/12 09:27 [financialjuice] Ukmto: tanker hit on port side by unidentified projectile while leaving Strait of Hormuz
-- 12/12 09:27 [financialjuice] UKMTO: all crew reported safe and accounted for, no environmental impact reported
-- 12/12 09:32 [financialjuice] OpenAI won't disclose hardware device in 2026 as planned: Fortune
-- 12/12 09:37 [financialjuice] US judge halts Trump administration rule ending housing aid for families with mixed immigration status
-- 12/12 09:52 [financialjuice] IMF: Pakistan allowed to draw around $1 billion and $205 million
-- 12/12 10:50 [financialjuice] US legislation to avoid government shutdown Saturday secures enough Senate votes for passage; voting continues
-- 12/12 10:56 [financialjuice] US Senate approves bill to finance government through March 19, avoiding shutdown, sends to Trump to sign into law
-- 12/12 12:01 [financialjuice] Saudi-led coalition: intercepted and destroyed two drones launched by Yemen's Houthis towards Riyadh, western regions
-- 12/12 13:57 [financialjuice] USTR makes rulings in Section 301 probe of Mexico on structural overcapacity and manufacturing output
-- 12/12 13:58 [financialjuice] USTR: releasing detailed report on Mexico's acts, policies, practices contributing to structural excess capacity and production
-- 12/12 13:58 [financialjuice] USTR on Mexico: to propose responsive measures in investigation at later date
-- 12/12 14:08 [financialjuice] USTR: Mexico's manufacturing practices are unreasonable restrictions on U.S. trade, subject to action under Section 301 of Trade Act
-- 12/12 16:56 [financialjuice] 700 injured in blast at Serbia's defense industry plant, official says
-- 12/12 16:56 [financialjuice] Deaths reported in explosion at Serbia's defense industry facility, official says
-- 12/12 18:05 [financialjuice] Catalan separatist leader Puigdemont arrives in Spain, concluding nine years of exile
-- 12/12 18:30 [financialjuice] EU's Von der Leyen: deeply moved by the devastating blast in Baric this morning, Europe expresses full solidarity with Serbia
-- 12/12 18:50 [financialjuice] Saudi civil defense issues warning of possible threat in Farasan governorate
-- 12/12 18:52 [financialjuice] Saudi civil defense: danger over in Farasan governorate
+- 12/12 23:34 [financialjuice] Russia ready to offer Serbia necessary aid after blast at facility near Belgrade: foreign ministry
+- 12/13 00:00 [financialjuice] Trump-Xi meeting to establish tone for 'fair and reciprocal economic relationship' including rare earths White House official
+- 12/13 00:00 [financialjuice] Trump to close G20 summit by hosting China's Xi for dinner at Florida resort: White House official
+- 12/13 00:15 [financialjuice] Microsoft: investigating sign-in errors with Microsoft 365 desktop clients
+- 12/13 00:19 [financialjuice] Iran Supreme Leader Ayatollah Mojtaba Khamenei rejects calls to serve as top Shi'ite Muslim authority: state media
+- 12/13 00:37 [financialjuice] Trump to sign trade pact with Vietnam at G20 meeting, White House says
+- 12/13 00:37 [financialjuice] Trump to meet Turkish president Erdogan at G20: White House
+- 12/13 00:38 [financialjuice] Trump will call for firm commitment to boosting energy production, White House says
+- 12/13 00:38 [financialjuice] White House: Trump to meet leaders from Armenia, Azerbaijan, Uzbekistan and Kazakhstan to sign declaration on Trump route
+- 12/13 00:38 [financialjuice] Trump to hold news briefing Tuesday at G20 summit
+- 12/13 00:39 [financialjuice] Trump to meet China’s Xi on Tuesday
+- 12/13 00:40 [financialjuice] White House: no announcements expected from Trump-Xi meeting
+- 12/13 00:42 [financialjuice] Good chance of announcement on trade deal with India at G20, senior administration official says
+- 12/13 00:42 [financialjuice] Senior US official: may not have updates on trade agreements with Canada, Mexico
+- 12/13 00:44 [financialjuice] No detailed talk of artificial intelligence expected at Trump-Xi dinner next week: senior administration official
+- 12/13 00:45 [financialjuice] Senior US official: Trump-Xi meeting expected to be assessment of trade deal progress
+- 12/13 00:46 [financialjuice] Wide-ranging talks expected between Trump and Xi, official says
+- 12/13 00:46 [financialjuice] We don't foresee a major negotiation with China, US official says
+- 12/13 00:56 [financialjuice] India allows duty-free imports of raw sugar without quantity limits: government order
+- 12/13 00:59 [financialjuice] Indian importers need to obtain registration certificates for importing raw sugar duty-free: government order
+- 12/13 01:00 [financialjuice] India permits duty-free raw sugar imports without quantity limits until July 31, 2027: government order
+- 12/13 01:38 [financialjuice] Houthi-run Saba news agency: 55 killed, 27 injured in Saudi air strikes on security facility in Saada on Friday; no immediate Saudi confirmation
+- 12/13 02:15 [financialjuice] Trump accuses Zelenskyy of blocking peace talks in tense call - FT
+- 12/13 02:15 [financialjuice] US president urges Ukrainian counterpart to visit Moscow for direct talks with Vladimir Putin in 50-minute call between leaders - FT
+- 12/13 02:30 [financialjuice] Microsoft: remediation steps implemented for users with sign-in errors on 365 desktop clients; telemetry shows recovery
+- 12/13 03:19 [financialjuice] Microsoft: sign-in problem with Microsoft 365 desktop clients resolved after user confirmation
+- 12/13 05:33 [financialjuice] Yemen's Houthis: pumping station targeted on Saudi Arabia's east-west pipeline
+- 12/13 05:34 [financialjuice] Yemen's Houthis: attack on Saudi Arabia's Jeddah port
+- 12/13 05:35 [financialjuice] Yemen's Houthis: Attack on financial hub in Saudi capital Riyadh
+- 12/13 05:39 [financialjuice] Yemen's Houthis: attack on Gasco gas plant supplying Riyadh
+- 12/13 05:40 [financialjuice] no immediate Saudi confirmation of Houthi claim
+- 12/13 06:46 [financialjuice] Canada's PM Carney: Canada and India conclude talks on broad free trade deal
+- 12/13 06:46 [financialjuice] Tariffs on over 95% of Canada-India trade to be cut or removed: Carney
+- 12/13 07:07 [financialjuice] Israel's PM Eisenkot has appointed Ron Prosor as Israel's next ambassador to US - Israel's Channel 14 News
+- 12/13 07:09 [financialjuice] India govt: Canada and India finalize talks on comprehensive economic partnership agreement
+- 12/13 07:10 [financialjuice] India govt: Canada-India trade pact targets bilateral commerce of CAD 70 billion by 2030
