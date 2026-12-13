@@ -7,30 +7,22 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近6時間
-生成: 2026-12-13 11:13 JST／対象: 12/13 05:13 〜 12/13 11:13 JST（時刻はすべて日本時間）
+生成: 2026-12-14 01:00 JST／対象: 12/13 19:00 〜 12/14 01:00 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 10 | 12/13 05:33 | 12/13 07:10 | ⚠ 66分（05:40→06:46） |
+| financialjuice | 2 | 12/13 23:28 | 12/13 23:46 | 18分（23:28→23:46） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 10 行（統合前 10 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 2 行（統合前 2 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/13 05:33 [financialjuice] Yemen's Houthis: pumping station targeted on Saudi Arabia's east-west pipeline
-- 12/13 05:34 [financialjuice] Yemen's Houthis: attack on Saudi Arabia's Jeddah port
-- 12/13 05:35 [financialjuice] Yemen's Houthis: Attack on financial hub in Saudi capital Riyadh
-- 12/13 05:39 [financialjuice] Yemen's Houthis: attack on Gasco gas plant supplying Riyadh
-- 12/13 05:40 [financialjuice] no immediate Saudi confirmation of Houthi claim
-- 12/13 06:46 [financialjuice] Canada's PM Carney: Canada and India conclude talks on broad free trade deal
-- 12/13 06:46 [financialjuice] Tariffs on over 95% of Canada-India trade to be cut or removed: Carney
-- 12/13 07:07 [financialjuice] Israel's PM Eisenkot has appointed Ron Prosor as Israel's next ambassador to US - Israel's Channel 14 News
-- 12/13 07:09 [financialjuice] India govt: Canada and India finalize talks on comprehensive economic partnership agreement
-- 12/13 07:10 [financialjuice] India govt: Canada-India trade pact targets bilateral commerce of CAD 70 billion by 2030
+- 12/13 23:28 [financialjuice] EU's von der Leyen: spoke with Gadi Eisenkot, Israel's new PM, by phone to congratulate him on election
+- 12/13 23:46 [financialjuice] Redlands Amazon employees launch Teamsters union drive
