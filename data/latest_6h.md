@@ -7,22 +7,34 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近6時間
-生成: 2026-12-14 01:00 JST／対象: 12/13 19:00 〜 12/14 01:00 JST（時刻はすべて日本時間）
+生成: 2026-12-14 15:17 JST／対象: 12/14 09:17 〜 12/14 15:17 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 2 | 12/13 23:28 | 12/13 23:46 | 18分（23:28→23:46） |
+| financialjuice | 14 | 12/14 09:27 | 12/14 15:00 | ⚠ 204分（09:54→13:18） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 2 行（統合前 2 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 14 行（統合前 14 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/13 23:28 [financialjuice] EU's von der Leyen: spoke with Gadi Eisenkot, Israel's new PM, by phone to congratulate him on election
-- 12/13 23:46 [financialjuice] Redlands Amazon employees launch Teamsters union drive
+- 12/14 09:27 [financialjuice] China PBOC projected to fix yuan midpoint at 6.6842 per dollar: estimate
+- 12/14 09:33 [financialjuice] Trump on Iran war: we may go offensive
+- 12/14 09:54 [financialjuice] Killed in earthquake in China's Gansu: Xinhua
+- 12/14 13:18 [financialjuice] Microsoft on azure storage issue: recovery has advanced further, with over 99.99% of affected VMs reported as restored
+- 12/14 13:36 [financialjuice] Microsoft service health status: no Azure problems detected currently
+- 12/14 13:39 [financialjuice] JAPANESE CAPACITY UTILIZATION MOM ACTUAL -0.2% (FORECAST -, PREVIOUS 1.6%) $MACRO
+- 12/14 13:56 [financialjuice] Gansu earthquake death toll climbs to 59: China state media
+- 12/14 13:57 [financialjuice] Russia strikes four cargo ships in Black Sea used by Ukraine for military use, Russian newswires quote defence ministry
+- 12/14 13:58 [financialjuice] Russia strikes logistics center in Ukraine's Dnipropetrovsk region: Russian newswires cite defense ministry
+- 12/14 14:08 [financialjuice] Japan's upper house approves bill to reduce food sales tax to 1% from 8% for two years starting April 2027
+- 12/14 14:17 [financialjuice] Microsoft on Azure storage issue: restored services after outage affected some customers
+- 12/14 14:30 [financialjuice] Meta status and outage page show disruptions affecting Facebook Ads Manager and WhatsApp Business API
+- 12/14 14:49 [financialjuice] Iran's navy: three tankers disabled after hitting naval mines east of Strait of Hormuz this morning - Tasnim
+- 12/14 15:00 [financialjuice] Finnish October current account -0.6 billion euros: Statistics Finland
