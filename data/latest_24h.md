@@ -7,60 +7,23 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近24時間
-生成: 2026-12-14 15:17 JST／対象: 12/13 15:17 〜 12/14 15:17 JST（時刻はすべて日本時間）
+生成: 2026-12-15 11:13 JST／対象: 12/14 11:13 〜 12/15 11:13 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 48 | 12/13 23:28 | 12/14 15:00 | ⚠ 204分（09:54→13:18） |
+| financialjuice | 278 | 12/14 13:18 | 12/15 11:01 | ⚠ 82分（17:03→18:25） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 48 行（統合前 48 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 278 行（統合前 278 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/13 23:28 [financialjuice] EU's von der Leyen: spoke with Gadi Eisenkot, Israel's new PM, by phone to congratulate him on election
-- 12/13 23:46 [financialjuice] Redlands Amazon employees launch Teamsters union drive
-- 12/14 01:03 [financialjuice] Saudi defense minister to meet Trump: urge reduction of tensions in Iran - Axios
-- 12/14 01:19 [financialjuice] Fed's Kashkari: No current signs that AI industry is a 'complete bubble' - CBS interview
-- 12/14 01:20 [financialjuice] Republican Blake Miguez wins runoff in Louisiana's 6th congressional district, NBC News projects
-- 12/14 01:28 [financialjuice] Jordanian foreign minister tells Israeli counterpart: Jordan opposes displacement, stays committed to two-state solution - Jordan state news agency
-- 12/14 02:35 [financialjuice] Israeli PM Eisenkot to visit Trump in Mar-a-Lago next week: Israeli broadcaster
-- 12/14 02:37 [financialjuice] Israeli PM Eisenkot likely to meet Trump in Florida next week: senior Israeli official
-- 12/14 04:09 [financialjuice] Microsoft: Azure storage facing disruptions across several regions
-- 12/14 04:42 [financialjuice] US military: no vessels struck sea mines while passing internationally through Strait of Hormuz
-- 12/14 05:59 [financialjuice] Microsoft on Azure storage issue: initial review finds no sign of cybersecurity breach
-- 12/14 06:20 [financialjuice] Earthquake of magnitude 5.82 hits Gansu, China: GFZ
-- 12/14 06:45 [financialjuice] NZ s/adj electronic card retail sales decline 0.5% in Nov vs previous month
-- 12/14 06:45 [financialjuice] NZ actual electronic card retail sales decline 3.3% in November from year earlier
-- 12/14 06:47 [financialjuice] Former Canadian Prime Minister Paul Martin has died: Canadian media reports
-- 12/14 08:07 [financialjuice] China's Xi meets EU's Costa and von der Leyen in Miami, Xinhua says
-- 12/14 08:39 [financialjuice] Trump: to meet with leaders of France and Italy
-- 12/14 08:50 [financialjuice] BOJ Tankan: Japan all firms forecast dollar averaging 155.36 yen for FY2026/27
-- 12/14 08:50 [financialjuice] BOJ Tankan: Japan major manufacturers forecast FY2026/27 recurring profits rise 22%
-- 12/14 08:50 [financialjuice] boj tankan: december big manufacturers’ output capacity index drops to -4 from -2 in september
-- 12/14 08:50 [financialjuice] BOJ tankan: Japan large companies forecast FY2026/27 capex up 11.4% (Poll: 11.5%)
-- 12/14 08:50 [financialjuice] BOJ Dec Tankan corporate price outlook: Japan firms anticipate 2.5% consumer price increase in a year vs 2.6% before
-- 12/14 08:50 [financialjuice] Boj tankan: Japan small firms expect fy2026/27 capex to drop 3.6% (poll: -1.8%)
-- 12/14 08:50 [financialjuice] BoJ Tankan: December all firms employment index at -38
-- 12/14 08:50 [financialjuice] BOJ Tankan: Japan all firms project euro averaging 178.38 yen for FY2026/27
-- 12/14 08:51 [financialjuice] BOJ Tankan: Japan big manufacturers expect dollar to average 155.75 yen in FY2026/27
-- 12/14 08:51 [financialjuice] BoJ tankan: Japan firms predict consumer prices to increase 2.5% annually in 3 years vs 2.6% in previous survey
-- 12/14 08:51 [financialjuice] ❗ JAPANESE TANKAN BIG NON-MFG INDEX ACTUAL 36 (FORECAST 35, PREVIOUS 35) $MACRO
-- 12/14 08:51 [financialjuice] BoJ Tankan: December All Firms Financial Condition Index Climbs to +11 From September's +11
-- 12/14 08:51 [financialjuice] ‼ BREAKING: JAPANESE TANKAN BIG MFG INDEX ACTUAL 27 (FORECAST 26, PREVIOUS 24) $MACRO
-- 12/14 08:52 [financialjuice] BOJ Tankan: big makers’ sentiment index reaches highest since May 1991
-- 12/14 08:53 [financialjuice] BOJ Tankan: big non-manufacturers' confidence index reaches highest since June 2026
-- 12/14 08:53 [financialjuice] Boj tankan: sentiment gauges for small manufacturers, non-manufacturers reach highest level since August 1991
-- 12/14 09:03 [financialjuice] China's Xi meets German chancellor in Miami: CCTV reports
-- 12/14 09:27 [financialjuice] China PBOC projected to fix yuan midpoint at 6.6842 per dollar: estimate
-- 12/14 09:33 [financialjuice] Trump on Iran war: we may go offensive
-- 12/14 09:54 [financialjuice] Killed in earthquake in China's Gansu: Xinhua
 - 12/14 13:18 [financialjuice] Microsoft on azure storage issue: recovery has advanced further, with over 99.99% of affected VMs reported as restored
 - 12/14 13:36 [financialjuice] Microsoft service health status: no Azure problems detected currently
 - 12/14 13:39 [financialjuice] JAPANESE CAPACITY UTILIZATION MOM ACTUAL -0.2% (FORECAST -, PREVIOUS 1.6%) $MACRO
@@ -72,3 +35,270 @@
 - 12/14 14:30 [financialjuice] Meta status and outage page show disruptions affecting Facebook Ads Manager and WhatsApp Business API
 - 12/14 14:49 [financialjuice] Iran's navy: three tankers disabled after hitting naval mines east of Strait of Hormuz this morning - Tasnim
 - 12/14 15:00 [financialjuice] Finnish October current account -0.6 billion euros: Statistics Finland
+- 12/14 15:32 [financialjuice] NVIDIA China partner H3C cuts financial backing for chip purchases - FT.
+- 12/14 16:53 [financialjuice] Japan's Fin. Min. Katayama: I see substantial savings from the effort to cut redundancy
+- 12/14 16:54 [financialjuice] Japan's Fin. Min. Katayama: Additional deficit bonds unnecessary to fund tax cut
+- 12/14 17:01 [financialjuice] Currency Strength Chart: Strongest: USD, CAD, EUR, JPY, GBP, CHF, NZD, AUD - Weakest
+- 12/14 17:03 [financialjuice] Japan Finmin Katayama: Likely no need for additional deficit-covering bonds given higher corporate tax revenue and others
+- 12/14 17:03 [financialjuice] Japan's Fin. Min. Katayama: Annual bond issuance likely to be controlled at a level ensuring market confidence.
+- 12/14 18:25 [financialjuice] German Economy Ministry: only modest economic recovery expected at year-end.
+- 12/14 18:25 [financialjuice] German Economy Ministry: No signs of broader economic recovery at turn of year.
+- 12/14 19:04 [financialjuice] Senators to call for immediate chip export crackdown - WaPo
+- 12/14 19:54 [financialjuice] Hezbollah lawmaker Hassan Fadelallah: Ignoring protesters' demands will lead to wider protests and 'steps the authorities do not expect'
+- 12/14 19:55 [financialjuice] Hezbollah lawmaker Fadlallah: We are not leaving the streets before a solution
+- 12/14 19:59 [financialjuice] French government survives the second no-confidence motion, filed by the Socialist Party
+- 12/14 20:58 [financialjuice] DeepSeek upgrades flash model using NVIDIA and Huawei chips - Report $NVDA
+- 12/14 21:59 [financialjuice] Regulator denies Senator Warren's cybersecurity concerns - Punchbowl
+- 12/14 22:01 [financialjuice] OPEC leaves 2027 global oil demand growth forecast unchanged at 2.55 million bpd
+- 12/14 22:02 [financialjuice] OPEC cuts 2026 global oil demand growth forecast to 120,000 barrels per day (prev. forecast 180,000 bpd)
+- 12/14 22:02 [financialjuice] Saudi Arabia tells OPEC that it produced 9.30 million barrels per day of crude in November, down from 10.563 mbpd in October - Monthly report
+- 12/14 22:02 [financialjuice] China: US is abusing export control measures.
+- 12/14 22:02 [financialjuice] China urges US to correct mistakes.
+- 12/14 22:03 [financialjuice] OPEC: OPEC+ crude output (including former member UAE) averaged 41.45 million bpd in November, up about 110,000 bpd from October
+- 12/14 22:05 [financialjuice] OPEC December Report
+- 12/14 22:08 [financialjuice] Gldman sachs initiates Anthropic coverage with a buy rating; target price $164
+- 12/14 22:20 [financialjuice] Fed's Musalem: Economy is strong and labor market balanced.
+- 12/14 22:21 [financialjuice] Fed's Musalem: The best thing for the economy is to bring inflation down
+- 12/14 22:21 [financialjuice] Fed's Musalem: The economy is strong, the labor market is balance; core inflation is near 3.5% and broad based.
+- 12/14 22:21 [financialjuice] Fed's Musalem: Monetary policy is meant to tighten financial conditions
+- 12/14 22:23 [financialjuice] Fed's Musalem: September and December hikes were about removing accommodation
+- 12/14 22:24 [financialjuice] Fed's Musalem: Committed to reaching 2%; there is a big distance with where core inflation is today.
+- 12/14 22:24 [financialjuice] Fed's Musalem: Moving the inflation goalpost would detract from the Fed's credibility and erode purchasing power
+- 12/14 22:24 [financialjuice] Fed's Musalem: The dot-plot is a valuable communications tool.
+- 12/14 22:25 [financialjuice] Fed's Musalem: The dot plot is a valuable input to policy and communications, but it could be improved
+- 12/14 22:25 [financialjuice] Fed's Musalem: To bring inflation to 2%, we need ‘a few" rate increases
+- 12/14 22:26 [financialjuice] Fed's Musalem: To bring inflation towards 2% by first half of 2028 the Fed needs to do more work with a few more increases "through the spring".
+- 12/14 22:27 [financialjuice] Fed's Musalem: It is important for a central bank to communicate how and why it turns information into monetary policy
+- 12/14 22:27 [financialjuice] Fed's Musalem: The economy is growing at or above potential right now.
+- 12/14 22:27 [financialjuice] Fed's Musalem: The economy is strong and can support higher rates
+- 12/14 22:28 [financialjuice] Fed's Musalem: Monetary policy still somewhat accommodative.
+- 12/14 22:28 [financialjuice] Fed's Musalem: Inflation right now is caused by both the recent supply shocks and by strong demand from the AI buildout
+- 12/14 22:28 [financialjuice] Fed's Musalem: Accommodative monetary policy is also contributing to inflation right now
+- 12/14 22:29 [financialjuice] UK PM Spokesman: UK's PM Burnham to hold meeting with China's Xi today at G20.
+- 12/14 22:30 [financialjuice] Fed's Musalem: Likely scenario is for continued strong economy.
+- 12/14 22:30 [financialjuice] ❗ CANADIAN CPI MOM ACTUAL -0.6% (FORECAST -0.4%, PREVIOUS 0.2%) $MACRO
+- 12/14 22:30 [financialjuice] CANADIAN CPI MEDIAN ACTUAL 2% (FORECAST 2.1%, PREVIOUS 2.0%) $MACRO
+- 12/14 22:30 [financialjuice] ‼ BREAKING: CANADIAN CPI YOY ACTUAL 2.4% (FORECAST 2.6%, PREVIOUS 3.1%) $MACRO
+- 12/14 22:30 [financialjuice] CANADIAN CPI TRIM ACTUAL 1.7% (FORECAST 1.9%, PREVIOUS 1.8%) $MACRO
+- 12/14 22:30 [financialjuice] CANADIAN MANUFACTURING SALES MOM ACTUAL 2% (FORECAST 2%, PREVIOUS 0.0%) $MACRO
+- 12/14 22:30 [financialjuice] BOC CORE CPI MOM ACTUAL -0.3% (FORECAST -, PREVIOUS 0.4%) $MACRO
+- 12/14 22:30 [financialjuice] CANADIAN CORE CPI MOM ACTUAL 0.1% (FORECAST -, PREVIOUS 0.1%) $MACRO
+- 12/14 22:31 [financialjuice] Canadian CPI November 2026 Report
+- 12/14 22:33 [financialjuice] Canadian dollar weakens to its lowest since March 2025 after CPI
+- 12/14 22:34 [financialjuice] Coreweave: Financing carries implied yield of 7.4%, lowers cost of debt to 7.9% at Q3 2026.
+- 12/14 22:34 [financialjuice] Coreweave closes $4.3B investment-grade financing facility, further capitalizing on the strength of its contracted customer demand
+- 12/14 22:40 [financialjuice] LME makes third market intervention to rein in aluminum squeeze
+- 12/14 22:47 [financialjuice] BIS implements global licensing requirements on some chip tech.
+- 12/14 22:54 [financialjuice] Trump to meet with India's Modi at G20 on Monday -White House Official
+- 12/14 22:59 [financialjuice] Effective Fed Funds Rate 4.14% December 11 vs 4.14% December 10.
+- 12/14 23:05 [financialjuice] Trump accounts receive first SpaceX shares - Treasury Dept. $SPCX
+- 12/14 23:31 [financialjuice] ❗ MOO IMBALANCE S&P 500: -18.4 MLN NASDAQ 100: 0.2 MLN DOW 30: -7.6 MLN MAG 7: 4.8 MLN $MACRO
+- 12/14 23:32 [financialjuice] US Supreme Court declines to hear Apple, Masimo patent dispute that led to Apple Watch import ban $AAPL
+- 12/14 23:41 [financialjuice] Larsen and Toubro: Nvidia holds 14.04% shareholding in LTN Compute; Vyoma holds 85.96% $NVDA
+- 12/15 00:00 [financialjuice] Microsoft: Identified a network-level issue in West Europe impacting multiple Microsoft 365 services - Status Page. $MSFT
+- 12/15 00:00 [financialjuice] Microsoft: Majority of reports on Microsoft 365 services have been from Europe, however, scope of issue is still under investigation. $MSFT
+- 12/15 00:02 [financialjuice] ECB names Hernandez de Cos as next President from 8 Feb; ECB's Lagarde to step down Feb 8 2027.
+- 12/15 00:05 [financialjuice] Microsoft: Some users may be unable to access 365 services. $MSFT
+- 12/15 00:20 [financialjuice] Fear & Greed Index: 27/100 - Fear
+- 12/15 00:25 [financialjuice] US patent office confirms cyber breach. Impact was very limited.
+- 12/15 00:26 [financialjuice] Treasury Dept issues Russia-related general license 55G, allowing some services tied to Sakhalin-2 until June 18, 2027.
+- 12/15 00:57 [financialjuice] Sen. Warren requests Commerce Dept information on chip export licenses be submitted no later than Dec. 14th
+- 12/15 00:59 [financialjuice] Perplexity CEO: Last round closed at $35 bln. Last round substantial backing from Nvidia. $NVDA
+- 12/15 01:04 [financialjuice] Microsoft: Confirmed an issue affecting Azure Front Door networking routing layer in West Europe, impacting multiple Microsoft 365 services. $MSFT
+- 12/15 01:06 [financialjuice] Iran claims another tanker caught fire in Hormuz on Monday - Tasnim
+- 12/15 01:10 [financialjuice] UBS initiates coverage of Anthropic with buy rating and target price $160. $ANT
+- 12/15 01:11 [financialjuice] UBS raises target price of Mastercard to $800 from $750. $MA
+- 12/15 01:13 [financialjuice] Saudi Arabia, US agreed on purchase of up to 48 F-35 jets. To begin talks with Lockheed Martin for contract worth about $24.3 bln. $LMT
+- 12/15 01:13 [financialjuice] FDIC adopts final rule on payment stablecoin issuance by IDIs.
+- 12/15 01:15 [financialjuice] Fed bids for 3-Month bills total $7.4 bln
+- 12/15 01:16 [financialjuice] Fed bids for 6-Month bills total $6.4 bln
+- 12/15 01:17 [financialjuice] WATCH LIVE: Trump Speaks at G20
+- 12/15 01:17 [financialjuice] Trump: Will discuss trade, war and peace at G20.
+- 12/15 01:22 [financialjuice] Trump touts tariffs as he sits next to Xi at G20 session.
+- 12/15 01:22 [financialjuice] Trump: Look forward to working with China on refineries.
+- 12/15 01:23 [financialjuice] Trump: US to send oil to China for refining.
+- 12/15 01:25 [financialjuice] Trump on Russia: Just spoke with Putin. Russia agrees to additional ceasefire.
+- 12/15 01:27 [financialjuice] Trump: Would like to get Iran deal done.
+- 12/15 01:28 [financialjuice] Tesla increases price of Model Y L Premium to $63,990 in the US - Website. $TSLA
+- 12/15 01:30 [financialjuice] Trump: Artificial intelligence will probably be discussed at G20
+- 12/15 01:31 [financialjuice] Trump ends remarks at G20 session
+- 12/15 01:31 [financialjuice] EU plans to sell up to €110b of EU-bonds in first half of 2027.
+- 12/15 01:32 [financialjuice] China’s President Xi: Important to build a robust foundation for global growth. Need to prevent risk in financial sector
+- 12/15 01:32 [financialjuice] US 3-MONTH BILL HIGH YIELD ACTUAL 4.28% (FORECAST -, PREVIOUS 4.255%) $MACRO
+- 12/15 01:32 [financialjuice] US 3-MONTH BILL BID-TO-COVER ACTUAL 2.72 (FORECAST -, PREVIOUS 2.610) $MACRO
+- 12/15 01:32 [financialjuice] US 6-MONTH BILL BID-TO-COVER ACTUAL 2.76 (FORECAST -, PREVIOUS 2.830) $MACRO
+- 12/15 01:32 [financialjuice] US 6-MONTH BILL HIGH YIELD ACTUAL 4.435% (FORECAST -, PREVIOUS 4.390%) $MACRO
+- 12/15 01:32 [financialjuice] US 6-MONTH AWARDED HIGH ACTUAL 76.630% (FORECAST -, PREVIOUS 29.270%) $MACRO
+- 12/15 01:33 [financialjuice] China's President Xi: Protectionism won't make us more competitive
+- 12/15 01:34 [financialjuice] Chinese President Xi: Right way to address trade imbalance is not to impose restrictions on trade flows
+- 12/15 01:34 [financialjuice] US 3-Month Bill Auction High Yield 4.280% Sells $95 bln Bid-to-cover 2.72 Awards 48.07% of bids at high US 6-Month Bill Auction High Yield 4.435% Bid-to-cover 2.76 Sells $82 bln Awards 76.63% of bids at high
+- 12/15 01:34 [financialjuice] China’s President Xi: China's economy is showing strong momentum
+- 12/15 01:45 [financialjuice] UK's PM Burnham: UK seeks to pioneer the concept of trusted AI.
+- 12/15 01:48 [financialjuice] Japan's PM Takaichi: Overcapacity needs a coordinated global response; overcapacity from non-market policies such as opaque and excessive subsidies is worsening global imbalances.
+- 12/15 01:48 [financialjuice] Japan's PM Takaichi: Biased critical mineral export curbs threaten economy.
+- 12/15 01:50 [financialjuice] Putin: Sanctions can only lead to greater costs for all.
+- 12/15 01:50 [financialjuice] Microsoft: Seeing signs of recovery across impacted services in West Europe. $MSFT
+- 12/15 01:51 [financialjuice] Putin: We have never refused to supply anyone.
+- 12/15 01:52 [financialjuice] Putin: Humanity should control AI.
+- 12/15 01:52 [financialjuice] Putin: Must stop chaotic use of AI in the military field.
+- 12/15 01:53 [financialjuice] Putin: Must prevent speculation-driven bubbles from forming.
+- 12/15 01:53 [financialjuice] Microsoft: Telemetry begins to show signs of recovery across impacted Microsoft 365 services. $MSFT
+- 12/15 01:54 [financialjuice] Russia's President Putin: We hear the Ukraine side is ready for peace, that's good.
+- 12/15 01:56 [financialjuice] Putin: Russia, China and the US agreed a nuclear war shouldn't be fought
+- 12/15 01:57 [financialjuice] Putin ends virtual remarks at G20.
+- 12/15 02:00 [financialjuice] ❗ Google launches Gemini AI agent to compete with Meta, OpenAI. $GOOGL $META
+- 12/15 02:08 [financialjuice] Google launches Gemini AI agent to compete with Meta, OpenAI. Rollout starting in the US, Canada, Australia and South Korea. $GOOGL $META
+- 12/15 02:11 [financialjuice] USTR presents WTO report with gaps to be addressed.
+- 12/15 02:12 [financialjuice] South Korea's Lee: South Korea will invest in chips, AI data centers and physical AI.
+- 12/15 02:13 [financialjuice] USTR: WTO members failed to meet transparency obligations.
+- 12/15 02:19 [financialjuice] Iran's army claims a sixth tanker caught fire in Hormuz - Tasnim
+- 12/15 02:25 [financialjuice] Iran's Rezaee: Will strike any country the US attacks from - Fars.
+- 12/15 02:38 [financialjuice] Musk, Altman, Tim Cook on guest list for G20 dinner - Fox. $TSLA $AAPL
+- 12/15 02:38 [financialjuice] Microsoft: Confirmed that the issue affecting multiple Microsoft 365 services due to an Azure DNS networking issue in West Europe has been resolved. $MSFT
+- 12/15 02:40 [financialjuice] Amodei and Google's Pichai also on G20 dinner guest list - Fox. $GOOGL
+- 12/15 02:41 [financialjuice] Nvidia's Jensen Huang and Nvidia reps are not on the G20 dinner guest list - Fox. $NVDA
+- 12/15 02:45 [financialjuice] Senator Blumenthal asks two dozen companies, including Google, Apple, Microsoft, Comcast and T-Mobile, if they made donations to Trump White House ballroom in exchange for favorable treatment - Letters. $GOOGL $AAPL $MSFT $TMUS
+- 12/15 02:46 [financialjuice] Fitch Ratings: High mortgage rates to dampen global housing markets
+- 12/15 02:49 [financialjuice] Fitch Ratings: Expects home price growth to remain subdued across most markets covered in its report next year, but slower price hikes to offer limited relief.
+- 12/15 02:49 [financialjuice] Fitch: Australian home prices should bottom out in 1H27 after a sharp 2026 decline.
+- 12/15 02:49 [financialjuice] Fitch: Home prices expected to keep falling in China and France, no sign of recovery in the next two years.
+- 12/15 02:51 [financialjuice] Fitch Ratings expects home price growth to pick up in 2028 as mortgage rates decline, although recovery will not be uniform.
+- 12/15 03:12 [financialjuice] The CMA orders Meta to allow rival AI agents access to WhatsApp $META
+- 12/15 03:13 [financialjuice] UK'S CMA: Imposed interim measures requiring Meta to allow rival AI assistants & agents to continue operating on WhatsApp $META
+- 12/15 03:14 [financialjuice] UK's CMA: CMA’s investigation on whether Meta has broken UK competition law is ongoing $META
+- 12/15 03:21 [financialjuice] EU's von der Leyen criticizes overcapacity in remarks at G20: Overcapacity is politically unsustainable
+- 12/15 03:24 [financialjuice] Apple announces 27.3 software updates to Siri AI, available today $AAPL
+- 12/15 03:36 [financialjuice] Apple delays controversial watch AI always-listening features $AAPL
+- 12/15 03:39 [financialjuice] EU Parliament agreed on changes to draft EU rules to help European manufacturing companies
+- 12/15 03:39 [financialjuice] EU Parliament agrees 'Made in EU' changes: only EU, EFTA firms auto-qualify; steel, cement, aluminium tenders need 25% EU origin, low-carbon threshold from 2029
+- 12/15 03:55 [financialjuice] Iran: The US must accept its conditions for the next stage of talks
+- 12/15 03:58 [financialjuice] US Treasury releases statement on US-UK sanctions cooperation
+- 12/15 03:58 [financialjuice] Iran's IRGC claims 2 tankers that hit mines were under US escort
+- 12/15 04:03 [financialjuice] UK's PM Burnham met Apple's Tim Cook and OpenAI's Sam Altman $AAPL
+- 12/15 04:04 [financialjuice] UK's PM Burnham: American tech bosses agreed to help on AI safety
+- 12/15 04:15 [financialjuice] Iran to form economic security council to counter blockade - IRIB
+- 12/15 04:16 [financialjuice] S&P affirms 'AAA/A-1+' credit ratings on Canada
+- 12/15 04:18 [financialjuice] S&P: Believe Canada's creditworthiness will remain strong in face of trade uncertainties and geopolitical risk
+- 12/15 04:19 [financialjuice] France's President Macron calls for audits on frontier AI models
+- 12/15 04:19 [financialjuice] Mexico's President Sheinbaum: Mexico agreed on Friday with the US that no bilateral trade agreement will be signed at the G20 summit - Local Media
+- 12/15 04:20 [financialjuice] France’s President Macron calls for reporting model on major AI incidents
+- 12/15 04:27 [financialjuice] Germany’s Chancellor Merz tells G20: Don't underestimate the risks of AI
+- 12/15 04:28 [financialjuice] Germany's Chancellor Merz: Jamie Dimon likened AI risks to Pearl Harbor
+- 12/15 04:31 [financialjuice] NYMEX WTI crude Jan. futures settle at $77.52 a barrel, up 32 cents, 0.41%
+- 12/15 04:31 [financialjuice] NYMEX gasoline Jan. futures settle at $2.3373 a gallon
+- 12/15 04:31 [financialjuice] NYMEX diesel Jan. futures settle at $3.1581 a gallon
+- 12/15 04:32 [financialjuice] NYMEX Nat Gas Jan. futures settle at $3.9390/MMBtu
+- 12/15 04:34 [financialjuice] Trump: Signing trade deal with Vietnam
+- 12/15 04:36 [financialjuice] Trump ends remarks at G20 plenary session
+- 12/15 04:37 [financialjuice] Nvidia CEO Huang invited by White House to G20 but won't attend - Punchbowl $NVDA
+- 12/15 04:41 [financialjuice] US: Over 4500 commercial ships transited Hormuz in recent months
+- 12/15 04:46 [financialjuice] Brent crude futures settle at $84.78/bbl, up 1 cents, 0.01%
+- 12/15 04:52 [financialjuice] Nvidia CEO Huang to attend G20 dinner at Trump's resort - Person Familiar $NVDA
+- 12/15 05:09 [financialjuice] SK Hynix plans to build its first Japan chip plant - Nikkei
+- 12/15 05:23 [financialjuice] Tuesday FX Options Expiries
+- 12/15 05:36 [financialjuice] President Trump Participates in a Bilateral Signing Ceremony with the General Secretary of Vietnam
+- 12/15 05:39 [financialjuice] US AG Blanche on Nvidia scandal: Multiple investigations underway $NVDA
+- 12/15 05:39 [financialjuice] US AG Blanche on whether Alice Huang is a spy: Certainly I'm not saying that $NVDA
+- 12/15 05:42 [financialjuice] Trump: Think they're getting close on Russia-Ukraine
+- 12/15 05:42 [financialjuice] Trump: Zelenskyy and Putin can both end that war, I think we're close
+- 12/15 05:43 [financialjuice] Trump: Spoke to Putin yesterday about holiday ceasefire
+- 12/15 05:43 [financialjuice] Trump: We'd like to see if holiday ceasefire could be permanent
+- 12/15 05:43 [financialjuice] Trump: Musk coming to dinner tonight
+- 12/15 05:44 [financialjuice] Trump, asked about dinner guests: I have to check if Huang coming $NVDA
+- 12/15 05:45 [financialjuice] Trump: Don't want to say where S-400s are going
+- 12/15 05:46 [financialjuice] Trump: Turkey would like to have large number of F-35s
+- 12/15 05:46 [financialjuice] Trump, asked how many F-35s for Turkey: A large number
+- 12/15 05:49 [financialjuice] US AG Blanche on Nvidia issue: Working with commerce, will keep probing $NVDA
+- 12/15 05:49 [financialjuice] Trump: I think I would waive executive privilege for Lutnick
+- 12/15 05:50 [financialjuice] Trump: Lots of people on both sides of the China chip sale issue
+- 12/15 05:50 [financialjuice] ❗ MOC IMBALANCE S&P 500: 1467.5 MLN NASDAQ 100: 1365.9 MLN DOW 30: 252.2 MLN MAG 7: 684.6 MLN $MACRO
+- 12/15 05:52 [financialjuice] Trump, on chips and export controls: It's difficult to legislate
+- 12/15 06:00 [financialjuice] S. KOREAN IMPORT PRICE YOY ACTUAL 6.8% (FORECAST -, PREVIOUS 13.5% ,REVISION 14.0%) $MACRO
+- 12/15 06:00 [financialjuice] S. KOREAN EXPORT PRICE YOY ACTUAL 30.7% (FORECAST -, PREVIOUS 36.7% ,REVISION 37.3%) $MACRO
+- 12/15 06:00 [financialjuice] Fed Vice Chair for Supervision Bowman in testimony: Supervisors are engaging with firms and service providers on AI systems, frontier models and agentic tools, and related cyber threats
+- 12/15 06:01 [financialjuice] Fed's Bowman Testimony: The proposal includes a mechanism to automatically adjust thresholds every five years
+- 12/15 06:03 [financialjuice] Meta signs AI MoUs with Vietnam ministries in deal - White House $META
+- 12/15 06:07 [financialjuice] $ORCL Oracle Q2 Earnings & Q3/FY Guidance Adjusted Revenue $22.09B, est. $21.31B Adjusted EPS $2.04, est. $1.89 Adjusted Operating Income $9.34B, est. $8.58B Adjusted Operating Margin 42%, est. 40.3% Cloud Revenue (IaaS + SaaS) $14.33B, est…
+- 12/15 06:10 [financialjuice] North Korea: US-South Korea nuclear talks spurred acceleration of its nuclear activities and will revise, supplement some nuclear buildup plans - KCNA
+- 12/15 06:11 [financialjuice] Oracle CFO removed some bookings due to new China rules $ORCL
+- 12/15 06:18 [financialjuice] Cloudflare announces Cloudflare Everywhere, bringing its platform to customers' own data centers and private clouds
+- 12/15 06:18 [financialjuice] Cloudflare's $8.6B+ AI deal includes $7.9B CPU infrastructure contract, over $1.2B average annual value across seven years estimates $2.30B CAPEX through Q3 FY2027
+- 12/15 06:21 [financialjuice] Trump, asked on China trade extension: Good relation with Xi
+- 12/15 06:21 [financialjuice] Trump ends remarks to reporters
+- 12/15 06:59 [financialjuice] Nscale explored merger with Ionic Digital
+- 12/15 06:59 [financialjuice] Google and Broadcom approached Nscale last month - sources $GOOGL $AVGO
+- 12/15 07:03 [financialjuice] US states sue to block new federal rules on prediction markets
+- 12/15 07:07 [financialjuice] Kodiak AL files prospectus to offer up to $350 million in securities: SEC filing
+- 12/15 07:13 [financialjuice] Trump approval steady at 32% for sixth consecutive time: source Ipsos poll
+- 12/15 07:31 [financialjuice] Reserve Bank of Australia assistant gov Kent: RBA has sold about 36 tonnes of gold — just below half of its reserves
+- 12/15 07:32 [financialjuice] RBA’s Kent: decision upholds goal of keeping foreign reserves safe, liquid and diversified
+- 12/15 07:32 [financialjuice] RBA's Kent: gold now has a benchmark allocation of 10% of unhedged portfolio
+- 12/15 07:51 [financialjuice] Turkey's Erdogan: pleased with positive progress in Turkey-US talks on Ankara's return to F-35 fighter jet program, Erdogan's office says
+- 12/15 07:55 [financialjuice] Rba's Kent: a$ provides useful cushion for economy, in line with long-term valuations
+- 12/15 08:02 [financialjuice] IMF: executive board authorizes new 36-month extended credit facility for Zambia
+- 12/15 08:03 [financialjuice] US Senate pushes five-year farm bill toward full chamber vote
+- 12/15 08:03 [financialjuice] IMF: approves new 36-month extended credit facility for Zambia totaling SDR 1,076.02 million
+- 12/15 08:09 [financialjuice] Venezuela's interim president Delcy Rodriguez declares amnesty for 1,000 prisoners
+- 12/15 08:30 [financialjuice] AUSTRALIAN CONSUMER SENTIMENT ACTUAL 6.7% (FORECAST -, PREVIOUS -2.7%) $MACRO
+- 12/15 08:30 [financialjuice] Australia Dec Westpac-MI consumer sentiment index rises 6.7% to 83.5
+- 12/15 08:34 [financialjuice] UK’s PM Burnham: next step in building ties is premier Li’s visit to UK in January next year
+- 12/15 08:34 [financialjuice] Australia's Austrac cancels Cryptolink registration as crackdown on crypto ATMs continues
+- 12/15 08:34 [financialjuice] UK’s PM Burnham: King to invite Premier Li to Balmoral in Scotland
+- 12/15 08:35 [financialjuice] Austrac: cancellation after regulatory action against Cryptolink over concerns about ability to meet anti-money laundering and other obligations
+- 12/15 08:36 [financialjuice] UK’s PM Burnham: I want a long-term, steady approach to China, build a comprehensive strategic partnership
+- 12/15 08:36 [financialjuice] UKMTO receives confirmed report of incident in Strait of Hormuz
+- 12/15 08:37 [financialjuice] UKMTO: transiting tanker reports being hit by unidentified projectile
+- 12/15 08:37 [financialjuice] UKMTO: all crew accounted for, no major damage; environmental impact currently unclear
+- 12/15 08:37 [financialjuice] UKMTO: Tanker stayed under own power, continued voyage
+- 12/15 09:03 [financialjuice] S. KOREAN IMPORTS REVISED ACTUAL 42.4% (FORECAST -, PREVIOUS 42.4% ,REVISION 36.0%) $MACRO
+- 12/15 09:03 [financialjuice] S. KOREAN TRADE BALANCE REVISED ACTUAL 48.65B (FORECAST -, PREVIOUS 48.61B ,REVISION 42.63B) $MACRO
+- 12/15 09:03 [financialjuice] S. KOREAN EXPORTS REVISED ACTUAL 100.3% (FORECAST -, PREVIOUS 100.2% ,REVISION 93.9%) $MACRO
+- 12/15 09:09 [financialjuice] Japan economy minister Kiuchi: no decision yet on attending BoJ policy meeting this week
+- 12/15 09:13 [financialjuice] Saudi civil defense issues warning of possible threat in Riyadh province
+- 12/15 09:21 [financialjuice] Saudi civil defense: danger has passed in Riyadh province
+- 12/15 09:23 [financialjuice] China PBOC likely to set yuan mid-point at 6.6933 per dollar: estimate
+- 12/15 09:27 [financialjuice] Saudi-led coalition: intercepts and destroys missile launched by Yemen's Houthis toward Riyadh
+- 12/15 09:36 [financialjuice] Japan finmin katayama: next year’s new debt issuance likely to be limited amid rise in corporate and non-tax revenue
+- 12/15 09:41 [financialjuice] China's President Xi: promoting mutually beneficial cooperation between China, Britain based on mutual respect serves common interests of both sides, Xinhua reports
+- 12/15 09:41 [financialjuice] China's President Xi: promoting mutually advantageous cooperation between China, Britain based on mutual respect best serves common interests of both sides - Xinhua
+- 12/15 09:42 [financialjuice] China’s President Xi urges China, Britain to deepen cooperation in finance, biomedicine, new energy, AI: Xinhua reports
+- 12/15 09:43 [financialjuice] China's President Xi: China and Britain, both permanent UN Security Council members, responsible to meet obligations as major powers - Xinhua
+- 12/15 09:43 [financialjuice] China’s President Xi urges China, Britain to lead in supporting multilateralism, free trade: Xinhua reports
+- 12/15 09:43 [financialjuice] China's President Xi: urges China, Britain to lead in supporting multilateralism, free trade - Xinhua
+- 12/15 09:45 [financialjuice] China's President Xi: Britain, China should enhance strategic talks on key global peace and stability issues - Xinhua
+- 12/15 09:57 [financialjuice] Chinese president Xi: China supports Chinese, French firms in exploring cooperation potential in energy transition, green growth, AI, quantum tech, and silver economy - Xinhua
+- 12/15 09:58 [financialjuice] Chinese president Xi: China, France should cooperate to address global issues like AI governance, energy security, climate change - Xinhua
+- 12/15 09:58 [financialjuice] Chinese President Xi: China-EU ties at crucial point - Xinhua
+- 12/15 09:59 [financialjuice] Chinese president Xi: strong China-EU relations crucial for establishing balanced, orderly multipolar world - Xinhua
+- 12/15 10:09 [financialjuice] Macquarie Technology Group expects fy27 capex for ic3sw to reach A$420 million to A$470 million
+- 12/15 10:09 [financialjuice] Macquarie Technology Group: total group capital expenditure forecast to range between A$737 million and A$798 million for FY27
+- 12/15 10:09 [financialjuice] Macquarie Technology Group Ltd forecasts FY27 ebitda materially in line with FY26 actuals
+- 12/15 10:14 [financialjuice] Colombia's president: signed new decree to cut public spending by 3.2 trillion
+- 12/15 10:14 [financialjuice] Saudi civil defense issues warning of possible threat in eastern province
+- 12/15 10:15 [financialjuice] Saudi civil defense: danger has passed in eastern province
+- 12/15 10:19 [financialjuice] China's trade-weighted CFETS renminbi index climbs to 106.07, highest since March 15, 2022 - estimates
+- 12/15 10:20 [financialjuice] Shares of Tanboer Group to start trading at HK$11 versus offer price of HK$11 apiece
+- 12/15 10:21 [financialjuice] China cbank injects 181.5 billion yuan through overnight reverse repos at 1.25%: statement
+- 12/15 10:33 [financialjuice] China Nov Beijing new home prices fall 0.2% m/m (Oct -0.1%): stats bureau
+- 12/15 10:33 [financialjuice] China Nov Beijing new home prices fall 2.3% y/y (Oct -2.6%): stats bureau
+- 12/15 10:34 [financialjuice] China Nov Shanghai new home prices rise 0.4% m/m (Oct 0.2%): stats bureau
+- 12/15 10:34 [financialjuice] CHINESE NEW HOUSE PRICES YOY ACTUAL -2.2% (FORECAST -, PREVIOUS -2.4%) $MACRO
+- 12/15 10:34 [financialjuice] China Nov new home prices fall 2.2% y/y, down from Oct 2.4% - source calculation
+- 12/15 10:34 [financialjuice] China Nov Shenzhen new home prices rise 0.9% y/y (Oct -0.2%): stats bureau
+- 12/15 11:00 [financialjuice] China Nov Guangzhou new home prices up 0.1% y/y (Oct -0.4%) : stats bureau
+- 12/15 11:00 [financialjuice] ❗ CHINESE URBAN INVESTMENT YTD YOY ACTUAL -8.9% (FORECAST -8.3%, PREVIOUS -8.1%) $MACRO
+- 12/15 11:00 [financialjuice] ‼ BREAKING: CHINESE INDUSTRIAL OUTPUT YOY ACTUAL 4.6% (FORECAST 5%, PREVIOUS 4.8%) $MACRO
+- 12/15 11:00 [financialjuice] ❗ CHINESE RETAIL SALES YOY ACTUAL 0.5% (FORECAST 0.8%, PREVIOUS 0.4%) $MACRO
+- 12/15 11:00 [financialjuice] ❗ CHINESE UNEMPLOYMENT RATE ACTUAL 5.100% (FORECAST 5.1%, PREVIOUS 5.100%) $MACRO
+- 12/15 11:00 [financialjuice] China Jan-Nov property investment declines 22.1% y/y
+- 12/15 11:00 [financialjuice] China property sales by floor area down 14.6% y/y in Jan-Nov
+- 12/15 11:00 [financialjuice] China jan-nov new construction starts drop 24.8% y/y
+- 12/15 11:00 [financialjuice] China Jan-Nov private sector fixed-asset investment declines 12.1% y/y
+- 12/15 11:00 [financialjuice] China November retail sales rise 0.5% y/y, below forecast of 0.7%
+- 12/15 11:00 [financialjuice] China Nov survey-based urban jobless rate at 5% in 31 major cities
+- 12/15 11:01 [financialjuice] China Jan-Nov fundraising by Chinese real estate developers declines 22.5% y/y
+- 12/15 11:01 [financialjuice] China November industrial output rises 4.6% year-on-year, misses forecast of 5.0%
+- 12/15 11:01 [financialjuice] China's infrastructure investment fell 6% year on year in January-November
+- 12/15 11:01 [financialjuice] China November nationwide survey-based unemployment rate at 5.1%
+- 12/15 11:01 [financialjuice] China jan-nov fixed-asset investment down 8.9% y/y versus poll -8.3%
+- 12/15 11:01 [financialjuice] China November industrial output rises 4.6% y/y, below poll of 5.0%
