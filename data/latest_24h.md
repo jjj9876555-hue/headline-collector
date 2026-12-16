@@ -7,168 +7,23 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近24時間
-生成: 2026-12-16 18:37 JST／対象: 12/15 18:37 〜 12/16 18:37 JST（時刻はすべて日本時間）
+生成: 2026-12-17 04:39 JST／対象: 12/16 04:39 〜 12/17 04:39 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 317 | 12/15 18:52 | 12/16 18:32 | ⚠ 110分（14:10→16:00） |
+| financialjuice | 348 | 12/16 04:41 | 12/17 04:37 | ⚠ 110分（14:10→16:00） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 317 行（統合前 320 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 348 行（統合前 348 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/15 18:52 [financialjuice] UKMTO: Received a report of an incident 98 nm south of Nishtun, Yemen
-- 12/15 18:52 [financialjuice] Saudi-led coalition: Intercepted 3 drones launched by Yemen's Houthis towards the west of the kingdom
-- 12/15 19:00 [financialjuice] ❗ GERMAN ZEW CURRENT CONDITIONS ACTUAL -38.1 (FORECAST -36, PREVIOUS -33.2) $MACRO
-- 12/15 19:00 [financialjuice] EUROZONE ZEW SURVEY EXPECTATIONS ACTUAL 21.6 (FORECAST 23, PREVIOUS 26.5) $MACRO
-- 12/15 19:00 [financialjuice] ❗ GERMAN ZEW ECONOMIC SENTIMENT ACTUAL 24 (FORECAST 31, PREVIOUS 35.6) $MACRO
-- 12/15 19:00 [financialjuice] EUROZONE INDUSTRIAL PRODUCTION YOY ACTUAL -0.2% (FORECAST -1.1%, PREVIOUS -1.5%) $MACRO
-- 12/15 19:00 [financialjuice] EUROZONE INDUSTRIAL PRODUCTION MOM ACTUAL 0.2% (FORECAST -0.1%, PREVIOUS 0.2%) $MACRO
-- 12/15 19:24 [financialjuice] French Regulator: Probe into Nvidia making good progress.
-- 12/15 19:29 [financialjuice] Tesla: EU countries have voted to approve assisted driving across the continent
-- 12/15 19:38 [financialjuice] JP Morgan cuts 2027 year-end target for s&p 500 index to 7,700 from 8,200
-- 12/15 19:44 [financialjuice] Iran's Acting Oil Minister Bovard: We have oil, we sell it and we have no problems - Tasnim
-- 12/15 21:01 [financialjuice] Apple begins Mac mini final assembly in Houston.
-- 12/15 21:11 [financialjuice] JPMorgan cuts target price of ExxonMobil to $174 from $199
-- 12/15 21:22 [financialjuice] UKMTO gets report of incident 17NM northeast of Khasab, Oman.
-- 12/15 22:02 [financialjuice] Secured Overnight Financing Rate 4.14% December 14 vs 4.13% December 11
-- 12/15 22:05 [financialjuice] Amazon: Amazon Now 30-minute delivery expands to more than 300 cities and towns.
-- 12/15 22:09 [financialjuice] Morning Juice - US Session Prep (15th December)
-- 12/15 22:14 [financialjuice] Lula, Carney, Sheinbaum set to unveil group at Trump's g20.
-- 12/15 22:14 [financialjuice] Leaders seek to counterbalance Trump's influence in Americas.
-- 12/15 22:15 [financialjuice] US ADP WKLY EMPLOYMENT CHANGE ACTUAL 1.25K (FORECAST -, PREVIOUS 9K) $MACRO
-- 12/15 22:16 [financialjuice] Canadian Housing Starts November Report
-- 12/15 22:18 [financialjuice] USTR Greer speaking on Bloomberg TV
-- 12/15 22:19 [financialjuice] USTR Greer: Not expected to get China truce extended at G20.
-- 12/15 22:20 [financialjuice] USTR Greer: I prefer shorter extensions to US-China truce
-- 12/15 22:21 [financialjuice] USTR Greer: US, China are implementing terms of board of trade.
-- 12/15 22:24 [financialjuice] USTR Greer: US and Canada want to get a trade deal done
-- 12/15 22:24 [financialjuice] Iraq, Chevron to sign pact on oilfields developments - Cabinet.
-- 12/15 22:24 [financialjuice] USTR Greer: US-Canada trade talks are on five yard line.
-- 12/15 22:25 [financialjuice] USTR Greer: The US will keep working with Mexico toward trade deal.
-- 12/15 22:25 [financialjuice] USTR Greer: I will speak with Canadian counterparts Tuesday.
-- 12/15 22:28 [financialjuice] EU Official: No EU member voted against approval of tesla's assisted driving system, 22 voted in favour, 1 abstained and others did not attend.
-- 12/15 22:30 [financialjuice] NY FED MANUFACTURING ACTUAL 15.9 (FORECAST 10.8, PREVIOUS 7.80) $MACRO
-- 12/15 22:30 [financialjuice] CANADIAN WHOLESALE SALES MOM ACTUAL -0.8% (FORECAST -1.8%, PREVIOUS 0.7%) $MACRO
-- 12/15 22:30 [financialjuice] ‼ BREAKING: US PPI YOY ACTUAL 5.7% (FORECAST 5.9%, PREVIOUS 6.5%) $MACRO
-- 12/15 22:30 [financialjuice] ❗ US PPI MOM ACTUAL -0.1% (FORECAST -0.1%, PREVIOUS 0.3%) $MACRO
-- 12/15 22:30 [financialjuice] ❗ US CORE PPI MOM ACTUAL 0.4% (FORECAST 0.2%, PREVIOUS 0.3%) $MACRO
-- 12/15 22:30 [financialjuice] ❗ US CORE PPI YOY ACTUAL 4.9% (FORECAST 5%, PREVIOUS 5.0%) $MACRO
-- 12/15 22:30 [financialjuice] US PPI November Report
-- 12/15 22:44 [financialjuice] Canada's PM Carney: Trump shares my view there's a landing zone on trade.
-- 12/15 22:45 [financialjuice] Canada's Carney on trade deal with US: We're not going to sign bad deal to avoid a worse outcome for US auto industry.
-- 12/15 22:52 [financialjuice] Trump attends a signing ceremony at the G20 summit
-- 12/15 22:55 [financialjuice] US REDBOOK YOY ACTUAL 9.8% (FORECAST -, PREVIOUS 9.6%) $MACRO
-- 12/15 23:00 [financialjuice] Effective Fed Funds Rate 4.14% December 14 vs 4.14% December 11.
-- 12/15 23:11 [financialjuice] UBS cuts Oracle target price to $215 from $250.
-- 12/15 23:31 [financialjuice] ❗ MOO IMBALANCE S&P 500: -129.3 MLN NASDAQ 100: -24.3 MLN DOW 30: -17.9 MLN MAG 7: -7.6 MLN $MACRO
-- 12/15 23:35 [financialjuice] BofA Global Research adds Disney to its US1 list, raises price objective to $195 from $135 $DIS
-- 12/15 23:47 [financialjuice] Trump Participates in a Multilateral Signing Ceremony - WATCH LIVE
-- 12/16 00:00 [financialjuice] Ford enters second amendment to term loan credit agreement on December 15th, 2026 - SEC Filing. $F
-- 12/16 00:10 [financialjuice] JPMorgan cuts S&P 500 2027 year-end target to 7,700 from 8,200
-- 12/16 00:18 [financialjuice] Fear and Greed Index: 24/100 = Extreme Fear
-- 12/16 00:18 [financialjuice] Crypto Fear and Greed Index: 5/100 = Extreme Fear
-- 12/16 00:21 [financialjuice] Trump: This G20 has turned out to be "consequential"
-- 12/16 00:30 [financialjuice] Trump: Blunting Russia and China impact is part of the railroad deal
-- 12/16 00:35 [financialjuice] Trump: Xi ordered 250 brand new Boeing planes; will try to get Xi to buy another 250 Boeing jets. $BA
-- 12/16 00:38 [financialjuice] Trump on meeting Israel's Eisenkot: Plan to make determination on path forward on Iran.
-- 12/16 00:39 [financialjuice] Trump: I think Eisenkot is coming next week
-- 12/16 00:49 [financialjuice] Trump ends remarks.
-- 12/16 00:59 [financialjuice] China's President Xi and Japan's PM Takaichi talk briefly at G20.
-- 12/16 01:00 [financialjuice] US to sell $100 bln 4-week bills on December 17th, to settle on December 22nd.
-- 12/16 01:18 [financialjuice] Trump on refinery shortage: We will work to make deal with Xi.
-- 12/16 01:19 [financialjuice] Trump Participates in a G20 Plenary Session - WATCH LIVE
-- 12/16 01:21 [financialjuice] Trump: The US is short on refineries, China has great refineries. We're going to be selling them a lot of oil.
-- 12/16 01:25 [financialjuice] Trump on AI: We will see if guardrails will be necessary.
-- 12/16 01:26 [financialjuice] Trump: US rejects attempts to overregulate AI
-- 12/16 01:27 [financialjuice] Trump: There could be some regulation we need to put on AI.
-- 12/16 01:27 [financialjuice] Trump: We could do AI guardrails together, or separately with China.
-- 12/16 01:33 [financialjuice] Trump praises fusion technology at G20.
-- 12/16 01:51 [financialjuice] Foreign oil tanker hit in drone attack off Iraq's Basrah - INA.
-- 12/16 01:56 [financialjuice] Bessent and Macron held a meeting at the US Treasury's request - Elysee.
-- 12/16 02:15 [financialjuice] Anthropic detects Russia-linked foreign recruit operation.
-- 12/16 02:16 [financialjuice] Anthropic, OpenAI and Meta each disrupted Russia-linked operations.
-- 12/16 02:21 [financialjuice] Anthropic: Claude was used for technical & administrative tasks including recruit tracking software in deceptive recruitment operation in incident.
-- 12/16 02:24 [financialjuice] Mexico's President Sheinbaum: Agreed with Trump to hold trade talks soon
-- 12/16 02:54 [financialjuice] Italy's PM Meloni: Leaders discussed moratorium on development of al in some sectors at the G20 summit.
-- 12/16 02:56 [financialjuice] OpenAI's Altman: AI safety plan should target model development - Politico.
-- 12/16 02:57 [financialjuice] Putin tells aides he’ll take all of Ukraine’s Donbas by June.
-- 12/16 03:00 [financialjuice] Google: Introducing Lyria 4 in Google Flow Music - Blog $GOOGL
-- 12/16 03:02 [financialjuice] Canada's LeBlanc: Had a constructive meeting with US Trade Rep. Greer
-- 12/16 03:02 [financialjuice] Canada's Leblanc: Agreed to stay in close contact, continue working
-- 12/16 03:15 [financialjuice] Fed's Williams: Some further tightening' of monetary policy likely in 2027
-- 12/16 03:15 [financialjuice] Fed's Williams: The Fed must get inflation to 2%, rate hikes will help that happen.
-- 12/16 03:15 [financialjuice] Fed’s Williams: Inflation expectations are well anchored.
-- 12/16 03:15 [financialjuice] Fed's Williams: Economy is strong, labor market is solid
-- 12/16 03:16 [financialjuice] Fed's Williams: US growth this year likely to be 2.75%-3%.
-- 12/16 03:16 [financialjuice] Fed's Williams: Disinflation in core services has stalled
-- 12/16 03:16 [financialjuice] Fed's Williams: US economy likely to grow 2.5% in 2027
-- 12/16 03:16 [financialjuice] Fed's Williams: I expects inflation to ease in future, ebb to 2% in 2029.
-- 12/16 03:16 [financialjuice] Fed's Williams sees jobless rate ebbing to 3.75% over next couple of years
-- 12/16 03:17 [financialjuice] Fed's Williams: Inflation pressures from AI boom now clearly persistent.
-- 12/16 03:25 [financialjuice] USTR Greer: Want to see more rare earths come to the US from China - Fox News
-- 12/16 03:26 [financialjuice] USTR Greer: China is in the market for things like sorghum.
-- 12/16 03:26 [financialjuice] USTR Greer: On the right trajectory with China.
-- 12/16 03:27 [financialjuice] USTR Greer: Export controls are not part of China negotiations
-- 12/16 03:28 [financialjuice] USTR Greer: Expect Trump and Xi to talk about AI, trade, Russia and Iran.
-- 12/16 03:30 [financialjuice] USTR Greer: Don't expect an announcement with Mexico today
-- 12/16 03:31 [financialjuice] USTR Greer ends remarks on Fox News
-- 12/16 03:32 [financialjuice] USTR Greer: Would like to make a push for a trade deal with Mexico during the final two weeks of the year
-- 12/16 03:35 [financialjuice] Fed's Williams: Expects AI build-out to continue, will be a big driver of good growth
-- 12/16 03:35 [financialjuice] Fed's Williams: AI will be a driver of solid growth in 2027
-- 12/16 03:35 [financialjuice] Fed's Williams: Cybersecurity is always on mind and relevant to think about
-- 12/16 03:36 [financialjuice] Fed's Williams: AI is also a source of risks next year.
-- 12/16 03:36 [financialjuice] Fed's Williams: Timing of big productivity gains from AI uncertain
-- 12/16 03:39 [financialjuice] Fed's Williams: Stock market moves are reflecting uncertainty around AI
-- 12/16 03:40 [financialjuice] Fed's Williams: No labor force growth is a big change for the job market, unclear what breakeven is now.
-- 12/16 03:41 [financialjuice] Fed's Williams: Expects to see lower payroll growth numbers in a stable, solid sector
-- 12/16 03:41 [financialjuice] Fed's Williams: Labor market is solid but not growing at all
-- 12/16 03:42 [financialjuice] Fed's Williams: The natural rate of unemployment is a little bit under 4%
-- 12/16 03:44 [financialjuice] Fitch Ratings: Geopolitical disruption to global credit eases under 2027 base case; expects de-escalating US-Iran tensions to ease strains on global credit conditions
-- 12/16 03:46 [financialjuice] Fitch Ratings: Uncertainty persists about timing & nature of de-escalation of tensions between US & Iran
-- 12/16 03:49 [financialjuice] Fed's Williams: Pass-through of supply shocks takes longer to move through the system than once thought
-- 12/16 03:50 [financialjuice] Fed's Williams: Critical for monetary policy to limit pass-through of supply shocks
-- 12/16 03:53 [financialjuice] Fed's Williams: Tariffs drove up US inflation, not inflation in other countries
-- 12/16 03:53 [financialjuice] China's President Xi: International energy landscape undergoing profound shifts
-- 12/16 03:53 [financialjuice] China’s President Xi: It is important to vigorously enhance energy accessibility.
-- 12/16 03:53 [financialjuice] Fed's Williams: Now facing a classic demand shock from AI
-- 12/16 03:54 [financialjuice] China's President Xi: Need to give top energy priority to developing nations
-- 12/16 03:55 [financialjuice] China's President Xi: It's important to actively engage in minerals cooperation
-- 12/16 03:56 [financialjuice] Fed's Williams: This is not the time for forward guidance on rates, policy will need to respond to data
-- 12/16 03:58 [financialjuice] Fed's Williams: Fed has a suite of communications tools to share views on policy and outlook
-- 12/16 03:59 [financialjuice] Fed's Williams: Fed is providing a 'pretty clear view' on its thinking on the economy and policy
-- 12/16 03:59 [financialjuice] China's President Xi: China prepared to have AI dialogue with nations
-- 12/16 03:59 [financialjuice] China’s President Xi: China are to offer 100 tech research exchanges in 3 years.
-- 12/16 03:59 [financialjuice] China's President Xi: China and the US have established AI dialogue, China ready for dialogue and cooperation with other countries on AI
-- 12/16 04:03 [financialjuice] Fed's Williams: Hard for financial conditions indexes to capture needed levels of nuance
-- 12/16 04:05 [financialjuice] Fed's Williams: Don't see financial stability risk from AI
-- 12/16 04:07 [financialjuice] Fed's Williams: Inflation-targeting central banks have had better experiences with inflation expectations
-- 12/16 04:13 [financialjuice] USTR Greer: The UK does not have a major part to play in the AI safety debate - Politico
-- 12/16 04:21 [financialjuice] BoC's Gov. Macklem: vulnerabilities in AI financing could amplify a market correction
-- 12/16 04:21 [financialjuice] BoC's Gov. Macklem: AI projects increasingly rely on debt and long-term commitments, raising prospect of leverage on leverage
-- 12/16 04:21 [financialjuice] BoC's Gov. Macklem speech has no new commentary on near-term rate path
-- 12/16 04:22 [financialjuice] BoC's Gov. Macklem: Big tech taking on high debt, including Canada bonds; tech-driven selloff could have domino effect
-- 12/16 04:22 [financialjuice] BoC's Gov. Macklem: Sharper correction could travel beyond tech stocks
-- 12/16 04:26 [financialjuice] USTR Greer: Trump to raise concerns to Xi Jinping about flow of rare earths, critical minerals - Inrerview
-- 12/16 04:26 [financialjuice] USTR Greer: Chinese critical minerals flow has improved, but not at the value or pace that the US wants
-- 12/16 04:27 [financialjuice] USTR Greer: US and China have time to extend trade truce before January 10th expiration
-- 12/16 04:27 [financialjuice] USTR Greer: US and China trade ties on 'right trajectory; extension possible if that continues
-- 12/16 04:27 [financialjuice] USTR Greer: Prefers shorter extensions of US-China trade truce to keep focus on implementation
-- 12/16 04:31 [financialjuice] NYMEX WTI crude January futures settle at $76.08 a barrel, down $1.44, 1.86%
-- 12/16 04:31 [financialjuice] NYMEX gasoline January futures settle at $2.3107 a gallon
-- 12/16 04:31 [financialjuice] NYMEX diesel January futures settle at $3.1343 a gallon
-- 12/16 04:32 [financialjuice] NYMEX Nat Gas Jan. futures settle at $3.8520/MMBTU
-- 12/16 04:32 [financialjuice] Trump: G20 developed a statement, the "Dora Declaration"
-- 12/16 04:33 [financialjuice] Israel's Eisenkot holds first security cabinet meeting
-- 12/16 04:34 [financialjuice] UK's PM Burnham: 10-year plan for Britain to be published Thursday
-- 12/16 04:35 [financialjuice] Nvidia provided Oracle's $15.7b vendor financing - Semafor $NVDA $ORCL
 - 12/16 04:41 [financialjuice] Iran's Top Security Official Rezaei: Concrete steps are now being taken to break the US blockade - X
 - 12/16 04:42 [financialjuice] Iran's Rezaei: requisite orders have been issued to the armed forces, and the operation will begin as scheduled, with each step following in due course
 - 12/16 04:45 [financialjuice] Trump ends G20 in Doral
@@ -341,3 +196,179 @@
 - 12/16 18:30 [financialjuice] ❗ UK COMPOSITE PMI FLASH ACTUAL 50.5 (FORECAST 52.8, PREVIOUS 53.4) $MACRO
 - 12/16 18:30 [financialjuice] ❗ UK MANUFACTURING PMI FLASH ACTUAL 51.5 (FORECAST 52.9, PREVIOUS 53.0) $MACRO
 - 12/16 18:32 [financialjuice] UK average private rents increased by 3.6% in the year to November (3.8% in the 12 months to October) - ONS
+- 12/16 19:00 [financialjuice] EUROZONE TRADE BALANCE NSA ACTUAL -18.3B (FORECAST -, PREVIOUS -10.3B) $MACRO
+- 12/16 19:01 [financialjuice] ITALIAN INTERNATIONAL TRADE BALANCE ACTUAL 0.913B (FORECAST -, PREVIOUS 2.083B) $MACRO
+- 12/16 19:01 [financialjuice] ITALIAN TRADE BALANCE EU ACTUAL -1.544B (FORECAST -, PREVIOUS -0.784B) $MACRO
+- 12/16 19:07 [financialjuice] EUROZONE TRADE BALANCE ACTUAL -21B (FORECAST -, PREVIOUS -9B) $MACRO
+- 12/16 20:03 [financialjuice] Senate panel seeks intel on tech diversion to China; panel seeks nearly 7 years' worth of info - CBS
+- 12/16 20:11 [financialjuice] Google: Google Cloud dedicated has entered its operational transition phase, initiating early-access operations ahead of general availability in 2027.
+- 12/16 20:53 [financialjuice] Russia to expand port capacity for fuel imports by early 2027.
+- 12/16 21:00 [financialjuice] US MBA MORTGAGE APPLICATIONS ACTUAL -0.9% (FORECAST -, PREVIOUS -0.8%) $MACRO
+- 12/16 21:00 [financialjuice] US MBA 30-YR MORTGAGE RATE ACTUAL 7.32% (FORECAST -, PREVIOUS 7.35%) $MACRO
+- 12/16 21:03 [financialjuice] 4 state sue OpenAI, Anthropic, Google to halt AI training - Axios
+- 12/16 21:20 [financialjuice] Sen. Tillis: The idea that Huang is irreplaceable is a problem for Nvidia
+- 12/16 21:22 [financialjuice] Sen. Tillis: Lutnick has tried to implicate Bessent
+- 12/16 21:41 [financialjuice] Iraq: Two vessels got attacked by drones in its water - INA
+- 12/16 21:49 [financialjuice] UKMTO: It has received a report of an incident 96 NM east of Saudi Arabia's Ras Al Khafji.
+- 12/16 21:52 [financialjuice] AI oversight bill proposes an FDA-like agency for industry - CNBC
+- 12/16 21:53 [financialjuice] Rep. Landsman will introduce AI oversight bill - CNBC
+- 12/16 22:01 [financialjuice] US states seek court order to halt development and release of high-risk AI systems without independent safety oversight - Filing
+- 12/16 22:02 [financialjuice] Five US states sue OpenAI, Google, Meta and other US and Chinese AI firms over safety risks - Court Filing $GOOGL $META
+- 12/16 22:02 [financialjuice] Deloitte announces strategic relationship with AMD to accelerate enterprise AI with core-optimized infrastructure for the hybrid era $AMD
+- 12/16 22:04 [financialjuice] Morning Juice - US Session Prep (16th December)
+- 12/16 22:13 [financialjuice] Salesforce expands Marketing Cloud with AI agents $CRM
+- 12/16 22:15 [financialjuice] Brazil's Lula considering restricting rare earth exports to US tech in retaliation to Trump's tariffs - CNN Brasil
+- 12/16 22:20 [financialjuice] US Treasury Secretary Bessent raised concerns over digital services tax with France’s President Macron
+- 12/16 22:23 [financialjuice] Iraq term sheet with Exxon seeks to boost Majnoon to 970k b/d $XOM
+- 12/16 22:24 [financialjuice] Chevron and Iraq sign term sheets for West Qurna 2 and Nasiriyah; West Qurna term sheet seeks to boost output to 800k b/d $CVX
+- 12/16 22:25 [financialjuice] Instagram and Facebook add new safety features for teens - ABC News $META
+- 12/16 22:30 [financialjuice] ‼ BREAKING: US RETAIL SALES MOM ACTUAL 0% (FORECAST 0%, PREVIOUS 0.2%) $MACRO
+- 12/16 22:30 [financialjuice] US CORE RETAIL SALES MOM ACTUAL 0% (FORECAST -0.1%, PREVIOUS 0.6%) $MACRO
+- 12/16 22:31 [financialjuice] US RETAIL SALES YOY ACTUAL 6.2% (FORECAST -, PREVIOUS 6.82%) $MACRO
+- 12/16 22:31 [financialjuice] US Retail Sales November Report
+- 12/16 22:36 [financialjuice] Meta's Andy Stone on data centers: Before the end of the year we've now met '26 capacity and are already building '27 capacity $META
+- 12/16 22:41 [financialjuice] US Treasury Secretary Bessent met UK's Healey on shared economic priorities
+- 12/16 22:42 [financialjuice] US Treasury Secretary Bessent met UK's Healey on shared economic priorities; discussed European bond market developments
+- 12/16 22:45 [financialjuice] US Treasury Secretary Bessent and UK's Chancellor Healey talk market implications of UK's 10-year vision
+- 12/16 22:48 [financialjuice] Iraqi Government: Unidentified drones targeted tankers contracted by state oil marketer SOMO, including one carrying Iraqi crude
+- 12/16 22:50 [financialjuice] Iraqi government says attacks on tankers are an attempt to disrupt oil exports
+- 12/16 22:52 [financialjuice] US Commerce Secretary Lutnick asks for retraction of report on Samsung Electronics
+- 12/16 22:56 [financialjuice] French Premier survives 3rd of Wednesday's four censure votes
+- 12/16 23:00 [financialjuice] Effective Fed Funds Rate 4.14% Dec. 15 vs 4.14% Dec. 14
+- 12/16 23:00 [financialjuice] Fed's Bowman: Prepared to adjust views on appropriate policy path as conditions require
+- 12/16 23:01 [financialjuice] Fed's Bowman: Data-center investment returns seem centered on a few large firms, some of which have governance questions that will pose additional risk
+- 12/16 23:01 [financialjuice] Fed's Bowman: Inflation pressures from tech buildout seem to persist despite early signs of slowing
+- 12/16 23:01 [financialjuice] Fed's Bowman: Data-center buildout likely affected by increased regulation, delays from public concern and local opposition
+- 12/16 23:01 [financialjuice] Fed's Bowman: Complex and circular financing of data-center buildout makes it harder to assess risk
+- 12/16 23:02 [financialjuice] Fed's Bowman: See conditions in energy markets, durability of the buildout momentum as particularly important
+- 12/16 23:03 [financialjuice] Fed's Bowman: Expects SI adoption to raise productivity, lower inflation pressures
+- 12/16 23:03 [financialjuice] Lutnick held up release of recent OpenAI models - The Information.
+- 12/16 23:03 [financialjuice] Apple: Apple Home collection available starting today. $AAPL
+- 12/16 23:03 [financialjuice] Fed's Bowman: Complex and circular financing of data-center buildout makes it harder to assess risk; see risks to financial stability from AI financing✎
+- 12/16 23:03 [financialjuice] Adobe launches AI agent tools for brands in CX Enterprise. $ADBE
+- 12/16 23:04 [financialjuice] Fed's Bowman: Expect AI adoption to raise productivity, lower inflation pressures✎
+- 12/16 23:04 [financialjuice] Fed's Bowman: Concerned about cyber risks from AI
+- 12/16 23:05 [financialjuice] Fed's Bowman: Data-center investment returns seem centered on a few large firms, some of which have governance questions which will pose additional risk
+- 12/16 23:05 [financialjuice] Fed's Bowman: More restrictive policy could slow AI build-out
+- 12/16 23:06 [financialjuice] Fed's Bowman: Unemployment rate overstates health of labor market
+- 12/16 23:06 [financialjuice] Fed's Bowman: Lowering inflation remains my top priority
+- 12/16 23:06 [financialjuice] Fed's Bowman Speech
+- 12/16 23:06 [financialjuice] Fed's Bowman: Possible inflation pressures unwind quickly in 2027
+- 12/16 23:08 [financialjuice] US Commerce Secretary Lutnick held up model releases in November - The Information
+- 12/16 23:09 [financialjuice] Security researchers push back on AI labs' encryption limits
+- 12/16 23:15 [financialjuice] US CAPACITY UTILIZATION ACTUAL 76.7% (FORECAST 76.8%, PREVIOUS 76.4%) $MACRO
+- 12/16 23:15 [financialjuice] US MANUFACTURING OUTPUT MOM ACTUAL -0.2% (FORECAST 0.1%, PREVIOUS 0.3%) $MACRO
+- 12/16 23:15 [financialjuice] ❗ US INDUSTRIAL PRODUCTION MOM ACTUAL -0.1% (FORECAST 0.1%, PREVIOUS -0.4%) $MACRO
+- 12/16 23:16 [financialjuice] Micron and Apple expand partnership with American-made memory $AAPL
+- 12/16 23:16 [financialjuice] Micron to Produce First US LPDDR5X, Invest $1B+ in Manassas From 2028 - Apple $AAPL
+- 12/16 23:17 [financialjuice] US INDUSTRIAL PRODUCTION YOY ACTUAL 1.8% (FORECAST -, PREVIOUS 1.70%) $MACRO
+- 12/16 23:17 [financialjuice] US Industrial Production November Report
+- 12/16 23:18 [financialjuice] Micron and Apple: 5G modem solution production seen beginning 2028 $AAPL
+- 12/16 23:20 [financialjuice] French PM survives all of Wednesday's censure votes on budget
+- 12/16 23:23 [financialjuice] Fed's Bowman: Important to give energy markets time to adjust.
+- 12/16 23:25 [financialjuice] Fed's Bowman: I supported last week's rate hike.
+- 12/16 23:25 [financialjuice] Fed's Bowman: Conditions could change to the upside or downside in 2027
+- 12/16 23:25 [financialjuice] Fed's Bowman: It's important to see how financial conditions react to past hikes before making the next move.
+- 12/16 23:25 [financialjuice] Fed's Bowman: I won't reveal if the outlier 2027 rate projection was hers.
+- 12/16 23:25 [financialjuice] Fed's Bowman: Inflation is too high and price pressures are well above target.
+- 12/16 23:28 [financialjuice] Fed's Bowman: Conditions could change materially to the upside or downside in 2027; the Fed must be responsive
+- 12/16 23:30 [financialjuice] Fed's Bowman: Fed is working hard to ensure its systems are robust for cybersecurity risks
+- 12/16 23:31 [financialjuice] ❗ MOO IMBALANCE S&P 500: -211.1 MLN NASDAQ 100: -40.2 MLN DOW 30: -21.5 MLN MAG 7: -0.7 MLN $MACRO
+- 12/16 23:32 [financialjuice] Fed's Bowman: Fed rate projections are a distraction.
+- 12/16 23:33 [financialjuice] Fed's Bowman: I wouldn't object to altering or getting rid of dots.
+- 12/16 23:35 [financialjuice] Fed's Bowman: Impact of rates on AI build-out an open question
+- 12/16 23:36 [financialjuice] Fed's Bowman: Shouldn't use rates to affect a particular sector
+- 12/16 23:37 [financialjuice] Fed's Bowman: Fed rate hikes are tightening financial conditions.
+- 12/16 23:39 [financialjuice] Fed's Bowman: There is no dynamism in the job market.
+- 12/16 23:39 [financialjuice] OPEC Chief: There is “absolutely not’ any oil surplus expected.
+- 12/16 23:43 [financialjuice] The UAE exit doesn’t make a big difference to OPEC - Secretary General.
+- 12/16 23:45 [financialjuice] Fed's Bowman: Expect to see inflation relax as energy prices ebb
+- 12/16 23:45 [financialjuice] ❗ US S&P SERVICES PMI FLASH ACTUAL 51.7 (FORECAST 54.4, PREVIOUS 53.8) $MACRO
+- 12/16 23:45 [financialjuice] US S&P COMPOSITE PMI FLASH ACTUAL 51.3 (FORECAST 54.2, PREVIOUS 53.7) $MACRO
+- 12/16 23:45 [financialjuice] ❗ US S&P MANUFACTURING PMI FLASH ACTUAL 52.2 (FORECAST 54, PREVIOUS 53.8) $MACRO
+- 12/16 23:47 [financialjuice] US S&P Flash December Report
+- 12/16 23:56 [financialjuice] Fed's Bowman: We don't have the ability to collect all data on AI debt
+- 12/16 23:57 [financialjuice] Fed's Bowman: Important to adjust policy gradually when we do
+- 12/17 00:00 [financialjuice] US NAHB HOUSING MARKET INDEX ACTUAL 24 (FORECAST 25, PREVIOUS 25) $MACRO
+- 12/17 00:00 [financialjuice] US BUSINESS INVENTORIES MOM ACTUAL 0.7% (FORECAST 0.7%, PREVIOUS 0.5%) $MACRO
+- 12/17 00:01 [financialjuice] Bechtel to complete Intel's Arizona chipmaking facility. $INTC
+- 12/17 00:01 [financialjuice] China's President Xi concludes G20 trip, leaves Miami for Beijing - CCTV.
+- 12/17 00:05 [financialjuice] OpenAI faces resistance from some banks on an expanded credit line; some banks are wary about exposure to AI firms with a long path to profit - Sources.
+- 12/17 00:05 [financialjuice] US NAHB Housing Market Index December Report
+- 12/17 00:05 [financialjuice] US Business Inventories October Report
+- 12/17 00:06 [financialjuice] China's Wang Yi: Xi and Trump agree to keep dialogue on trade
+- 12/17 00:06 [financialjuice] China's Wang Yi: Xi and Trump agree to expand list of cooperation.
+- 12/17 00:07 [financialjuice] China's Wang Yi: Xi's G20 trip strengthens global ties - Xinhua
+- 12/17 00:07 [financialjuice] China's Wang Yi: China seeks coordination, not major-power rule.
+- 12/17 00:10 [financialjuice] China's Wang Yi: China views Europe as a partner, not a rival
+- 12/17 00:14 [financialjuice] Saudi oil loadings rise despite ship-attack surge, images show
+- 12/17 00:18 [financialjuice] Crypto Fear and Greed Index: 6/100 = Extreme Fear
+- 12/17 00:20 [financialjuice] Samsung ups Texas investment to $133b; to build three more chip fabs in Texas - CNBC
+- 12/17 00:20 [financialjuice] Senator Warren: Lutnick to be asked about China getting Nvidia chips $NVDA
+- 12/17 00:21 [financialjuice] German, French industry groups call for united European response to stop US MATCH Act - Joint Statement.
+- 12/17 00:22 [financialjuice] Senator Warren: Nvidia chips potentially went to Chinese military $NVDA
+- 12/17 00:24 [financialjuice] Samsung's new Texas fabs will make advanced chips at the 2-nanometer node or better - CNBC.
+- 12/17 00:29 [financialjuice] Tesla seeks driverless vehicle testing permit in California; application under review - California DMV. $TSLA
+- 12/17 00:30 [financialjuice] EIA CRUDE OIL INVENTORIES ACTUAL -2.074M (FORECAST 2.17M, PREVIOUS 2.360M) $MACRO
+- 12/17 00:30 [financialjuice] EIA GASOLINE INVENTORIES ACTUAL 3.109M (FORECAST 2.8M, PREVIOUS 4.420M) $MACRO
+- 12/17 00:30 [financialjuice] EIA DISTILLATE INVENTORIES ACTUAL 0.637M (FORECAST 1.8M, PREVIOUS 5.890M) $MACRO
+- 12/17 00:30 [financialjuice] EIA CRUDE CUSHING INVENTORIES ACTUAL -0.257M (FORECAST -, PREVIOUS -0.530M) $MACRO
+- 12/17 00:31 [financialjuice] Weekly EIA Crude Oil Inventories Report
+- 12/17 00:36 [financialjuice] UKMTO: Received multiple reports from verified sources of an incident within the Fujairah anchorage in UAE.
+- 12/17 00:40 [financialjuice] Google to let schools opt out of AI Mode and pay $1 billion to settle FTC claims over AI and children's data - FTC Official $GOOGL
+- 12/17 00:46 [financialjuice] Oil and natural gas production rose at faster pace in Q4; oil and gas activity in Texas, Louisiana and New Mexico grew at slower pace - Dallas Fed Survey.
+- 12/17 00:52 [financialjuice] Arm Holdings: Arm and Anthropic join forces to connect AI agents to the physical world $ANT
+- 12/17 00:56 [financialjuice] Arm: Working with partners to bring the model hardware standard to more devices & developer tools as we prepare to open source it
+- 12/17 00:57 [financialjuice] Texas approves Chevron power plant permit for data center; plant would power Microsoft data center. $CVX $MSFT
+- 12/17 01:00 [financialjuice] French economy to grow 0.1% each in Q1 and Q2 2027 - INSEE
+- 12/17 01:01 [financialjuice] French unemployment to rise to 8.5% by mid 2027 - INSEE
+- 12/17 01:02 [financialjuice] Google: Introducing Gemini Titanium, our frontier cybersecurity model with state-of-the-art performance for cyber defense. $GOOGL
+- 12/17 01:03 [financialjuice] Google: Gemini Titan priced at $6 per mln input tokens, $30 per mln output tokens - Blog $GOOGL
+- 12/17 01:09 [financialjuice] The labor department to work with firms including Anthropic and NVIDIA - AP $NVDA $ANT
+- 12/17 01:14 [financialjuice] The Trump administration has started tracking how AI is changing US jobs to try to address fears - AP
+- 12/17 01:16 [financialjuice] Iran's President: Working to open trade routes via neighbors; 75%-80% of the country's trade was by sea
+- 12/17 01:19 [financialjuice] Iran's President: We are at economic war with the US and EU - Tasnim
+- 12/17 01:20 [financialjuice] Goldman, Apollo weigh $17 billion chip debt deal for Anthropic. $GS $ANT
+- 12/17 01:21 [financialjuice] Google to let parents limit AI in search via Family Link $GOOGL
+- 12/17 01:48 [financialjuice] OpenAI executives discussed springtime IPO - The Information.
+- 12/17 01:49 [financialjuice] OpenAI executives have discussed making its IPO filing public as early as late February - The Information
+- 12/17 01:52 [financialjuice] UKMTO gets report confirming attack on tanker off Djibouti
+- 12/17 01:53 [financialjuice] UKMTO: Vessel reportedly hit by projectile on December 16th
+- 12/17 01:55 [financialjuice] JPMorgan and BofA to finance $21bn Japan-backed chip fabs in New York - Nikkei $BAC $JPM
+- 12/17 01:56 [financialjuice] Both companies to part in lending for 2 semiconductor plants in New York State under $550 bln in US investments that Japan pledged under tariff deal- Nikkei
+- 12/17 01:56 [financialjuice] Financing is expected to be split evenly among the American lenders and the state-backed Japan bank for international cooperation - Nikkei
+- 12/17 01:56 [financialjuice] JPMorgan and BofA's portion of the funding will be guaranteed by Nippon Export and Investment Insurance to minimize risk of losses - Nikkei
+- 12/17 01:58 [financialjuice] The DOJ hit in AI-powered cyberattack wave - Forbes
+- 12/17 01:59 [financialjuice] The DOJ is investigating a possible breach - Forbes
+- 12/17 01:59 [financialjuice] Iran's IRGC claims 4 oil tankers hit mines in Hormuz on Wednesday - Tasnim.
+- 12/17 02:30 [financialjuice] Jeffries releases 'AI Bill of Rights' - Punchbowl
+- 12/17 02:32 [financialjuice] Jeffries proposes no tax breaks for data centers - Punchbowl.
+- 12/17 02:40 [financialjuice] Mexico and Arizona sign a pact to boost the semiconductor industry.
+- 12/17 02:41 [financialjuice] The US probes unauthorized drone near Doral after the G20 summit - CBS.
+- 12/17 02:58 [financialjuice] Apple Scales Back Vision Pro Sales as Demand Fades, Still Offers Headset. $AAPL
+- 12/17 02:58 [financialjuice] Russia's Novak and Kuwait Oil Minister discuss energy cooperation
+- 12/17 03:01 [financialjuice] Le Pen would beat Lisnard 51%-49% in the French vote runoff -IFOP Poll
+- 12/17 03:19 [financialjuice] Fitch Ratings: US private credit default rate declined to 5.8% in November 2026
+- 12/17 03:21 [financialjuice] Fitch Ratings: US default activity eases in November, but credit risk builds for 2027
+- 12/17 03:21 [financialjuice] US Senate Majority Leader Thune on Iran war funding restrictions: We don't have a path forward
+- 12/17 03:44 [financialjuice] US Treasury Secretary Bessent to speak at Miami forum at 2 pm - Treasury
+- 12/17 03:45 [financialjuice] Venezuela's PDVSA Head Hector Obregon: Venezuela has exported an average of 22 million barrels of oil per month this year
+- 12/17 03:53 [financialjuice] DOJ: The legacy system was being decommissioned and is now offline
+- 12/17 03:53 [financialjuice] DOJ: Investigating the incident, no service disruptions
+- 12/17 04:01 [financialjuice] WATCH LIVE: US Treasury Secretary Bessent Speaks
+- 12/17 04:02 [financialjuice] Canadian PM Carney: Canadian and US officials have had detailed talks on a potential trade deal.
+- 12/17 04:03 [financialjuice] Canada's PM Carney: There will be more talks between the two sides.
+- 12/17 04:03 [financialjuice] Lawmakers call for probe into Commerce Sec. Lutnick.
+- 12/17 04:04 [financialjuice] Canada's PM Carney: There are no zero-tariff US trade deals with other nations.
+- 12/17 04:26 [financialjuice] US Treasury Secretary Bessent: G7 under US to keep focus on growing out of debt
+- 12/17 04:27 [financialjuice] US Treasury Secretary Bessent: G20 to be held in Edinburgh next year
+- 12/17 04:30 [financialjuice] US Treasury Secretary Bessent: Iran war is 'short-term action for long-term gain'
+- 12/17 04:30 [financialjuice] US Treasury Secretary Bessent: US will end up with 3% economic growth for 2026
+- 12/17 04:31 [financialjuice] Bessent: US growth not just in AI this year, it's balanced
+- 12/17 04:32 [financialjuice] NYMEX WTI crude Jan. futures settle at $78.34
+- 12/17 04:33 [financialjuice] NYMEX gasoline Jan, Futures at $2.4068 a gallon
+- 12/17 04:34 [financialjuice] NYMEX diesel Dec. Futures at $3.2417 a gallon
+- 12/17 04:34 [financialjuice] NYMEX Nat Gas Jan Futures at $3.8970/MMBTU
+- 12/17 04:35 [financialjuice] US Treasury Secretary Bessent: Market is voting against the Democratic agenda
+- 12/17 04:36 [financialjuice] US Treasury's Bessent: Not worried about near-term tax hikes from Democrats due to Trump's veto
+- 12/17 04:37 [financialjuice] US Treasury Secretary Bessent suggests stocks also have dropped over Fed concerns
