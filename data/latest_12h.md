@@ -7,46 +7,23 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近12時間
-生成: 2026-12-18 04:08 JST／対象: 12/17 16:08 〜 12/18 04:08 JST（時刻はすべて日本時間）
+生成: 2026-12-18 07:47 JST／対象: 12/17 19:47 〜 12/18 07:47 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 310 | 12/17 16:16 | 12/18 04:03 | ⚠ 58分（17:02→18:00） |
+| financialjuice | 344 | 12/17 19:53 | 12/18 07:35 | 37分（02:24→03:01） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 310 行（統合前 311 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 344 行（統合前 345 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/17 16:16 [financialjuice] China MofCom's Huang: China to launch subsidy probes on some EU firms.
-- 12/17 16:18 [financialjuice] China Foreign Ministry, on US Chinese car ban: Urges US to abide by market economy principles.
-- 12/17 16:18 [financialjuice] China's MofCom: China, US to implement further trade truce.
-- 12/17 16:45 [financialjuice] FRENCH BUSINESS CLIMATE OVERALL ACTUAL 95 (FORECAST 96, PREVIOUS 95) $MACRO
-- 12/17 16:45 [financialjuice] FRENCH BUSINESS CLIMATE MFG ACTUAL 105 (FORECAST 103.5, PREVIOUS 104) $MACRO
-- 12/17 17:00 [financialjuice] Swiss Government sees 2026 GDP (sport event adj) growth at 1.7% (previous forecast was 1.7%).
-- 12/17 17:02 [financialjuice] Currency Strength Chart: Strongest: AUD, CAD, EUR, JPY, GBP, USD, CHF, NZD- Weakest
-- 12/17 18:00 [financialjuice] NORWEGIAN KEY POLICY RATE ACTUAL 4.5% (FORECAST 4.5%, PREVIOUS 4.50%) $MACRO
-- 12/17 18:00 [financialjuice] ❗ GERMAN IFO BUSINESS CLIMATE ACTUAL 90.7 (FORECAST 90.8, PREVIOUS 90.6) $MACRO
-- 12/17 18:00 [financialjuice] ❗ GERMAN IFO CURRENT CONDITIONS ACTUAL 89.9 (FORECAST 89.4, PREVIOUS 89.4) $MACRO
-- 12/17 18:01 [financialjuice] ❗ GERMAN IFO EXPECTATIONS ACTUAL 91.5 (FORECAST 92, PREVIOUS 91.9) $MACRO
-- 12/17 18:03 [financialjuice] NEW ZEALAND ANNUAL TRADE BAL. ACTUAL -7.52B (FORECAST -, PREVIOUS -7.52B) $MACRO
-- 12/17 18:14 [financialjuice] Iran's navy says a tanker struck a naval mine East of Strait of Hormuz this morning - Fars News
-- 12/17 18:45 [financialjuice] Kremlin: NO black sea safety talks, including with EU, US
-- 12/17 18:45 [financialjuice] NVIDIA fallout prompts probe of FBI, DoJ by key House Democrat
-- 12/17 19:00 [financialjuice] ❗ EUROZONE CPI YOY FINAL ACTUAL 3.7% (FORECAST 3.7%, PREVIOUS 3.7%) $MACRO
-- 12/17 19:00 [financialjuice] EUROZONE CORE CPI YOY FINAL ACTUAL 2.4% (FORECAST 2.4%, PREVIOUS 2.4%) $MACRO
-- 12/17 19:00 [financialjuice] ❗ EUROZONE CPI MOM FINAL ACTUAL -0.6% (FORECAST -0.6%, PREVIOUS 0.5%) $MACRO
-- 12/17 19:00 [financialjuice] EUROZONE LABOUR COSTS YOY ACTUAL 3.5% (FORECAST -, PREVIOUS 3.1%) $MACRO
-- 12/17 19:15 [financialjuice] Iran: 2 tankers engaged in oil transfer hit mines in Hormuz
-- 12/17 19:20 [financialjuice] Kazakhstan Energy Ministry: Kazakhstan 2026 oil output seen at 95 million tons.
-- 12/17 19:21 [financialjuice] Taiwan studies expand export control on high-end chips, servers.
-- 12/17 19:25 [financialjuice] Wells Fargo cuts Micron Technology to equal weight from overweight; cuts target price to $860 from $1400
 - 12/17 19:53 [financialjuice] New York A.G. Letitia James opens probe of NVIDIA - WAPO.
 - 12/17 20:07 [financialjuice] UKMTO: Has received a report of an incident within the Strait of Hormuz.
 - 12/17 20:21 [financialjuice] Wells Fargo cuts NVIDIA target price to $200 from $250.
@@ -334,3 +311,60 @@
 - 12/18 03:44 [financialjuice] Nvidia proposes new revenue-sharing terms to cloud providers $NVDA
 - 12/18 03:45 [financialjuice] Nvidia is seeking commitments of multiple years from cloud computing companies to use its latest Vera Rubin 200 chips under new model $NVDA
 - 12/18 04:03 [financialjuice] Treasury debt buyback targets coupons maturing in 2031 - 2033; Treasury receives $4.893B of offers, accepts $897M; accepts 11 of 25 eligible issues
+- 12/18 04:31 [financialjuice] NYMEX WTI crude futures settle at $81.51 a barrel, up $3.17, 4.05%
+- 12/18 04:31 [financialjuice] NYMEX gasoline January futures settle at $2.4621 a gallon
+- 12/18 04:31 [financialjuice] NYMEX diesel January futures settle at $3.3443 a gallon
+- 12/18 04:32 [financialjuice] NYMEX Nat Gas January futures settle at $3.6070/MMBTU.
+- 12/18 04:32 [financialjuice] Meta plans enterprise version of its Muse assistant - The Information. $META
+- 12/18 04:32 [financialjuice] Meta plans enterprise version of Muse in 1H 2027 - The Information. $META
+- 12/18 04:33 [financialjuice] Meta plans to grow WhatsApp offerings - The Information. $META
+- 12/18 04:38 [financialjuice] Claude: Companies building products on Claude can now offer their eligible customers zero data retention
+- 12/18 04:39 [financialjuice] Claude: Launches enterprise frontier safeguards with zero data retention in beta.
+- 12/18 04:40 [financialjuice] WATCH LIVE: Trump Speaks
+- 12/18 04:42 [financialjuice] Brent crude futures settle at $89.66/bbl, up $3.48, 4.04%
+- 12/18 04:44 [financialjuice] Trump: Lutnick defended himself very well.
+- 12/18 04:49 [financialjuice] Trump on chips sent to China: We fight very hard for advanced chips to remain in our control. $NVDA
+- 12/18 04:50 [financialjuice] Trump on chips: We have to strengthen up laws.
+- 12/18 04:53 [financialjuice] Trump: Have a good relationship with China’s President Xi.
+- 12/18 04:55 [financialjuice] Trump: If China doesn't do AI guardrails, we don't want to.
+- 12/18 04:55 [financialjuice] Trump on meeting with China's Xi: Guardrails would prevent violating rules and regulations.
+- 12/18 04:56 [financialjuice] Trump: Think we'll extend China trade pact; expecting to extend it beyond January 10th.
+- 12/18 04:57 [financialjuice] Trump on China: Pact will be extended if we make the right deal.
+- 12/18 05:01 [financialjuice] Israeli PM Eisenkot meets with CENTCOM Commander Cooper.
+- 12/18 05:02 [financialjuice] Musk: SpaceX shares to be distributed a few days before Christmas. $SPCX
+- 12/18 05:02 [financialjuice] US Energy Secretary Wright: President Trump would 'love to see' more US, Venezuelan and Western Hemisphere oil going to China.
+- 12/18 05:02 [financialjuice] US Energy Secretary Wright: There have not been any meaningful sales of Venezuela oil to China this year.
+- 12/18 05:03 [financialjuice] House China Panel Chair Moolenaar writes to data-labelling companies on China sales.
+- 12/18 05:04 [financialjuice] Moolenaar writes to Scale AI, Surge AI, Mercor and AfterQuery
+- 12/18 05:06 [financialjuice] Trump: Would veto democrats higher tax proposal.
+- 12/18 05:11 [financialjuice] US money-market fund assets fall to $8.07 trillion at ICI.
+- 12/18 05:22 [financialjuice] Friday FX Options Expiries
+- 12/18 05:49 [financialjuice] US Senators probe 'favored' SpaceX treatment in broadband program. $SPCX
+- 12/18 05:51 [financialjuice] ❗ MOC IMBALANCE S&P 500: -458.4 MLN NASDAQ 100: -1102.2 MLN DOW 30: 378.0 MLN MAG 7: -265.8 MLN $MACRO
+- 12/18 06:02 [financialjuice] Micron Q1 2027 Earnings
+- 12/18 06:02 [financialjuice] Micron Q1 2027 Earnings Adjusted Revenue $63.61B, est. $62.16B Adjusted EPS $39.93, est. $38.38 Adjusted Operating Income $53.18B, est. $51.61B Adjusted Gross Margin 87%, est. 86.4% Cash Flow from Operations $48.25B, est. $40.99B Core Data …
+- 12/18 06:04 [financialjuice] Micron Q1 2027 Earnings $MU Adjusted Revenue $63.61B, est. $62.16B Adjusted EPS $39.93, est. $38.38 Adjusted Operating Income $53.18B, est. $51.61B Adjusted Gross Margin 87%, est. 86.4% Cash Flow from Operations $48.25B, est. $40.99B Core D…
+- 12/18 06:10 [financialjuice] Mercor CEO: We’re ending sales to China this month
+- 12/18 06:12 [financialjuice] Micron: Continuing to monitor export control licensing, data center regulations & financing, consumer market weakness, which impacted demand outlook $MU
+- 12/18 06:12 [financialjuice] Micron: Industry data center demand projection for DRAM has strengthened above prior estimates for both calendar 2027 and 2028 $MU
+- 12/18 06:15 [financialjuice] Micron still sees tight supply-demand conditions in 2027, 2028 $MU
+- 12/18 06:16 [financialjuice] $NKE Nike Q2 2027 Earnings EPS $0.37, saw $0.53 y/y Inventory $7.5B, est. $7.43B Gross margin 40.8%, saw 40.6% y/y
+- 12/18 06:18 [financialjuice] $NKE Nike Q2 2027 Earnings Revenue $11.02B, est. $11.11B EPS $0.37 vs. $0.53 Y/Y Total Nike Brand Revenue $10.82B, est. $10.85B Gross Margin 40.8% vs. 40.6% Y/Y Inventory $7.5B, est. $7.43B Reaffirms FY2027 Guidance
+- 12/18 06:20 [financialjuice] Micron: Remaining performance obligations, or RPO, total about $172 billion at the end of fiscal Q1 $MU
+- 12/18 06:20 [financialjuice] Micron: Demand in pc, consumer markets declining $MU
+- 12/18 06:45 [financialjuice] NEW ZEALAND EXPORTS ACTUAL 7.36B (FORECAST -, PREVIOUS 6.95B ,REVISION 6.87B) $MACRO
+- 12/18 06:45 [financialjuice] NEW ZEALAND IMPORTS ACTUAL 8.70B (FORECAST -, PREVIOUS 9.72B ,REVISION 9.71B) $MACRO
+- 12/18 06:45 [financialjuice] NEW ZEALAND TRADE BALANCE ACTUAL -1,341.0M (FORECAST -, PREVIOUS -2,772.0M) $MACRO
+- 12/18 06:46 [financialjuice] FTC and DOJ seek to clear uncertainty about reporting requirements for 'significant technology and talent transfers'.
+- 12/18 06:47 [financialjuice] New Zealand Trade Balance November Report
+- 12/18 06:51 [financialjuice] Micron has made advanced payments to ASML for litho tools $MU
+- 12/18 07:01 [financialjuice] Fitch revises outlook on New American Funding LLC’s US RMBS servicer to stable: affirms ratings
+- 12/18 07:02 [financialjuice] Lfl reports unauthorized access to IT environment on Nov. 27
+- 12/18 07:03 [financialjuice] LFL: disabled in-store and distribution center systems
+- 12/18 07:03 [financialjuice] Saudi Arabia warns of possible threat in Najran province
+- 12/18 07:03 [financialjuice] LFL: core financial systems remained unaffected
+- 12/18 07:03 [financialjuice] Saudi civil defense issues warning of possible threat in Najran region
+- 12/18 07:05 [financialjuice] Arca: Frontier's members Stripe, Shopify, Workday, Anthropic and others to buy about 170,771 tonnes of permanent CO2 removal from Carbon for $84 million
+- 12/18 07:06 [financialjuice] Saudi civil defence: danger has passed in Najran province
+- 12/18 07:34 [financialjuice] Claude: certified queries and live sharing in Claude data now broadly accessible - website
+- 12/18 07:35 [financialjuice] Alkaidsemi Shanghai Technologies plans 18.9 million h-shares in global offering
