@@ -7,59 +7,23 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近24時間
-生成: 2026-12-17 10:04 JST／対象: 12/16 10:04 〜 12/17 10:04 JST（時刻はすべて日本時間）
+生成: 2026-12-17 16:08 JST／対象: 12/16 16:08 〜 12/17 16:08 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 310 | 12/16 10:08 | 12/17 10:01 | ⚠ 110分（14:10→16:00） |
+| financialjuice | 304 | 12/16 16:22 | 12/17 16:02 | ⚠ 72分（10:19→11:31） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 310 行（統合前 310 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 304 行（統合前 304 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/16 10:08 [financialjuice] Taiwan shares fall over 2%
-- 12/16 10:22 [financialjuice] China cbank pumps 53.5 billion yuan via overnight reverse repos at 1.25%: statement
-- 12/16 11:21 [financialjuice] China's offshore yuan CNH dips to 6.716 per dollar, weakest since Oct. 2
-- 12/16 11:32 [financialjuice] China finance ministry auctions 1-month deposits at 1.30% yield: statement
-- 12/16 12:09 [financialjuice] Taiwan stocks rebound to trade 1% higher
-- 12/16 12:41 [financialjuice] Taiwan stocks gain over 2%
-- 12/16 12:42 [financialjuice] China finance ministry offers 2-month bills at 0.9401% yield: traders
-- 12/16 12:42 [financialjuice] China's onshore yuan declines to 6.711 per dollar, lowest since Sept. 28
-- 12/16 12:43 [financialjuice] Missile strike on industrial site in Russia's Perm injures five, governor says
-- 12/16 12:58 [financialjuice] New York attorney general investigates Nvidia over Huang’s interests, Megaspeed transactions - WSJ
-- 12/16 12:58 [financialjuice] Nvidia CEO Jensen Huang admits to relations with more foreign women, sparking concerns - NYT
-- 12/16 13:05 [financialjuice] Trump has in-depth exchange on China-U.S. relations, common concerns, and reaches key consensus: Xinhua
-- 12/16 13:06 [financialjuice] Xi: this year marks a historic, landmark year in China-US relations - Xinhua
-- 12/16 13:06 [financialjuice] China, U.S. should stay dedicated to constructive strategic stability relationship: Xinhua
-- 12/16 13:07 [financialjuice] Should respect each other's essential interests, key concerns: Xinhua
-- 12/16 13:07 [financialjuice] Xi outlines China's stance on Taiwan: Xinhua
-- 12/16 13:07 [financialjuice] China finance ministry offers 6-month bills at 1.0159% yield: traders
-- 12/16 13:08 [financialjuice] Both sides agreed to proceed with chip collaboration: Xinhua
-- 12/16 13:08 [financialjuice] Trump exchanged views on Japan, Korean Peninsula: Xinhua
-- 12/16 13:12 [financialjuice] Fireworks approaches $32 billion valuation in funding round led by Atreides, Valor - The Information
-- 12/16 13:33 [financialjuice] South Korea official: potential Trump-Kim discussions may arise at Lee-Trump summit
-- 12/16 14:00 [financialjuice] India HSBC December services flash PMI at 57.6, beating forecast 55.8
-- 12/16 14:00 [financialjuice] India HSBC December composite flash PMI at 58.2, surpassing forecast of 56.5
-- 12/16 14:00 [financialjuice] India HSBC December manufacturing flash PMI at 56.5, beats forecast 55.9
-- 12/16 14:03 [financialjuice] EU and UK near steel tariff agreement: Brussels trade negotiator
-- 12/16 14:10 [financialjuice] Russian defence ministry: conducted extensive strike on Ukraine’s military targets
-- 12/16 16:00 [financialjuice] ‼ BREAKING: UK CPI YOY ACTUAL 3.6% (FORECAST 3.7%, PREVIOUS 3.6%) $MACRO
-- 12/16 16:00 [financialjuice] UK RPI MOM ACTUAL -0.2% (FORECAST -0.2%, PREVIOUS 0.6%) $MACRO
-- 12/16 16:00 [financialjuice] UK CPI MOM ACTUAL -0.3% (FORECAST -0.1%, PREVIOUS 0.5%) $MACRO
-- 12/16 16:00 [financialjuice] ❗ UK CORE CPI YOY ACTUAL 2.8% (FORECAST 2.9%, PREVIOUS 2.8%) $MACRO
-- 12/16 16:00 [financialjuice] UK CORE CPI MOM ACTUAL -0.2% (FORECAST -, PREVIOUS 0.3%) $MACRO
-- 12/16 16:00 [financialjuice] UK PPI OUTPUT PRICES MOM ACTUAL 0.1% (FORECAST -0.1%, PREVIOUS 0.4%) $MACRO
-- 12/16 16:00 [financialjuice] UK PPI INPUT PRICES YOY ACTUAL 10% (FORECAST 9.9%, PREVIOUS 10.8%) $MACRO
-- 12/16 16:00 [financialjuice] UK PPI OUTPUT PRICES YOY ACTUAL 5% (FORECAST 5%, PREVIOUS 5.1%) $MACRO
-- 12/16 16:00 [financialjuice] UK PPI INPUT PRICES MOM ACTUAL -0.5% (FORECAST -0.5%, PREVIOUS 2.2%) $MACRO
-- 12/16 16:01 [financialjuice] UK SERVICES CPI YOY ACTUAL 3.7% (FORECAST 3.8%, PREVIOUS 3.7%) $MACRO
 - 12/16 16:22 [financialjuice] UK Government: PM Burnham to set out major change in housing policy in his ten year plan.
 - 12/16 17:03 [financialjuice] BofA, JPMorgan to give loans for Japan chip plant in US - Nikkei
 - 12/16 17:15 [financialjuice] FRENCH SERVICES PMI FLASH ACTUAL 45.9 (FORECAST 48.1, PREVIOUS 47.7) $MACRO
@@ -334,3 +298,33 @@
 - 12/17 09:53 [financialjuice] Entergy: Louisiana PSC approves infrastructure investment; Meta to cover full power costs
 - 12/17 10:01 [financialjuice] Taiwan overnight interbank rate starts at 0.805% vs 0.805% at previous session open
 - 12/17 10:01 [financialjuice] Taiwan stocks climb over 2%
+- 12/17 10:12 [financialjuice] Microsoft's Brad Smith: Microsoft pleased to join White House accord on super intelligence
+- 12/17 10:12 [financialjuice] Microsoft's Brad Smith: committed to enforcing accord and collaborating with task force and members
+- 12/17 10:19 [financialjuice] China’s official yuan midpoint set stronger than expected for first time since March
+- 12/17 11:31 [financialjuice] Saudi-led coalition: destroyed two ballistic missiles launched by Yemen's Houthis towards kingdom's eastern region
+- 12/17 11:36 [financialjuice] Japan mulls new levy on electric and hybrid vehicles from 27,000 yen to 87,000 yen annually: Nikkei
+- 12/17 12:40 [financialjuice] Japan's next fiscal year budget calls for about 40 trillion yen in new government bond issuance: sources
+- 12/17 12:41 [financialjuice] Japan tax revenue for next fiscal year at record above 90 trillion yen: says
+- 12/17 13:21 [financialjuice] Drone strike triggers fire at industrial site in Russia's Ryazan region: governor
+- 12/17 13:43 [financialjuice] US House press gallery: clerk reads veto message from President Trump on H.R.185 - Epstein files transparency act II
+- 12/17 14:01 [financialjuice] Trump: returning without my approval H.R. 185, the Epstein Files transparency act II
+- 12/17 14:02 [financialjuice] Trump: H.R. 185 billion wouldn't lead to more public transparency
+- 12/17 14:03 [financialjuice] Taiwan shares gain over 4%
+- 12/17 14:03 [financialjuice] Trump: H.R. 185 billion would force DOJ to reveal highly sensitive details about Epstein’s alleged victims without consent
+- 12/17 14:03 [financialjuice] Trump: Legislation would undo DOJ’s meticulous efforts over past two years to safeguard victim identities
+- 12/17 14:03 [financialjuice] Trump: legislation wouldn’t adequately safeguard personal or identifying data of innocent witnesses
+- 12/17 14:04 [financialjuice] Trump: I will not approve laws penalizing witnesses who helped law enforcement
+- 12/17 14:04 [financialjuice] Trump: H.R. 185 is plainly unconstitutional
+- 12/17 14:05 [financialjuice] Russian Defence Ministry: strike vessel carrying military cargo in Black Sea - RIA
+- 12/17 14:25 [financialjuice] UKMTO: report received of an event in Strait of Hormuz on December 16
+- 12/17 14:26 [financialjuice] UKMTO: the master reported tanker hit by unknown projectile while transiting outbound through the strait
+- 12/17 14:26 [financialjuice] UKMTO: all crew safe and accounted for
+- 12/17 14:30 [financialjuice] DUTCH UNEMPLOYMENT RATE SA ACTUAL 4.2% (FORECAST -, PREVIOUS 4.0%) $MACRO
+- 12/17 14:32 [financialjuice] Dutch November unemployment rate at 4.2%: CBS
+- 12/17 15:01 [financialjuice] UK govt: PM's 10-year plan for Britain includes ending rip-off rail fares and free bus travel for 16- and 17-year-olds
+- 12/17 15:02 [financialjuice] UK government: millions to benefit from new 60p-a-mile train fare cap
+- 12/17 15:02 [financialjuice] UK govt: government will set new 60p-a-mile limit on long-distance anytime train fares
+- 12/17 15:02 [financialjuice] UK govt: cuts to rail fares and free bus travel for young people fully backed by £550 million in government savings
+- 12/17 15:59 [financialjuice] Goldman Sachs sees 35% chance of Australia recession in next 12 months.
+- 12/17 15:59 [financialjuice] Goldman Sachs sees 17% peak-to-trough drop in Australia house prices.
+- 12/17 16:02 [financialjuice] SWISS TRADE BALANCE ACTUAL 3M (FORECAST -, PREVIOUS 4,089M) $MACRO
