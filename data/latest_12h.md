@@ -7,63 +7,23 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近12時間
-生成: 2026-12-17 04:39 JST／対象: 12/16 16:39 〜 12/17 04:39 JST（時刻はすべて日本時間）
+生成: 2026-12-17 10:04 JST／対象: 12/16 22:04 〜 12/17 10:04 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 197 | 12/16 17:03 | 12/17 04:37 | ⚠ 55分（19:07→20:03） |
+| financialjuice | 233 | 12/16 22:04 | 12/17 10:01 | 38分（08:12→08:50） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 197 行（統合前 197 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 233 行（統合前 233 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/16 17:03 [financialjuice] BofA, JPMorgan to give loans for Japan chip plant in US - Nikkei
-- 12/16 17:15 [financialjuice] FRENCH SERVICES PMI FLASH ACTUAL 45.9 (FORECAST 48.1, PREVIOUS 47.7) $MACRO
-- 12/16 17:15 [financialjuice] FRENCH COMP FLASH PMI ACTUAL 46 (FORECAST 47.9, PREVIOUS 47.1) $MACRO
-- 12/16 17:15 [financialjuice] ❗ FRENCH MANUFACTURING PMI FLASH ACTUAL 48.7 (FORECAST 48, PREVIOUS 47.6) $MACRO
-- 12/16 17:30 [financialjuice] ❗ GERMAN SERVICE PMI FLASH ACTUAL 52.3 (FORECAST 54.5, PREVIOUS 55.1) $MACRO
-- 12/16 17:30 [financialjuice] ❗ GERMAN MANUFACTURING PMI FLASH ACTUAL 52.1 (FORECAST 54.8, PREVIOUS 55.1) $MACRO
-- 12/16 17:30 [financialjuice] ❗ GERMAN COMPOSITE PMI FLASH ACTUAL 53.1 (FORECAST 55.4, PREVIOUS 55.9) $MACRO
-- 12/16 17:30 [financialjuice] SWEDISH RIKSBANK RATE ACTUAL 2% (FORECAST 2%, PREVIOUS 2.00%) $MACRO
-- 12/16 17:34 [financialjuice] NVIDIA wins court fight against EU antitrust scrutiny of Run:AI deal.
-- 12/16 18:00 [financialjuice] ❗ EUROZONE MANUFACTURING PMI FLASH ACTUAL 52.1 (FORECAST 52.9, PREVIOUS 53.0) $MACRO
-- 12/16 18:00 [financialjuice] EUROZONE SERVICES PMI FLASH ACTUAL 50.9 (FORECAST 51.6, PREVIOUS 51.4) $MACRO
-- 12/16 18:01 [financialjuice] ITALIAN HICP FINAL YOY ACTUAL 5.6% (FORECAST 5.6%, PREVIOUS 5.6%) $MACRO
-- 12/16 18:01 [financialjuice] ITALIAN CPI MOM FINAL ACTUAL -0.4% (FORECAST -0.3%, PREVIOUS -0.3%) $MACRO
-- 12/16 18:01 [financialjuice] ITALIAN CPI YOY FINAL ACTUAL 5.4% (FORECAST 5.5%, PREVIOUS 5.5%) $MACRO
-- 12/16 18:01 [financialjuice] ITALIAN HICP FINAL MOM ACTUAL -0.3% (FORECAST -0.3%, PREVIOUS -0.3%) $MACRO
-- 12/16 18:05 [financialjuice] Head of Iran's Army Strategic Studies Centre: Tehran might carry out preemptive operations against US ships enforcing maritime blockade - SNN
-- 12/16 18:20 [financialjuice] US talks to Gulf oil states about unlocking sanctioned tankers.
-- 12/16 18:23 [financialjuice] US, Ukraine, Russia negotiators to meet Wednesday - RBC Ukraine
-- 12/16 18:30 [financialjuice] ❗ UK COMPOSITE PMI FLASH ACTUAL 50.5 (FORECAST 52.8, PREVIOUS 53.4) $MACRO
-- 12/16 18:30 [financialjuice] ❗ UK MANUFACTURING PMI FLASH ACTUAL 51.5 (FORECAST 52.9, PREVIOUS 53.0) $MACRO
-- 12/16 18:32 [financialjuice] UK average private rents increased by 3.6% in the year to November (3.8% in the 12 months to October) - ONS
-- 12/16 19:00 [financialjuice] EUROZONE TRADE BALANCE NSA ACTUAL -18.3B (FORECAST -, PREVIOUS -10.3B) $MACRO
-- 12/16 19:01 [financialjuice] ITALIAN INTERNATIONAL TRADE BALANCE ACTUAL 0.913B (FORECAST -, PREVIOUS 2.083B) $MACRO
-- 12/16 19:01 [financialjuice] ITALIAN TRADE BALANCE EU ACTUAL -1.544B (FORECAST -, PREVIOUS -0.784B) $MACRO
-- 12/16 19:07 [financialjuice] EUROZONE TRADE BALANCE ACTUAL -21B (FORECAST -, PREVIOUS -9B) $MACRO
-- 12/16 20:03 [financialjuice] Senate panel seeks intel on tech diversion to China; panel seeks nearly 7 years' worth of info - CBS
-- 12/16 20:11 [financialjuice] Google: Google Cloud dedicated has entered its operational transition phase, initiating early-access operations ahead of general availability in 2027.
-- 12/16 20:53 [financialjuice] Russia to expand port capacity for fuel imports by early 2027.
-- 12/16 21:00 [financialjuice] US MBA MORTGAGE APPLICATIONS ACTUAL -0.9% (FORECAST -, PREVIOUS -0.8%) $MACRO
-- 12/16 21:00 [financialjuice] US MBA 30-YR MORTGAGE RATE ACTUAL 7.32% (FORECAST -, PREVIOUS 7.35%) $MACRO
-- 12/16 21:03 [financialjuice] 4 state sue OpenAI, Anthropic, Google to halt AI training - Axios
-- 12/16 21:20 [financialjuice] Sen. Tillis: The idea that Huang is irreplaceable is a problem for Nvidia
-- 12/16 21:22 [financialjuice] Sen. Tillis: Lutnick has tried to implicate Bessent
-- 12/16 21:41 [financialjuice] Iraq: Two vessels got attacked by drones in its water - INA
-- 12/16 21:49 [financialjuice] UKMTO: It has received a report of an incident 96 NM east of Saudi Arabia's Ras Al Khafji.
-- 12/16 21:52 [financialjuice] AI oversight bill proposes an FDA-like agency for industry - CNBC
-- 12/16 21:53 [financialjuice] Rep. Landsman will introduce AI oversight bill - CNBC
-- 12/16 22:01 [financialjuice] US states seek court order to halt development and release of high-risk AI systems without independent safety oversight - Filing
-- 12/16 22:02 [financialjuice] Five US states sue OpenAI, Google, Meta and other US and Chinese AI firms over safety risks - Court Filing $GOOGL $META
-- 12/16 22:02 [financialjuice] Deloitte announces strategic relationship with AMD to accelerate enterprise AI with core-optimized infrastructure for the hybrid era $AMD
 - 12/16 22:04 [financialjuice] Morning Juice - US Session Prep (16th December)
 - 12/16 22:13 [financialjuice] Salesforce expands Marketing Cloud with AI agents $CRM
 - 12/16 22:15 [financialjuice] Brazil's Lula considering restricting rare earth exports to US tech in retaliation to Trump's tariffs - CNN Brasil
@@ -221,3 +181,79 @@
 - 12/17 04:35 [financialjuice] US Treasury Secretary Bessent: Market is voting against the Democratic agenda
 - 12/17 04:36 [financialjuice] US Treasury's Bessent: Not worried about near-term tax hikes from Democrats due to Trump's veto
 - 12/17 04:37 [financialjuice] US Treasury Secretary Bessent suggests stocks also have dropped over Fed concerns
+- 12/17 04:41 [financialjuice] US Treasury Secretary Bessent: Could have a slowdown in AI build-out
+- 12/17 04:41 [financialjuice] US Treasury Secretary Bessent on AI slowdown: Thought it could even be healthy.
+- 12/17 04:42 [financialjuice] US Treasury's Bessent: Not worried about debt, financial stability problems stemming from AI.
+- 12/17 04:42 [financialjuice] US Pacific Command: Launches not an immediate threat to US or allies.
+- 12/17 04:43 [financialjuice] US Treasury Secretary Bessent on outages: As you patch, there can be a glitch.
+- 12/17 04:44 [financialjuice] US Treasury's Bessent: If something happens, American AI companies tell us.
+- 12/17 04:44 [financialjuice] Brent crude futures settle at $86.18/bbl, up $3.01, 3.62%
+- 12/17 04:44 [financialjuice] US Treasury's Bessent: AI cyberattacks are largely coming from Chinese models.
+- 12/17 04:45 [financialjuice] US Treasury Secretary Bessent: China has weaponized critical minerals
+- 12/17 04:46 [financialjuice] US Treasury Secretary Bessent: 97% of top chips being made in Taiwan is a vulnerability.
+- 12/17 04:46 [financialjuice] US Treasury Secretary Bessent: Got to reshore our pharmaceuticals, not rely on China.
+- 12/17 04:50 [financialjuice] US Treasury Secretary Bessent: Good for the US to sell China low-end chips.
+- 12/17 04:51 [financialjuice] US Treasury Secretary Bessent: Good for US companies to sell China low-end AI chips and reinvest in new generation chips.
+- 12/17 04:52 [financialjuice] US Treasury Secretary Bessent repeats criticism of AI firms for poor public relations.
+- 12/17 04:53 [financialjuice] US Treasury Secretary Bessent: The dollar will still be world's reserve currency in 25 years.
+- 12/17 05:00 [financialjuice] UKMTO: Received a time-late report of an incident near the port of Basra
+- 12/17 05:00 [financialjuice] UKMTO: Verified source reports a tanker was struck by an unknown projectile.
+- 12/17 05:02 [financialjuice] Google: Announcing Gemini Live 1 and Gemini Live Duplex 1. $GOOGL
+- 12/17 05:11 [financialjuice] US Treasury Secretary Bessent ends event in Miami.
+- 12/17 05:22 [financialjuice] US Air Force releases new plan for the Sentinel ICBM program, rollout may be delayed 5-years, and cost $185 billion.
+- 12/17 05:45 [financialjuice] Rep. Meeks Releases Transcribed Huang Testimony
+- 12/17 05:50 [financialjuice] ❗ MOC IMBALANCE S&P 500: -423.9 MLN NASDAQ 100: -56.1 MLN DOW 30: 149.5 MLN MAG 7: 336.9 MLN $MACRO
+- 12/17 05:53 [financialjuice] SpaceX is developing in-house AI chip with Broadcom. Plans to use TSMC to manufacture the chip - Sources. $SPCX $AVGO $TSM
+- 12/17 05:59 [financialjuice] EU weighs excluding Japan, South Korea auto parts from EV incentives - Nikkei.
+- 12/17 06:00 [financialjuice] Industrial Accelerator Act would require EVs to be assembled within the EU to qualify for public support - Nikkei.
+- 12/17 06:01 [financialjuice] Meta to roll out AI token budgets in January - The Information. $META
+- 12/17 06:06 [financialjuice] Trump: China's Xi and I discussed AI guardrails during Tuesday night dinner - Interview
+- 12/17 06:07 [financialjuice] Trump: Xi is 'inclined to do something' on AI guardrails, we'll make a decision to do them together or separately
+- 12/17 06:07 [financialjuice] Trump: Discussed North Korea with China's Xi
+- 12/17 06:07 [financialjuice] Trump: US willing to cooperate with China on the 'non-elite' chips
+- 12/17 06:17 [financialjuice] OpenAI's latest funding round remains unfilled - Fortune
+- 12/17 06:45 [financialjuice] ‼ BREAKING: NEW ZEALAND GDP QOQ ACTUAL 0.3% (FORECAST 0.5%, PREVIOUS 0.2%) $MACRO
+- 12/17 06:45 [financialjuice] NEW ZEALAND GDP YOY ACTUAL 1.7% (FORECAST 2.1%, PREVIOUS 2.6%) $MACRO
+- 12/17 06:45 [financialjuice] ❗ NEW ZEALAND EXPENDITURE GDP QOQ ACTUAL 0.6% (FORECAST -, PREVIOUS 0.4%) $MACRO
+- 12/17 06:47 [financialjuice] US money-market fund assets down $57.63b for week ended Dec. 15 - iMoneyNet
+- 12/17 06:48 [financialjuice] New Zealand GDP Q2 Report
+- 12/17 07:05 [financialjuice] Attack on power generation plant in Saudi Arabia's Jazan causes no casualties: Saudi state news agency citing energy ministry source
+- 12/17 07:06 [financialjuice] Attack triggers power outage for limited subscribers in area: Saudi state news agency citing energy ministry source
+- 12/17 07:07 [financialjuice] Service restored to most subscribers; efforts underway to gradually restore power to remaining, Saudi state news agency citing energy ministry source
+- 12/17 07:13 [financialjuice] IMF: Executive board finishes fourth review under extended credit facility and first review under resilience and sustainability facility
+- 12/17 07:13 [financialjuice] IMF: enables immediate release of about $76.9 mln, total disbursements reach about $231.8 mln under both agreements
+- 12/17 07:17 [financialjuice] IMF on Sierra Leone: enables immediate release of about $76.9 mln, bringing total disbursements under both arrangements to about $231.8 mln
+- 12/17 07:17 [financialjuice] IMF on Sierra Leone: executive board finishes fourth review under extended credit and first review under resilience and sustainability facility
+- 12/17 07:36 [financialjuice] Apollo, Goldman devise innovative structure to back $500 billion Nvidia chip project: the information
+- 12/17 07:50 [financialjuice] Colombia president: concluded negotiations for reciprocal trade pact with US
+- 12/17 07:51 [financialjuice] Colombia president: agreement includes zero reciprocal tariffs for flowers, apparel, palm oil, emeralds, and handicrafts among other products
+- 12/17 07:51 [financialjuice] Taiwan Semiconductor Manufacturing Company Limited: TSMC unveils plan to build and operate advanced semiconductor fab in Texas
+- 12/17 07:53 [financialjuice] Colombia president: exports worth nearly $2.1 billion to be exempt from 12.5% tariff
+- 12/17 07:54 [financialjuice] Colombia president: 81% of Colombian exports to US exempt from reciprocal tariffs, up from 69%
+- 12/17 07:56 [financialjuice] White House: US and Colombia substantially finish negotiation of reciprocal trade pact
+- 12/17 07:56 [financialjuice] White House: Colombia pledges to remove remaining tariffs and quotas on U.S. agricultural imports
+- 12/17 07:56 [financialjuice] White House: United States pledges preferential or most-favored nation treatment for select Colombian exports to US
+- 12/17 07:57 [financialjuice] White House: Colombia pledges to remove and prevent non-tariff barriers to US agricultural exports
+- 12/17 07:57 [financialjuice] White House: United States and Colombia to continue talks in coming weeks, aiming to finalize agreement
+- 12/17 07:57 [financialjuice] White House: Colombia committed to simplifying regulatory approvals for US pharma and medical device exports
+- 12/17 08:01 [financialjuice] US Senate approves prohibition on Chinese vehicles through at least 2042
+- 12/17 08:12 [financialjuice] EU's Costa: next EU leaders meeting to debate 7-year budget set for January 21
+- 12/17 08:50 [financialjuice] JAPANESE FOREIGN BOND INVESTMENT ACTUAL 611.5B (FORECAST -, PREVIOUS -789.6B) $MACRO
+- 12/17 08:50 [financialjuice] FOREIGN INVESTMENT JAPANESE STOCKS ACTUAL -547.1B (FORECAST -, PREVIOUS -260.8B) $MACRO
+- 12/17 08:51 [financialjuice] FOREIGN INVESTMENT JAPANESE BONDS ACTUAL 728.0B (FORECAST -, PREVIOUS 1,940.3B) $MACRO
+- 12/17 08:51 [financialjuice] JAPANESE FOREIGN STOCK INVESTMENT ACTUAL 793.9B (FORECAST -, PREVIOUS 682.6B ,REVISION 682.5B) $MACRO
+- 12/17 08:51 [financialjuice] Trump: approved two major U.S. tech firms, Amazon and Microsoft, to join White House accord
+- 12/17 09:12 [financialjuice] Saudi Arabia issues caution over possible threat in eastern province
+- 12/17 09:13 [financialjuice] China PBOC expected to set yuan central rate at 6.7241 per dollar: estimate
+- 12/17 09:21 [financialjuice] Saudi Arabia: danger has passed in eastern province
+- 12/17 09:30 [financialjuice] AUSTRALIAN FULL TIME EMPLOYMENT CHG. ACTUAL -41.8K (FORECAST -, PREVIOUS -2.9K) $MACRO
+- 12/17 09:30 [financialjuice] ‼ BREAKING: AUSTRALIAN EMPLOYMENT CHANGE ACTUAL 17.9K (FORECAST 20K, PREVIOUS -43.5K) $MACRO
+- 12/17 09:30 [financialjuice] AUSTRALIAN PARTICIPATION RATE ACTUAL 66.5% (FORECAST 66.7%, PREVIOUS 66.6%) $MACRO
+- 12/17 09:30 [financialjuice] ❗ AUSTRALIAN UNEMPLOYMENT RATE ACTUAL 4.8% (FORECAST 4.9%, PREVIOUS 4.9%) $MACRO
+- 12/17 09:30 [financialjuice] Australia November full-time employment drops 41.8k seasonally adjusted
+- 12/17 09:30 [financialjuice] Australia Nov unemployment rate rises 4.8%, seasonally adjusted (Poll: 4.9%)
+- 12/17 09:30 [financialjuice] Australia November jobs increase 17.9k seasonally adjusted vs poll 25k
+- 12/17 09:30 [financialjuice] Australia Nov participation rate rises 66.5%, s/adj (Poll: 66.7%)
+- 12/17 09:53 [financialjuice] Entergy: Louisiana PSC approves infrastructure investment; Meta to cover full power costs
+- 12/17 10:01 [financialjuice] Taiwan overnight interbank rate starts at 0.805% vs 0.805% at previous session open
+- 12/17 10:01 [financialjuice] Taiwan stocks climb over 2%
