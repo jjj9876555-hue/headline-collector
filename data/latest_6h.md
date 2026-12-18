@@ -7,62 +7,23 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近6時間
-生成: 2026-12-18 07:47 JST／対象: 12/18 01:47 〜 12/18 07:47 JST（時刻はすべて日本時間）
+生成: 2026-12-18 10:49 JST／対象: 12/18 04:49 〜 12/18 10:49 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 83 | 12/18 01:49 | 12/18 07:35 | 37分（02:24→03:01） |
+| financialjuice | 76 | 12/18 04:50 | 12/18 10:21 | ⚠ 46分（09:15→10:01） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 83 行（統合前 83 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 76 行（統合前 76 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/18 01:49 [financialjuice] UK's PM Burnham: The UK state is quite bloated at the national level.
-- 12/18 01:57 [financialjuice] Fitch Ratings: Rising AI use could pressure European banks' deposit costs
-- 12/18 01:58 [financialjuice] Israeli FM Lapid visited Abu Dhabi, met with Emirati FM - Axios.
-- 12/18 02:00 [financialjuice] US 30-yr fixed rate mortgage averages 7.15% in Dec 17 week vs 7.23% prior week - Freddie Mac.
-- 12/18 02:00 [financialjuice] UK's PM Burnham: Have developed good personal relations with Trump.
-- 12/18 02:04 [financialjuice] US Commerce Secretary Lutnick: You can't let Nvidia and AMD off the hook. They must know where their chips are. $NVDA $AMD
-- 12/18 02:04 [financialjuice] OpenAI, Google, and Meta queried over AI threat to privacy - Politico. $GOOGL $META
-- 12/18 02:05 [financialjuice] lawmakers write tech firms including Meta and SpaceXAI - Politico. $SPCX $META
-- 12/18 02:08 [financialjuice] US Commerce Secretary Lutnick: Jensen Huang was no fan of my actions. $NVDA
-- 12/18 02:09 [financialjuice] US Commerce Secretary Lutnick: Trump, Bessent, and Greer lead China export controls.
-- 12/18 02:10 [financialjuice] US Commerce Secretary Lutnick: US Treasury Secretary Bessent is in charge of export control policy, and he is an implementer.
-- 12/18 02:17 [financialjuice] US Senator Tim Scott: Will propose codifying the affiliates rule.
-- 12/18 02:18 [financialjuice] US AG Blanche: Not aware of any immediate Alice Huang charges.
-- 12/18 02:19 [financialjuice] US Commerce Secretary Lutnick hearing is over.
-- 12/18 02:22 [financialjuice] US State Department takes some systems offline following 'potential security incident' - Internal Memo.
-- 12/18 02:22 [financialjuice] Microsoft withheld Copilot figure after seat growth slowed sharply - The Information. $MSFT
-- 12/18 02:24 [financialjuice] Microsoft Withheld Copilot Figure After Seat Growth Slowed Sharply - The Information
-- 12/18 03:01 [financialjuice] Anthropic: Live translation available in beta on iPhone & Android for Pro, Max, Ultra plans $ANT
-- 12/18 03:08 [financialjuice] Iran claims vessel hit mine, caught fire in Eastern Hormuz - IRNA
-- 12/18 03:16 [financialjuice] Fitch Ratings: North American private credit conditions weaken modestly in Q3 2026
-- 12/18 03:29 [financialjuice] Mistral AI launches Mistral 5 Nano and Flash with Nvidia $NVDA
-- 12/18 03:41 [financialjuice] Nvidia offers details of business model shift announced December 10th $NVDA
-- 12/18 03:41 [financialjuice] Nvidia to retain ownership of overseas chips under new approach $NVDA
-- 12/18 03:44 [financialjuice] Nvidia proposes new revenue-sharing terms to cloud providers $NVDA
-- 12/18 03:45 [financialjuice] Nvidia is seeking commitments of multiple years from cloud computing companies to use its latest Vera Rubin 200 chips under new model $NVDA
-- 12/18 04:03 [financialjuice] Treasury debt buyback targets coupons maturing in 2031 - 2033; Treasury receives $4.893B of offers, accepts $897M; accepts 11 of 25 eligible issues
-- 12/18 04:31 [financialjuice] NYMEX WTI crude futures settle at $81.51 a barrel, up $3.17, 4.05%
-- 12/18 04:31 [financialjuice] NYMEX gasoline January futures settle at $2.4621 a gallon
-- 12/18 04:31 [financialjuice] NYMEX diesel January futures settle at $3.3443 a gallon
-- 12/18 04:32 [financialjuice] NYMEX Nat Gas January futures settle at $3.6070/MMBTU.
-- 12/18 04:32 [financialjuice] Meta plans enterprise version of its Muse assistant - The Information. $META
-- 12/18 04:32 [financialjuice] Meta plans enterprise version of Muse in 1H 2027 - The Information. $META
-- 12/18 04:33 [financialjuice] Meta plans to grow WhatsApp offerings - The Information. $META
-- 12/18 04:38 [financialjuice] Claude: Companies building products on Claude can now offer their eligible customers zero data retention
-- 12/18 04:39 [financialjuice] Claude: Launches enterprise frontier safeguards with zero data retention in beta.
-- 12/18 04:40 [financialjuice] WATCH LIVE: Trump Speaks
-- 12/18 04:42 [financialjuice] Brent crude futures settle at $89.66/bbl, up $3.48, 4.04%
-- 12/18 04:44 [financialjuice] Trump: Lutnick defended himself very well.
-- 12/18 04:49 [financialjuice] Trump on chips sent to China: We fight very hard for advanced chips to remain in our control. $NVDA
 - 12/18 04:50 [financialjuice] Trump on chips: We have to strengthen up laws.
 - 12/18 04:53 [financialjuice] Trump: Have a good relationship with China’s President Xi.
 - 12/18 04:55 [financialjuice] Trump: If China doesn't do AI guardrails, we don't want to.
@@ -107,3 +68,35 @@
 - 12/18 07:06 [financialjuice] Saudi civil defence: danger has passed in Najran province
 - 12/18 07:34 [financialjuice] Claude: certified queries and live sharing in Claude data now broadly accessible - website
 - 12/18 07:35 [financialjuice] Alkaidsemi Shanghai Technologies plans 18.9 million h-shares in global offering
+- 12/18 07:52 [financialjuice] IMF: executive board completes initial review of 36-month extended fund facility for Bolivia
+- 12/18 07:52 [financialjuice] IMF: first review under Bolivia’s 36-month extended fund facility triggers immediate US$214 million disbursement
+- 12/18 08:07 [financialjuice] Samsung Electronics: partners with Nvidia to introduce HDR10+ gaming and HDR10+ adaptive to GeForce Now, launching in H1 2027
+- 12/18 08:30 [financialjuice] ‼ BREAKING: JAPANESE CPI OVERALL NATIONWIDE ACTUAL 2.5% (FORECAST 2.5%, PREVIOUS 2.3%) $MACRO
+- 12/18 08:30 [financialjuice] ❗ JAPANESE CORE CPI NATIONWIDE YOY ACTUAL 2.6% (FORECAST 2.6%, PREVIOUS 2.2%) $MACRO
+- 12/18 08:30 [financialjuice] Japan Nov Nationwide overall CPI rises 2.5% yr/yr: govt
+- 12/18 08:30 [financialjuice] Japan Nov CPI excluding fresh food, energy rises 2.2% yr/yr: govt
+- 12/18 08:30 [financialjuice] Japan Nov nationwide core CPI rises 2.6% yr/yr: govt (Poll: 2.6%)
+- 12/18 08:30 [financialjuice] Japan Nov nationwide core-core CPI excluding fresh food, energy prices rises 2.2% yr/yr: govt
+- 12/18 08:31 [financialjuice] Japan core CPI climbs at fastest rate since November 2025
+- 12/18 08:31 [financialjuice] Find the best Prop Firm for your trading!
+- 12/18 08:56 [financialjuice] Japan economy minister Kiuchi: declines to comment on BoJ policy and economic impact
+- 12/18 08:56 [financialjuice] Japan economy minister kiuchi: hopes BoJ will keep cooperating and communicating closely with government, aim for stable and sustainable 2% inflation target
+- 12/18 08:59 [financialjuice] Japan economy minister Kiuchi: decided to have deputy attend today's BoJ meeting
+- 12/18 09:00 [financialjuice] NBNZ BUSINESS OUTLOOK ACTUAL 54.3 (FORECAST -, PREVIOUS 57.0) $MACRO
+- 12/18 09:00 [financialjuice] NBNZ OWN ACTIVITY ACTUAL 45.7 (FORECAST -, PREVIOUS 49.6) $MACRO
+- 12/18 09:00 [financialjuice] Japan Nov Nationwide core CPI rises 2.6% year/year, government source says
+- 12/18 09:00 [financialjuice] New Zealand business activity outlook slips to 45.7% in December from 49.6% in prior survey: ANZ
+- 12/18 09:00 [financialjuice] New Zealand business confidence at 54.3% in December vs 57% in previous survey: ANZ Bank survey
+- 12/18 09:01 [financialjuice] UK's Miliband to pursue diplomatic solution to Iran conflict, restore safe navigation through Strait of Hormuz
+- 12/18 09:01 [financialjuice] UK GfK major purchases index drops 2 points to -19
+- 12/18 09:01 [financialjuice] UK vehicle output dropped 16.1% YoY to 55,369 units in November: SMMT
+- 12/18 09:01 [financialjuice] UK government: Foreign Secretary Miliband to visit Berlin Friday for talks with European counterparts, ministers from Saudi Arabia, Pakistan, Egypt, Turkey
+- 12/18 09:01 [financialjuice] UK GfK consumer confidence index -22 in Dec vs -22 in Nov Poll -21
+- 12/18 09:12 [financialjuice] IMF completes sixth review under extended fund facility and third review under resilience and sustainability facility arrangement for Jordan
+- 12/18 09:12 [financialjuice] IMF: agreements with Jordan to provide about $130 million under fund and about $158 million under facility
+- 12/18 09:15 [financialjuice] China PBOC likely to set yuan midpoint at 6.7015 per dollar: estimate
+- 12/18 10:01 [financialjuice] Taiwan stocks climb over 2%
+- 12/18 10:01 [financialjuice] Taiwan overnight interbank rate starts at 0.930% (previous session open 0.805%)
+- 12/18 10:14 [financialjuice] China ministry of industry and information technology: 10 departments issue guide for national humanoid robot industry standard
+- 12/18 10:16 [financialjuice] China ministry of industry and information technology: systematic, scientific and coordinated framework of industrial standards for humanoid robots to be established by 2028
+- 12/18 10:21 [financialjuice] China central bank injects 246.5 billion yuan via overnight reverse repos at 1.25%: statement

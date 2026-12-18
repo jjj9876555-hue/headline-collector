@@ -7,105 +7,23 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近12時間
-生成: 2026-12-18 07:47 JST／対象: 12/17 19:47 〜 12/18 07:47 JST（時刻はすべて日本時間）
+生成: 2026-12-18 10:49 JST／対象: 12/17 22:49 〜 12/18 10:49 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 344 | 12/17 19:53 | 12/18 07:35 | 37分（02:24→03:01） |
+| financialjuice | 294 | 12/17 22:50 | 12/18 10:21 | ⚠ 46分（09:15→10:01） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 344 行（統合前 345 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 294 行（統合前 295 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/17 19:53 [financialjuice] New York A.G. Letitia James opens probe of NVIDIA - WAPO.
-- 12/17 20:07 [financialjuice] UKMTO: Has received a report of an incident within the Strait of Hormuz.
-- 12/17 20:21 [financialjuice] Wells Fargo cuts NVIDIA target price to $200 from $250.
-- 12/17 20:30 [financialjuice] Wells Fargo cuts ASML target price to $2200 from $2400.
-- 12/17 20:30 [financialjuice] US Senate Panel to Seek Public Testimony From Three Nvidia Directors Overseeing National Security, Export Controls, Nvidia General Counsel Tim Teter, Commerce's Jeffrey Kessler - Committee Aide
-- 12/17 20:53 [financialjuice] House of Lords to be abolished under Burnham’s 10-year plan - PA
-- 12/17 21:00 [financialjuice] ‼ BREAKING: BOE BANK RATE ACTUAL 4% (FORECAST 4.25%, PREVIOUS 4.00%) $MACRO
-- 12/17 21:00 [financialjuice] BOE MPC VOTE HIKE ACTUAL 4 (FORECAST 5, PREVIOUS 9) $MACRO
-- 12/17 21:00 [financialjuice] BOE MPC VOTE UNCHANGED ACTUAL 5 (FORECAST 4, PREVIOUS 0) $MACRO
-- 12/17 21:00 [financialjuice] BOE MPC VOTE CUT ACTUAL 0 (FORECAST 0, PREVIOUS 0) $MACRO
-- 12/17 21:01 [financialjuice] BoE MPC: Evidence since November did not justify back-to-back rate hike this month
-- 12/17 21:01 [financialjuice] BoE's Breeden: An increase as soon as February is possible
-- 12/17 21:01 [financialjuice] BoE's Greene: 4% CPI would still affect inflation expectations
-- 12/17 21:01 [financialjuice] BoE's Pill: Complicates shift to conditional approach in 2027
-- 12/17 21:01 [financialjuice] BoE's Breeden: I judge that slack remains in the jobs market
-- 12/17 21:02 [financialjuice] BoE's Bailey: February MPR is a good chance to consider the decision in more depth.
-- 12/17 21:02 [financialjuice] BoE's Ramsden: At least one more increase in Bank Rate probably needed, possibly as soon as February
-- 12/17 21:02 [financialjuice] BoE: Limited evidence of knock-on effects from energy shock; for some, lack of second-round effects gives scope to wait
-- 12/17 21:03 [financialjuice] BoE's Mann: Research on central bank credibility shows high risk of breaching threshold for de-anchoring of inflation
-- 12/17 21:03 [financialjuice] BoE's Mann: Small comfort in energy prices as conflict continues
-- 12/17 21:03 [financialjuice] BoE's Taylor: CPI overshoot overwhelmingly down to energy
-- 12/17 21:03 [financialjuice] BoE's Ramsden: Agents' pay survey is encouraging but preliminary
-- 12/17 21:03 [financialjuice] ❗ BoE's Taylor: No case for further hike given current evidence
-- 12/17 21:05 [financialjuice] ❗ Traders boost bets on BoE rate hike in February, price 21bps
-- 12/17 21:05 [financialjuice] UK's PM Burnham: To reset relationship with the EU, reject hard Brexit
-- 12/17 21:08 [financialjuice] BoE Rate Statement - Read Here
-- 12/17 21:10 [financialjuice] UK's PM Burnham's 10-year plan: 2027 spending review will require 'significant re-prioritisation of existing expenditure'; review will be very tight, with 'ruthless focus on driving efficiencies'
-- 12/17 21:10 [financialjuice] UK's PM Burnham: Government to prioritise investment in domestic AI chip industry at next spending review
-- 12/17 21:17 [financialjuice] Kazakhstan says hasn't sought OPEC+ capacity revision - IFX
-- 12/17 21:29 [financialjuice] UK's PM Burnham: AI infrastructure could count towards national security spending.
-- 12/17 21:33 [financialjuice] Fed's Hammack: Fed will need to raise rates ‘a few more times in 2027'.
-- 12/17 21:33 [financialjuice] Fed's Hammack: Bringing down inflation is the Fed's top priority.
-- 12/17 21:34 [financialjuice] Fed's Hammack: Every day inflation stays elevated, risks to pricing mindset rises.
-- 12/17 21:37 [financialjuice] Fed's Hammack: Inflation has been broad-based, persistently elevated.
-- 12/17 21:37 [financialjuice] Fed's Hammack: Unemployment rate has remained relatively stable.
-- 12/17 21:59 [financialjuice] UK's Chancellor Healey: Spending review to be presented to parliament Autumn 2027.
-- 12/17 22:00 [financialjuice] Secured Overnight Financing Rate 4.18% December 16 vs 4.20% December 15
-- 12/17 22:15 [financialjuice] ❗ ECB INTEREST RATE ACTUAL 2.9% (FORECAST 2.9%, PREVIOUS 2.65%) $MACRO
-- 12/17 22:15 [financialjuice] ‼ BREAKING: ECB DEPOSIT RATE ACTUAL 2.75% (FORECAST 2.75%, PREVIOUS 2.50%) $MACRO
-- 12/17 22:15 [financialjuice] ECB not pre-committing to a particular rate path.
-- 12/17 22:15 [financialjuice] ECB: Outlook remains highly uncertain, and today’s decision incorporates a comprehensive assessment of risks surrounding paths of inflation and growth.
-- 12/17 22:15 [financialjuice] ECB: Risks to growth outlook are still to downside, particularly in near term.
-- 12/17 22:15 [financialjuice] ECB: While risks to the inflation outlook are still to the upside, they have become more balanced.
-- 12/17 22:16 [financialjuice] ECB: ECB remains well positioned to navigate current elevated uncertainty.
-- 12/17 22:16 [financialjuice] ECB: In particular, ECB’S interest rate decisions will be based on its assessment of inflation outlook and risks surrounding it, in light of incoming economic and financial data, as well as dynamics of underlying inflation.
-- 12/17 22:16 [financialjuice] ECB stands ready to adjust all of its instruments within its mandate to ensure that inflation stabilises at its 2% target in the medium term and to preserve the smooth functioning of monetary policy transmission.
-- 12/17 22:16 [financialjuice] ECB says APP and PEPP portfolios are declining at a measured and predictable pace, as eurosystem no longer reinvests principal payments from maturing securities.
-- 12/17 22:17 [financialjuice] ECB: Today’s decision will help to contain the pass-through from higher energy prices to broader inflation by contributing to tighter financing conditions and keeping longer-term inflation expectations well anchored.
-- 12/17 22:17 [financialjuice] ECB's new growth forecast: 1.1% in 2026 (prior forecast 0.9%) and 1.4% in 2027, 2028 and 2029.
-- 12/17 22:17 [financialjuice] ECB sees 2026 inflation ex-food/energy at 2.4% vs 2.5%.
-- 12/17 22:17 [financialjuice] ECB's new core inflation forecast: 2.4% in 2026, 2.8% in 2027, 2.4% in 2028 and 2.3% in 2029.
-- 12/17 22:17 [financialjuice] ECB’s new growth forecast: 1.1% in 2026 and by 1.4% in 2027, 2028 and 2029 respectively.
-- 12/17 22:18 [financialjuice] ECB Rate Statement
-- 12/17 22:18 [financialjuice] ❗ Traders add to ECB rate bets, fully price another 25 BPS hike.
-- 12/17 22:18 [financialjuice] CANADIAN BUSINESS BAROMETER ACTUAL 61.39 (FORECAST -, PREVIOUS 57.33 ,REVISION 56.61) $MACRO
-- 12/17 22:22 [financialjuice] Databricks CEO Ghodsi: Company will go public, and it might happen next year - NYT DealBook
-- 12/17 22:24 [financialjuice] Morning Juice – US Session Prep (17th December)
-- 12/17 22:29 [financialjuice] China's AI giants push to shrink memory chip deals with Samsung, SK Hynix - The Information
-- 12/17 22:30 [financialjuice] US BUILDING PERMITS ACTUAL 1.191M (FORECAST 1.31M, PREVIOUS 1.297M) $MACRO
-- 12/17 22:30 [financialjuice] US BUILDING PERMITS CHANGE MOM ACTUAL -8.2% (FORECAST 1.7%, PREVIOUS -7.2%) $MACRO
-- 12/17 22:30 [financialjuice] Alibaba seeks to shrink memory chip deal with Samsung - The Information
-- 12/17 22:30 [financialjuice] US CONTINUED JOBLESS CLAIMS ACTUAL 1.683M (FORECAST 1.69M, PREVIOUS 1.661M) $MACRO
-- 12/17 22:30 [financialjuice] US EXPORT PRICES MOM ACTUAL -0.7% (FORECAST -0.8%, PREVIOUS 1.1%) $MACRO
-- 12/17 22:30 [financialjuice] CANADIAN PPI MOM ACTUAL -2.9% (FORECAST -0.1%, PREVIOUS 0.3%) $MACRO
-- 12/17 22:34 [financialjuice] Weekly Jobless Claims Report
-- 12/17 22:34 [financialjuice] Microsoft: Determined service functionality is fully restored $MSFT
-- 12/17 22:36 [financialjuice] Live - ECB Governing Council Press Conference - 17 December 2026 " title="YouTube video player"
-- 12/17 22:37 [financialjuice] Temporary truce between Russia and Ukraine will extend to the black sea, provided that Kyiv does not carry out strikes there - IFX cites Kremlin
-- 12/17 22:40 [financialjuice] Fed's Goolsbee: It feels like the job market is pretty stable - CNBC
-- 12/17 22:41 [financialjuice] US Philly Fed Business Index December Report
-- 12/17 22:41 [financialjuice] Fed's Goolsbee: Job market feels pretty stable, but stability doesn't mean the sector feels great given low hiring - CNBC
-- 12/17 22:42 [financialjuice] Fed's Goolsbee: Low hire, low fire started happening before AI investment surge
-- 12/17 22:43 [financialjuice] Fed's Goolsbee: Inflation situation is not great
-- 12/17 22:43 [financialjuice] Canadian PPI November 2026 Report
-- 12/17 22:44 [financialjuice] Fed's Goolsbee: Cost pressures from AI are spreading
-- 12/17 22:44 [financialjuice] Fed's Goolsbee: Rise in tech good prices shows impact of AI investment
-- 12/17 22:45 [financialjuice] Fed's Goolsbee: AI-related price pressure overheating must be watched
-- 12/17 22:46 [financialjuice] Fed's Goolsbee: Concerned inflation drivers are moving from supply shocks to demand overheating
-- 12/17 22:46 [financialjuice] Fed's Goolsbee: Demand-driven inflation tends to be more persistent
-- 12/17 22:46 [financialjuice] Fed's Goolsbee: Steepness of rate hike path will be driven by inflation factors
-- 12/17 22:48 [financialjuice] Fed's Goolsbee: Fed should not be committing to a rate path, should be focused on data
-- 12/17 22:48 [financialjuice] ECB's President Lagarde repeats ECB policy decision
 - 12/17 22:50 [financialjuice] Fed's Goolsbee: One of the 'most optimistic' on the Fed about the longer-run future of low rates
 - 12/17 22:52 [financialjuice] ECB's President Lagarde: Labour market solid, showing some softening
 - 12/17 22:52 [financialjuice] ECB's Lagarde: Demand for labour cooled further
@@ -368,3 +286,35 @@
 - 12/18 07:06 [financialjuice] Saudi civil defence: danger has passed in Najran province
 - 12/18 07:34 [financialjuice] Claude: certified queries and live sharing in Claude data now broadly accessible - website
 - 12/18 07:35 [financialjuice] Alkaidsemi Shanghai Technologies plans 18.9 million h-shares in global offering
+- 12/18 07:52 [financialjuice] IMF: executive board completes initial review of 36-month extended fund facility for Bolivia
+- 12/18 07:52 [financialjuice] IMF: first review under Bolivia’s 36-month extended fund facility triggers immediate US$214 million disbursement
+- 12/18 08:07 [financialjuice] Samsung Electronics: partners with Nvidia to introduce HDR10+ gaming and HDR10+ adaptive to GeForce Now, launching in H1 2027
+- 12/18 08:30 [financialjuice] ‼ BREAKING: JAPANESE CPI OVERALL NATIONWIDE ACTUAL 2.5% (FORECAST 2.5%, PREVIOUS 2.3%) $MACRO
+- 12/18 08:30 [financialjuice] ❗ JAPANESE CORE CPI NATIONWIDE YOY ACTUAL 2.6% (FORECAST 2.6%, PREVIOUS 2.2%) $MACRO
+- 12/18 08:30 [financialjuice] Japan Nov Nationwide overall CPI rises 2.5% yr/yr: govt
+- 12/18 08:30 [financialjuice] Japan Nov CPI excluding fresh food, energy rises 2.2% yr/yr: govt
+- 12/18 08:30 [financialjuice] Japan Nov nationwide core CPI rises 2.6% yr/yr: govt (Poll: 2.6%)
+- 12/18 08:30 [financialjuice] Japan Nov nationwide core-core CPI excluding fresh food, energy prices rises 2.2% yr/yr: govt
+- 12/18 08:31 [financialjuice] Japan core CPI climbs at fastest rate since November 2025
+- 12/18 08:31 [financialjuice] Find the best Prop Firm for your trading!
+- 12/18 08:56 [financialjuice] Japan economy minister Kiuchi: declines to comment on BoJ policy and economic impact
+- 12/18 08:56 [financialjuice] Japan economy minister kiuchi: hopes BoJ will keep cooperating and communicating closely with government, aim for stable and sustainable 2% inflation target
+- 12/18 08:59 [financialjuice] Japan economy minister Kiuchi: decided to have deputy attend today's BoJ meeting
+- 12/18 09:00 [financialjuice] NBNZ BUSINESS OUTLOOK ACTUAL 54.3 (FORECAST -, PREVIOUS 57.0) $MACRO
+- 12/18 09:00 [financialjuice] NBNZ OWN ACTIVITY ACTUAL 45.7 (FORECAST -, PREVIOUS 49.6) $MACRO
+- 12/18 09:00 [financialjuice] Japan Nov Nationwide core CPI rises 2.6% year/year, government source says
+- 12/18 09:00 [financialjuice] New Zealand business activity outlook slips to 45.7% in December from 49.6% in prior survey: ANZ
+- 12/18 09:00 [financialjuice] New Zealand business confidence at 54.3% in December vs 57% in previous survey: ANZ Bank survey
+- 12/18 09:01 [financialjuice] UK's Miliband to pursue diplomatic solution to Iran conflict, restore safe navigation through Strait of Hormuz
+- 12/18 09:01 [financialjuice] UK GfK major purchases index drops 2 points to -19
+- 12/18 09:01 [financialjuice] UK vehicle output dropped 16.1% YoY to 55,369 units in November: SMMT
+- 12/18 09:01 [financialjuice] UK government: Foreign Secretary Miliband to visit Berlin Friday for talks with European counterparts, ministers from Saudi Arabia, Pakistan, Egypt, Turkey
+- 12/18 09:01 [financialjuice] UK GfK consumer confidence index -22 in Dec vs -22 in Nov Poll -21
+- 12/18 09:12 [financialjuice] IMF completes sixth review under extended fund facility and third review under resilience and sustainability facility arrangement for Jordan
+- 12/18 09:12 [financialjuice] IMF: agreements with Jordan to provide about $130 million under fund and about $158 million under facility
+- 12/18 09:15 [financialjuice] China PBOC likely to set yuan midpoint at 6.7015 per dollar: estimate
+- 12/18 10:01 [financialjuice] Taiwan stocks climb over 2%
+- 12/18 10:01 [financialjuice] Taiwan overnight interbank rate starts at 0.930% (previous session open 0.805%)
+- 12/18 10:14 [financialjuice] China ministry of industry and information technology: 10 departments issue guide for national humanoid robot industry standard
+- 12/18 10:16 [financialjuice] China ministry of industry and information technology: systematic, scientific and coordinated framework of industrial standards for humanoid robots to be established by 2028
+- 12/18 10:21 [financialjuice] China central bank injects 246.5 billion yuan via overnight reverse repos at 1.25%: statement

@@ -7,58 +7,23 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近24時間
-生成: 2026-12-18 07:47 JST／対象: 12/17 07:47 〜 12/18 07:47 JST（時刻はすべて日本時間）
+生成: 2026-12-18 10:49 JST／対象: 12/17 10:49 〜 12/18 10:49 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 429 | 12/17 07:50 | 12/18 07:35 | ⚠ 72分（10:19→11:31） |
+| financialjuice | 426 | 12/17 11:31 | 12/18 10:21 | ⚠ 64分（11:36→12:40） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 429 行（統合前 430 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 426 行（統合前 427 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/17 07:50 [financialjuice] Colombia president: concluded negotiations for reciprocal trade pact with US
-- 12/17 07:51 [financialjuice] Colombia president: agreement includes zero reciprocal tariffs for flowers, apparel, palm oil, emeralds, and handicrafts among other products
-- 12/17 07:51 [financialjuice] Taiwan Semiconductor Manufacturing Company Limited: TSMC unveils plan to build and operate advanced semiconductor fab in Texas
-- 12/17 07:53 [financialjuice] Colombia president: exports worth nearly $2.1 billion to be exempt from 12.5% tariff
-- 12/17 07:54 [financialjuice] Colombia president: 81% of Colombian exports to US exempt from reciprocal tariffs, up from 69%
-- 12/17 07:56 [financialjuice] White House: US and Colombia substantially finish negotiation of reciprocal trade pact
-- 12/17 07:56 [financialjuice] White House: Colombia pledges to remove remaining tariffs and quotas on U.S. agricultural imports
-- 12/17 07:56 [financialjuice] White House: United States pledges preferential or most-favored nation treatment for select Colombian exports to US
-- 12/17 07:57 [financialjuice] White House: Colombia pledges to remove and prevent non-tariff barriers to US agricultural exports
-- 12/17 07:57 [financialjuice] White House: United States and Colombia to continue talks in coming weeks, aiming to finalize agreement
-- 12/17 07:57 [financialjuice] White House: Colombia committed to simplifying regulatory approvals for US pharma and medical device exports
-- 12/17 08:01 [financialjuice] US Senate approves prohibition on Chinese vehicles through at least 2042
-- 12/17 08:12 [financialjuice] EU's Costa: next EU leaders meeting to debate 7-year budget set for January 21
-- 12/17 08:50 [financialjuice] JAPANESE FOREIGN BOND INVESTMENT ACTUAL 611.5B (FORECAST -, PREVIOUS -789.6B) $MACRO
-- 12/17 08:50 [financialjuice] FOREIGN INVESTMENT JAPANESE STOCKS ACTUAL -547.1B (FORECAST -, PREVIOUS -260.8B) $MACRO
-- 12/17 08:51 [financialjuice] FOREIGN INVESTMENT JAPANESE BONDS ACTUAL 728.0B (FORECAST -, PREVIOUS 1,940.3B) $MACRO
-- 12/17 08:51 [financialjuice] JAPANESE FOREIGN STOCK INVESTMENT ACTUAL 793.9B (FORECAST -, PREVIOUS 682.6B ,REVISION 682.5B) $MACRO
-- 12/17 08:51 [financialjuice] Trump: approved two major U.S. tech firms, Amazon and Microsoft, to join White House accord
-- 12/17 09:12 [financialjuice] Saudi Arabia issues caution over possible threat in eastern province
-- 12/17 09:13 [financialjuice] China PBOC expected to set yuan central rate at 6.7241 per dollar: estimate
-- 12/17 09:21 [financialjuice] Saudi Arabia: danger has passed in eastern province
-- 12/17 09:30 [financialjuice] AUSTRALIAN FULL TIME EMPLOYMENT CHG. ACTUAL -41.8K (FORECAST -, PREVIOUS -2.9K) $MACRO
-- 12/17 09:30 [financialjuice] ‼ BREAKING: AUSTRALIAN EMPLOYMENT CHANGE ACTUAL 17.9K (FORECAST 20K, PREVIOUS -43.5K) $MACRO
-- 12/17 09:30 [financialjuice] AUSTRALIAN PARTICIPATION RATE ACTUAL 66.5% (FORECAST 66.7%, PREVIOUS 66.6%) $MACRO
-- 12/17 09:30 [financialjuice] ❗ AUSTRALIAN UNEMPLOYMENT RATE ACTUAL 4.8% (FORECAST 4.9%, PREVIOUS 4.9%) $MACRO
-- 12/17 09:30 [financialjuice] Australia November full-time employment drops 41.8k seasonally adjusted
-- 12/17 09:30 [financialjuice] Australia Nov unemployment rate rises 4.8%, seasonally adjusted (Poll: 4.9%)
-- 12/17 09:30 [financialjuice] Australia November jobs increase 17.9k seasonally adjusted vs poll 25k
-- 12/17 09:30 [financialjuice] Australia Nov participation rate rises 66.5%, s/adj (Poll: 66.7%)
-- 12/17 09:53 [financialjuice] Entergy: Louisiana PSC approves infrastructure investment; Meta to cover full power costs
-- 12/17 10:01 [financialjuice] Taiwan overnight interbank rate starts at 0.805% vs 0.805% at previous session open
-- 12/17 10:01 [financialjuice] Taiwan stocks climb over 2%
-- 12/17 10:12 [financialjuice] Microsoft's Brad Smith: Microsoft pleased to join White House accord on super intelligence
-- 12/17 10:12 [financialjuice] Microsoft's Brad Smith: committed to enforcing accord and collaborating with task force and members
-- 12/17 10:19 [financialjuice] China’s official yuan midpoint set stronger than expected for first time since March
 - 12/17 11:31 [financialjuice] Saudi-led coalition: destroyed two ballistic missiles launched by Yemen's Houthis towards kingdom's eastern region
 - 12/17 11:36 [financialjuice] Japan mulls new levy on electric and hybrid vehicles from 27,000 yen to 87,000 yen annually: Nikkei
 - 12/17 12:40 [financialjuice] Japan's next fiscal year budget calls for about 40 trillion yen in new government bond issuance: sources
@@ -453,3 +418,35 @@
 - 12/18 07:06 [financialjuice] Saudi civil defence: danger has passed in Najran province
 - 12/18 07:34 [financialjuice] Claude: certified queries and live sharing in Claude data now broadly accessible - website
 - 12/18 07:35 [financialjuice] Alkaidsemi Shanghai Technologies plans 18.9 million h-shares in global offering
+- 12/18 07:52 [financialjuice] IMF: executive board completes initial review of 36-month extended fund facility for Bolivia
+- 12/18 07:52 [financialjuice] IMF: first review under Bolivia’s 36-month extended fund facility triggers immediate US$214 million disbursement
+- 12/18 08:07 [financialjuice] Samsung Electronics: partners with Nvidia to introduce HDR10+ gaming and HDR10+ adaptive to GeForce Now, launching in H1 2027
+- 12/18 08:30 [financialjuice] ‼ BREAKING: JAPANESE CPI OVERALL NATIONWIDE ACTUAL 2.5% (FORECAST 2.5%, PREVIOUS 2.3%) $MACRO
+- 12/18 08:30 [financialjuice] ❗ JAPANESE CORE CPI NATIONWIDE YOY ACTUAL 2.6% (FORECAST 2.6%, PREVIOUS 2.2%) $MACRO
+- 12/18 08:30 [financialjuice] Japan Nov Nationwide overall CPI rises 2.5% yr/yr: govt
+- 12/18 08:30 [financialjuice] Japan Nov CPI excluding fresh food, energy rises 2.2% yr/yr: govt
+- 12/18 08:30 [financialjuice] Japan Nov nationwide core CPI rises 2.6% yr/yr: govt (Poll: 2.6%)
+- 12/18 08:30 [financialjuice] Japan Nov nationwide core-core CPI excluding fresh food, energy prices rises 2.2% yr/yr: govt
+- 12/18 08:31 [financialjuice] Japan core CPI climbs at fastest rate since November 2025
+- 12/18 08:31 [financialjuice] Find the best Prop Firm for your trading!
+- 12/18 08:56 [financialjuice] Japan economy minister Kiuchi: declines to comment on BoJ policy and economic impact
+- 12/18 08:56 [financialjuice] Japan economy minister kiuchi: hopes BoJ will keep cooperating and communicating closely with government, aim for stable and sustainable 2% inflation target
+- 12/18 08:59 [financialjuice] Japan economy minister Kiuchi: decided to have deputy attend today's BoJ meeting
+- 12/18 09:00 [financialjuice] NBNZ BUSINESS OUTLOOK ACTUAL 54.3 (FORECAST -, PREVIOUS 57.0) $MACRO
+- 12/18 09:00 [financialjuice] NBNZ OWN ACTIVITY ACTUAL 45.7 (FORECAST -, PREVIOUS 49.6) $MACRO
+- 12/18 09:00 [financialjuice] Japan Nov Nationwide core CPI rises 2.6% year/year, government source says
+- 12/18 09:00 [financialjuice] New Zealand business activity outlook slips to 45.7% in December from 49.6% in prior survey: ANZ
+- 12/18 09:00 [financialjuice] New Zealand business confidence at 54.3% in December vs 57% in previous survey: ANZ Bank survey
+- 12/18 09:01 [financialjuice] UK's Miliband to pursue diplomatic solution to Iran conflict, restore safe navigation through Strait of Hormuz
+- 12/18 09:01 [financialjuice] UK GfK major purchases index drops 2 points to -19
+- 12/18 09:01 [financialjuice] UK vehicle output dropped 16.1% YoY to 55,369 units in November: SMMT
+- 12/18 09:01 [financialjuice] UK government: Foreign Secretary Miliband to visit Berlin Friday for talks with European counterparts, ministers from Saudi Arabia, Pakistan, Egypt, Turkey
+- 12/18 09:01 [financialjuice] UK GfK consumer confidence index -22 in Dec vs -22 in Nov Poll -21
+- 12/18 09:12 [financialjuice] IMF completes sixth review under extended fund facility and third review under resilience and sustainability facility arrangement for Jordan
+- 12/18 09:12 [financialjuice] IMF: agreements with Jordan to provide about $130 million under fund and about $158 million under facility
+- 12/18 09:15 [financialjuice] China PBOC likely to set yuan midpoint at 6.7015 per dollar: estimate
+- 12/18 10:01 [financialjuice] Taiwan stocks climb over 2%
+- 12/18 10:01 [financialjuice] Taiwan overnight interbank rate starts at 0.930% (previous session open 0.805%)
+- 12/18 10:14 [financialjuice] China ministry of industry and information technology: 10 departments issue guide for national humanoid robot industry standard
+- 12/18 10:16 [financialjuice] China ministry of industry and information technology: systematic, scientific and coordinated framework of industrial standards for humanoid robots to be established by 2028
+- 12/18 10:21 [financialjuice] China central bank injects 246.5 billion yuan via overnight reverse repos at 1.25%: statement
