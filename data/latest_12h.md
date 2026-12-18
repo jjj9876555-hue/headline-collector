@@ -7,113 +7,23 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近12時間
-生成: 2026-12-18 16:22 JST／対象: 12/18 04:22 〜 12/18 16:22 JST（時刻はすべて日本時間）
+生成: 2026-12-18 23:07 JST／対象: 12/18 11:07 〜 12/18 23:07 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 162 | 12/18 04:31 | 12/18 16:19 | ⚠ 81分（12:39→14:01） |
+| financialjuice | 139 | 12/18 11:21 | 12/18 23:00 | ⚠ 81分（12:39→14:01） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 162 行（統合前 162 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 139 行（統合前 139 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/18 04:31 [financialjuice] NYMEX WTI crude futures settle at $81.51 a barrel, up $3.17, 4.05%
-- 12/18 04:31 [financialjuice] NYMEX gasoline January futures settle at $2.4621 a gallon
-- 12/18 04:31 [financialjuice] NYMEX diesel January futures settle at $3.3443 a gallon
-- 12/18 04:32 [financialjuice] NYMEX Nat Gas January futures settle at $3.6070/MMBTU.
-- 12/18 04:32 [financialjuice] Meta plans enterprise version of its Muse assistant - The Information. $META
-- 12/18 04:32 [financialjuice] Meta plans enterprise version of Muse in 1H 2027 - The Information. $META
-- 12/18 04:33 [financialjuice] Meta plans to grow WhatsApp offerings - The Information. $META
-- 12/18 04:38 [financialjuice] Claude: Companies building products on Claude can now offer their eligible customers zero data retention
-- 12/18 04:39 [financialjuice] Claude: Launches enterprise frontier safeguards with zero data retention in beta.
-- 12/18 04:40 [financialjuice] WATCH LIVE: Trump Speaks
-- 12/18 04:42 [financialjuice] Brent crude futures settle at $89.66/bbl, up $3.48, 4.04%
-- 12/18 04:44 [financialjuice] Trump: Lutnick defended himself very well.
-- 12/18 04:49 [financialjuice] Trump on chips sent to China: We fight very hard for advanced chips to remain in our control. $NVDA
-- 12/18 04:50 [financialjuice] Trump on chips: We have to strengthen up laws.
-- 12/18 04:53 [financialjuice] Trump: Have a good relationship with China’s President Xi.
-- 12/18 04:55 [financialjuice] Trump: If China doesn't do AI guardrails, we don't want to.
-- 12/18 04:55 [financialjuice] Trump on meeting with China's Xi: Guardrails would prevent violating rules and regulations.
-- 12/18 04:56 [financialjuice] Trump: Think we'll extend China trade pact; expecting to extend it beyond January 10th.
-- 12/18 04:57 [financialjuice] Trump on China: Pact will be extended if we make the right deal.
-- 12/18 05:01 [financialjuice] Israeli PM Eisenkot meets with CENTCOM Commander Cooper.
-- 12/18 05:02 [financialjuice] Musk: SpaceX shares to be distributed a few days before Christmas. $SPCX
-- 12/18 05:02 [financialjuice] US Energy Secretary Wright: President Trump would 'love to see' more US, Venezuelan and Western Hemisphere oil going to China.
-- 12/18 05:02 [financialjuice] US Energy Secretary Wright: There have not been any meaningful sales of Venezuela oil to China this year.
-- 12/18 05:03 [financialjuice] House China Panel Chair Moolenaar writes to data-labelling companies on China sales.
-- 12/18 05:04 [financialjuice] Moolenaar writes to Scale AI, Surge AI, Mercor and AfterQuery
-- 12/18 05:06 [financialjuice] Trump: Would veto democrats higher tax proposal.
-- 12/18 05:11 [financialjuice] US money-market fund assets fall to $8.07 trillion at ICI.
-- 12/18 05:22 [financialjuice] Friday FX Options Expiries
-- 12/18 05:49 [financialjuice] US Senators probe 'favored' SpaceX treatment in broadband program. $SPCX
-- 12/18 05:51 [financialjuice] ❗ MOC IMBALANCE S&P 500: -458.4 MLN NASDAQ 100: -1102.2 MLN DOW 30: 378.0 MLN MAG 7: -265.8 MLN $MACRO
-- 12/18 06:02 [financialjuice] Micron Q1 2027 Earnings
-- 12/18 06:02 [financialjuice] Micron Q1 2027 Earnings Adjusted Revenue $63.61B, est. $62.16B Adjusted EPS $39.93, est. $38.38 Adjusted Operating Income $53.18B, est. $51.61B Adjusted Gross Margin 87%, est. 86.4% Cash Flow from Operations $48.25B, est. $40.99B Core Data …
-- 12/18 06:04 [financialjuice] Micron Q1 2027 Earnings $MU Adjusted Revenue $63.61B, est. $62.16B Adjusted EPS $39.93, est. $38.38 Adjusted Operating Income $53.18B, est. $51.61B Adjusted Gross Margin 87%, est. 86.4% Cash Flow from Operations $48.25B, est. $40.99B Core D…
-- 12/18 06:10 [financialjuice] Mercor CEO: We’re ending sales to China this month
-- 12/18 06:12 [financialjuice] Micron: Continuing to monitor export control licensing, data center regulations & financing, consumer market weakness, which impacted demand outlook $MU
-- 12/18 06:12 [financialjuice] Micron: Industry data center demand projection for DRAM has strengthened above prior estimates for both calendar 2027 and 2028 $MU
-- 12/18 06:15 [financialjuice] Micron still sees tight supply-demand conditions in 2027, 2028 $MU
-- 12/18 06:16 [financialjuice] $NKE Nike Q2 2027 Earnings EPS $0.37, saw $0.53 y/y Inventory $7.5B, est. $7.43B Gross margin 40.8%, saw 40.6% y/y
-- 12/18 06:18 [financialjuice] $NKE Nike Q2 2027 Earnings Revenue $11.02B, est. $11.11B EPS $0.37 vs. $0.53 Y/Y Total Nike Brand Revenue $10.82B, est. $10.85B Gross Margin 40.8% vs. 40.6% Y/Y Inventory $7.5B, est. $7.43B Reaffirms FY2027 Guidance
-- 12/18 06:20 [financialjuice] Micron: Remaining performance obligations, or RPO, total about $172 billion at the end of fiscal Q1 $MU
-- 12/18 06:20 [financialjuice] Micron: Demand in pc, consumer markets declining $MU
-- 12/18 06:45 [financialjuice] NEW ZEALAND EXPORTS ACTUAL 7.36B (FORECAST -, PREVIOUS 6.95B ,REVISION 6.87B) $MACRO
-- 12/18 06:45 [financialjuice] NEW ZEALAND IMPORTS ACTUAL 8.70B (FORECAST -, PREVIOUS 9.72B ,REVISION 9.71B) $MACRO
-- 12/18 06:45 [financialjuice] NEW ZEALAND TRADE BALANCE ACTUAL -1,341.0M (FORECAST -, PREVIOUS -2,772.0M) $MACRO
-- 12/18 06:46 [financialjuice] FTC and DOJ seek to clear uncertainty about reporting requirements for 'significant technology and talent transfers'.
-- 12/18 06:47 [financialjuice] New Zealand Trade Balance November Report
-- 12/18 06:51 [financialjuice] Micron has made advanced payments to ASML for litho tools $MU
-- 12/18 07:01 [financialjuice] Fitch revises outlook on New American Funding LLC’s US RMBS servicer to stable: affirms ratings
-- 12/18 07:02 [financialjuice] Lfl reports unauthorized access to IT environment on Nov. 27
-- 12/18 07:03 [financialjuice] LFL: disabled in-store and distribution center systems
-- 12/18 07:03 [financialjuice] Saudi Arabia warns of possible threat in Najran province
-- 12/18 07:03 [financialjuice] LFL: core financial systems remained unaffected
-- 12/18 07:03 [financialjuice] Saudi civil defense issues warning of possible threat in Najran region
-- 12/18 07:05 [financialjuice] Arca: Frontier's members Stripe, Shopify, Workday, Anthropic and others to buy about 170,771 tonnes of permanent CO2 removal from Carbon for $84 million
-- 12/18 07:06 [financialjuice] Saudi civil defence: danger has passed in Najran province
-- 12/18 07:34 [financialjuice] Claude: certified queries and live sharing in Claude data now broadly accessible - website
-- 12/18 07:35 [financialjuice] Alkaidsemi Shanghai Technologies plans 18.9 million h-shares in global offering
-- 12/18 07:52 [financialjuice] IMF: executive board completes initial review of 36-month extended fund facility for Bolivia
-- 12/18 07:52 [financialjuice] IMF: first review under Bolivia’s 36-month extended fund facility triggers immediate US$214 million disbursement
-- 12/18 08:07 [financialjuice] Samsung Electronics: partners with Nvidia to introduce HDR10+ gaming and HDR10+ adaptive to GeForce Now, launching in H1 2027
-- 12/18 08:30 [financialjuice] ‼ BREAKING: JAPANESE CPI OVERALL NATIONWIDE ACTUAL 2.5% (FORECAST 2.5%, PREVIOUS 2.3%) $MACRO
-- 12/18 08:30 [financialjuice] ❗ JAPANESE CORE CPI NATIONWIDE YOY ACTUAL 2.6% (FORECAST 2.6%, PREVIOUS 2.2%) $MACRO
-- 12/18 08:30 [financialjuice] Japan Nov Nationwide overall CPI rises 2.5% yr/yr: govt
-- 12/18 08:30 [financialjuice] Japan Nov CPI excluding fresh food, energy rises 2.2% yr/yr: govt
-- 12/18 08:30 [financialjuice] Japan Nov nationwide core CPI rises 2.6% yr/yr: govt (Poll: 2.6%)
-- 12/18 08:30 [financialjuice] Japan Nov nationwide core-core CPI excluding fresh food, energy prices rises 2.2% yr/yr: govt
-- 12/18 08:31 [financialjuice] Japan core CPI climbs at fastest rate since November 2025
-- 12/18 08:31 [financialjuice] Find the best Prop Firm for your trading!
-- 12/18 08:56 [financialjuice] Japan economy minister Kiuchi: declines to comment on BoJ policy and economic impact
-- 12/18 08:56 [financialjuice] Japan economy minister kiuchi: hopes BoJ will keep cooperating and communicating closely with government, aim for stable and sustainable 2% inflation target
-- 12/18 08:59 [financialjuice] Japan economy minister Kiuchi: decided to have deputy attend today's BoJ meeting
-- 12/18 09:00 [financialjuice] NBNZ BUSINESS OUTLOOK ACTUAL 54.3 (FORECAST -, PREVIOUS 57.0) $MACRO
-- 12/18 09:00 [financialjuice] NBNZ OWN ACTIVITY ACTUAL 45.7 (FORECAST -, PREVIOUS 49.6) $MACRO
-- 12/18 09:00 [financialjuice] Japan Nov Nationwide core CPI rises 2.6% year/year, government source says
-- 12/18 09:00 [financialjuice] New Zealand business activity outlook slips to 45.7% in December from 49.6% in prior survey: ANZ
-- 12/18 09:00 [financialjuice] New Zealand business confidence at 54.3% in December vs 57% in previous survey: ANZ Bank survey
-- 12/18 09:01 [financialjuice] UK's Miliband to pursue diplomatic solution to Iran conflict, restore safe navigation through Strait of Hormuz
-- 12/18 09:01 [financialjuice] UK GfK major purchases index drops 2 points to -19
-- 12/18 09:01 [financialjuice] UK vehicle output dropped 16.1% YoY to 55,369 units in November: SMMT
-- 12/18 09:01 [financialjuice] UK government: Foreign Secretary Miliband to visit Berlin Friday for talks with European counterparts, ministers from Saudi Arabia, Pakistan, Egypt, Turkey
-- 12/18 09:01 [financialjuice] UK GfK consumer confidence index -22 in Dec vs -22 in Nov Poll -21
-- 12/18 09:12 [financialjuice] IMF completes sixth review under extended fund facility and third review under resilience and sustainability facility arrangement for Jordan
-- 12/18 09:12 [financialjuice] IMF: agreements with Jordan to provide about $130 million under fund and about $158 million under facility
-- 12/18 09:15 [financialjuice] China PBOC likely to set yuan midpoint at 6.7015 per dollar: estimate
-- 12/18 10:01 [financialjuice] Taiwan stocks climb over 2%
-- 12/18 10:01 [financialjuice] Taiwan overnight interbank rate starts at 0.930% (previous session open 0.805%)
-- 12/18 10:14 [financialjuice] China ministry of industry and information technology: 10 departments issue guide for national humanoid robot industry standard
-- 12/18 10:16 [financialjuice] China ministry of industry and information technology: systematic, scientific and coordinated framework of industrial standards for humanoid robots to be established by 2028
-- 12/18 10:21 [financialjuice] China central bank injects 246.5 billion yuan via overnight reverse repos at 1.25%: statement
-- 12/18 11:05 [financialjuice] South Korea government approves $7.6 billion transfer to US for Texas power plant investment: industry ministry
 - 12/18 11:21 [financialjuice] Dollar/yen extends losses, last down 0.25% at 161.110
 - 12/18 11:53 [financialjuice] BoJ lifts short-term interest rate target to 1.50% from 1.25%, highest since 1995
 - 12/18 11:53 [financialjuice] BoJ lifts short-term interest rate target, first time delivering three hikes in a year since 1989
@@ -186,3 +96,70 @@
 - 12/18 16:15 [financialjuice] ECB's Moulin: Rate hikes unlikely to stifle french economic growth.
 - 12/18 16:16 [financialjuice] ECB's Moulin: Rate of 2.75% remains 'very moderate' compared with expected 2027 inflation.
 - 12/18 16:19 [financialjuice] BoJ's Governor Ueda: No comment on FX moves right after our policy change.
+- 12/18 16:23 [financialjuice] BoJ's Governor Ueda: Underlying inflation has broadly reached 2%, but that does not mean the 2% target has been achieved in a sustainable and stable manner.
+- 12/18 16:37 [financialjuice] ECB's Rehn: Too much uncertainty to comment on hikes next year.
+- 12/18 16:38 [financialjuice] ECB's Rehn: We'll know in early 2027 if second-round effects are emerging.
+- 12/18 16:45 [financialjuice] FRENCH PPI MOM ACTUAL 2.6% (FORECAST -, PREVIOUS 1.3%) $MACRO
+- 12/18 16:45 [financialjuice] FRENCH PPI YOY ACTUAL 7.8% (FORECAST -, PREVIOUS 8.2%) $MACRO
+- 12/18 17:01 [financialjuice] Currency Strength Chart: Strongest: AUD, JPY, CHF, CAD, NZD, USD, GBP, EUR - Weakest
+- 12/18 17:05 [financialjuice] MUFG to raise yen deposit rate to 0.6% from 0.5% from February 1.
+- 12/18 18:00 [financialjuice] EUROZONE CURRENT ACCOUNT ACTUAL 2.594B (FORECAST -, PREVIOUS 12.500B) $MACRO
+- 12/18 18:01 [financialjuice] ITALIAN INDUSTRIAL SALES MOM ACTUAL 0.5% (FORECAST -, PREVIOUS 3.0%) $MACRO
+- 12/18 18:01 [financialjuice] ECB sees wage growth at 2.7% in 3q 2027, 2.5% in 4q 2027
+- 12/18 18:04 [financialjuice] EUROZONE CURRENT ACCOUNT NSA ACTUAL 8.50B (FORECAST -, PREVIOUS 27.50B) $MACRO
+- 12/18 18:10 [financialjuice] UBS global research expects BoE to hike rates by 25 bps in February 2027 vs prior forecast of rates on hold.
+- 12/18 18:59 [financialjuice] ECB Rehn: Thursday's hike was a measured, precautionary move.
+- 12/18 19:00 [financialjuice] EUROZONE CONSTRUCTION OUTPUT MOM ACTUAL -0.4% (FORECAST -, PREVIOUS 0.10%) $MACRO
+- 12/18 19:00 [financialjuice] Bundesbank: German economic growth seen resilient, at 1.1% next year and 1.0% in 2028
+- 12/18 19:01 [financialjuice] Bundesbank sees Germany growing 0.4% in Q4 2026, 0.3% in Q1 2027; growth driven by Govt spending, rising exports and a recovery in private domestic demand
+- 12/18 19:01 [financialjuice] Bundesbank lifts German inflation forecasts, sees inflation picking up to 3.2% in 2027 from 2.7% in 2026
+- 12/18 19:01 [financialjuice] ECB's Kazimir: ECB's measured approach is working, policy is doing its job
+- 12/18 19:30 [financialjuice] RUSSIAN INTEREST RATE DECISION ACTUAL 14.00% (FORECAST 14%, PREVIOUS 14.00%) $MACRO
+- 12/18 19:30 [financialjuice] ECB's Kazaks: Second-round wage effects remain a risk.
+- 12/18 19:30 [financialjuice] ECB's Kazaks: Weaker euro adds to medium-term inflation story.
+- 12/18 19:44 [financialjuice] Fitch on global steel demand in 2027: Declining steel consumption in China is likely to be offset by growth in other key markets.
+- 12/18 19:47 [financialjuice] Alibaba annualized revenue from AI products tops $4.5b - Information
+- 12/18 19:55 [financialjuice] Morgan Stanley cuts Micron target price to $1000.00 from $1080.00
+- 12/18 20:00 [financialjuice] UK CBI ORDERS ACTUAL -15 (FORECAST -13, PREVIOUS -12) $MACRO
+- 12/18 20:01 [financialjuice] US Justice Department sought to question commerce official following his intervention in NVIDIA chip smuggling probe.
+- 12/18 20:15 [financialjuice] ECB’s Makhlouf: Stable energy prices could weaken case for tightening.
+- 12/18 20:15 [financialjuice] ECB's Makhlouf: Would back hike if inflation expectations rise.
+- 12/18 20:16 [financialjuice] Citigroup cuts Microsoft target price to $650 from $680.
+- 12/18 20:18 [financialjuice] ECB’s Makhlouf: Risks around medium-term outlook are two-sided.
+- 12/18 20:29 [financialjuice] ECB's Zigman: Energy prices must fall faster to avoid 2027 hike.
+- 12/18 21:00 [financialjuice] ECB's Wunsch: More confident than before in ECB forecasts, with more consideration of real wages.
+- 12/18 21:01 [financialjuice] ECB's Wunsch: 2.3% is close to 2%, referring to ECB forecasts.
+- 12/18 21:01 [financialjuice] ECB’s Wunsch: More tightening may be needed to hit 2% goal.
+- 12/18 21:42 [financialjuice] BofA Global Research raises Micron price objective to $1,100 from $950.
+- 12/18 22:00 [financialjuice] Secured Overnight Financing Rate 4.17% December 17 vs 4.18% December 16.
+- 12/18 22:12 [financialjuice] Morning Juice - US Session Prep (18th December)
+- 12/18 22:15 [financialjuice] WH Sr. Adviser Hassett: There's an argument for the Fed holding, cutting or hiking
+- 12/18 22:17 [financialjuice] White House NEC Director Hassett: Lots of good news on forward-looking inflation
+- 12/18 22:18 [financialjuice] White House NEC Director Hassett: Trailing 6-month top-line CPI was only 1.9%
+- 12/18 22:18 [financialjuice] US Senator McCormick: Hearing shows China chip export controls failed
+- 12/18 22:20 [financialjuice] WH Sr. Adviser Hassett: Jobs market suggesting we're close to full employment
+- 12/18 22:20 [financialjuice] WH Sr. Adviser Hassett: Natural for growth to slow some when employment is at max
+- 12/18 22:23 [financialjuice] WH Sr. Adviser Hassett: China 2025 rare-earths threat risked us 20% GDP drop
+- 12/18 22:25 [financialjuice] Nvidia asks neoclouds to report export control violations - CNBC $NVDA
+- 12/18 22:29 [financialjuice] Oppenheimer cut Morgan Stanley Ratings to underperform from perform $MS
+- 12/18 22:30 [financialjuice] CANADIAN CORE RETAIL SALES MOM ACTUAL -0.4% (FORECAST -1.1%, PREVIOUS 1.0%) $MACRO
+- 12/18 22:30 [financialjuice] ❗ CANADIAN RETAIL SALES MOM ACTUAL -1% (FORECAST -1.5%, PREVIOUS 0.8%) $MACRO
+- 12/18 22:30 [financialjuice] US CURRENT ACCOUNT ACTUAL -361.4B (FORECAST -339B, PREVIOUS -246.0B) $MACRO
+- 12/18 22:33 [financialjuice] Openheimer raises Wells Fargo to outperform from perform $WFC
+- 12/18 22:35 [financialjuice] Canadian Retail Sales October Report
+- 12/18 22:35 [financialjuice] Fed's Williams: We are seeing more demand factors hitting inflation; seeing a persistent demand shock - CNBC
+- 12/18 22:37 [financialjuice] Fed's Williams: The 'new thing' for inflation is demand factors
+- 12/18 22:37 [financialjuice] Fed's Williams: Current outlook does imply higher rates
+- 12/18 22:38 [financialjuice] Iraqi PM Zaidi: No longer any place for armed factions, all fighters to come under popular mobilisation forces, the PMF to obey the commander-in-chief - PM's office
+- 12/18 22:38 [financialjuice] Fed's Williams: Monetary policy needs to be more restrictive to balance activity - CNBC
+- 12/18 22:39 [financialjuice] Fed's Williams: There is a great deal of uncertainty around AI investment outlook
+- 12/18 22:39 [financialjuice] Fed's Williams: AI to raise productivity and the neutral rate
+- 12/18 22:40 [financialjuice] Fed's Williams: Expect much of the near-term AI investment to continue
+- 12/18 22:40 [financialjuice] Fed's Williams: Not surprising to see volatility around AI investment
+- 12/18 22:40 [financialjuice] Fed's Williams: Still expecting strong AI investment in 2027
+- 12/18 22:41 [financialjuice] Fed's Williams: Expect the US to grow by about 2.5% next year
+- 12/18 22:41 [financialjuice] Fed's Williams: Doesn't have further comment about retirement date
+- 12/18 22:43 [financialjuice] Fed's Williams: Uncertainty around AI is creating market volatility
+- 12/18 22:43 [financialjuice] Fed's Williams: Do not think markets are signaling recession fears
+- 12/18 22:53 [financialjuice] Nike: UBS cuts target price to $32 from $33.
+- 12/18 23:00 [financialjuice] Effective Fed Funds Rate 4.14% December 17 vs 4.14% December 16
