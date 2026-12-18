@@ -7,60 +7,23 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近12時間
-生成: 2026-12-19 03:51 JST／対象: 12/18 15:51 〜 12/19 03:51 JST（時刻はすべて日本時間）
+生成: 2026-12-19 07:30 JST／対象: 12/18 19:30 〜 12/19 07:30 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 128 | 12/18 15:53 | 12/19 03:43 | ⚠ 55分（17:05→18:00） |
+| financialjuice | 97 | 12/18 19:30 | 12/19 04:50 | ⚠ 48分（03:43→04:31） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 128 行（統合前 129 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 97 行（統合前 98 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/18 15:53 [financialjuice] BoJ's Governor Ueda: Our surveys have shown that increasing number of small, medium-sized firms are feeling the impact of rising borrowing costs.
-- 12/18 15:55 [financialjuice] BoJ's Governor Ueda: Will revise estimated range for neutral rates once we have a little more data.
-- 12/18 16:00 [financialjuice] GERMAN GFK CONSUMER SENTIMENT ACTUAL -31.2 (FORECAST -29.8, PREVIOUS -30.2) $MACRO
-- 12/18 16:00 [financialjuice] UK CORE RETAIL SALES YOY ACTUAL 2.9% (FORECAST 2.6%, PREVIOUS 2.5%) $MACRO
-- 12/18 16:00 [financialjuice] ❗ UK RETAIL SALES YOY ACTUAL 2.7% (FORECAST 2.4%, PREVIOUS 2.3%) $MACRO
-- 12/18 16:00 [financialjuice] ❗ UK CORE RETAIL SALES MOM ACTUAL 0.1% (FORECAST -0.5%, PREVIOUS 0.9%) $MACRO
-- 12/18 16:00 [financialjuice] ‼ BREAKING: UK RETAIL SALES MOM ACTUAL 0.3% (FORECAST -0.3%, PREVIOUS 0.7%) $MACRO
-- 12/18 16:00 [financialjuice] GERMAN PPI YOY ACTUAL 8.5% (FORECAST 8.1%, PREVIOUS 8.1%) $MACRO
-- 12/18 16:00 [financialjuice] GERMAN PPI MOM ACTUAL 0.4% (FORECAST -0.1%, PREVIOUS 1.4%) $MACRO
-- 12/18 16:00 [financialjuice] SWEDISH UNEMPLOYMENT RATE SA ACTUAL 8.6% (FORECAST 8.5%, PREVIOUS 8.2%) $MACRO
-- 12/18 16:01 [financialjuice] SWEDISH UNEMPLOYMENT RATE ACTUAL 7.9% (FORECAST -, PREVIOUS 7.7%) $MACRO
-- 12/18 16:01 [financialjuice] NORWEGIAN UNEMPLOYMENT RATE NSA ACTUAL 2% (FORECAST -, PREVIOUS 2.0%) $MACRO
-- 12/18 16:02 [financialjuice] Bank of France raises 2027 inflation forecast to 2.9% from 1.9% previously; sees 2026 inflation at 2.5%
-- 12/18 16:02 [financialjuice] Bank of France cuts 2026 GDP growth forecast to 0.2% from 0.4%, cuts 2027 view to 0.5% from 0.9%
-- 12/18 16:03 [financialjuice] ECB's Moulin: Policy rate still at a "very moderate" level
-- 12/18 16:07 [financialjuice] BoJ Governor Ueda: Inflation will accelerate toward next spring
-- 12/18 16:15 [financialjuice] ECB's Moulin: Rate hikes unlikely to stifle french economic growth.
-- 12/18 16:16 [financialjuice] ECB's Moulin: Rate of 2.75% remains 'very moderate' compared with expected 2027 inflation.
-- 12/18 16:19 [financialjuice] BoJ's Governor Ueda: No comment on FX moves right after our policy change.
-- 12/18 16:23 [financialjuice] BoJ's Governor Ueda: Underlying inflation has broadly reached 2%, but that does not mean the 2% target has been achieved in a sustainable and stable manner.
-- 12/18 16:37 [financialjuice] ECB's Rehn: Too much uncertainty to comment on hikes next year.
-- 12/18 16:38 [financialjuice] ECB's Rehn: We'll know in early 2027 if second-round effects are emerging.
-- 12/18 16:45 [financialjuice] FRENCH PPI MOM ACTUAL 2.6% (FORECAST -, PREVIOUS 1.3%) $MACRO
-- 12/18 16:45 [financialjuice] FRENCH PPI YOY ACTUAL 7.8% (FORECAST -, PREVIOUS 8.2%) $MACRO
-- 12/18 17:01 [financialjuice] Currency Strength Chart: Strongest: AUD, JPY, CHF, CAD, NZD, USD, GBP, EUR - Weakest
-- 12/18 17:05 [financialjuice] MUFG to raise yen deposit rate to 0.6% from 0.5% from February 1.
-- 12/18 18:00 [financialjuice] EUROZONE CURRENT ACCOUNT ACTUAL 2.594B (FORECAST -, PREVIOUS 12.500B) $MACRO
-- 12/18 18:01 [financialjuice] ITALIAN INDUSTRIAL SALES MOM ACTUAL 0.5% (FORECAST -, PREVIOUS 3.0%) $MACRO
-- 12/18 18:01 [financialjuice] ECB sees wage growth at 2.7% in 3q 2027, 2.5% in 4q 2027
-- 12/18 18:04 [financialjuice] EUROZONE CURRENT ACCOUNT NSA ACTUAL 8.50B (FORECAST -, PREVIOUS 27.50B) $MACRO
-- 12/18 18:10 [financialjuice] UBS global research expects BoE to hike rates by 25 bps in February 2027 vs prior forecast of rates on hold.
-- 12/18 18:59 [financialjuice] ECB Rehn: Thursday's hike was a measured, precautionary move.
-- 12/18 19:00 [financialjuice] EUROZONE CONSTRUCTION OUTPUT MOM ACTUAL -0.4% (FORECAST -, PREVIOUS 0.10%) $MACRO
-- 12/18 19:00 [financialjuice] Bundesbank: German economic growth seen resilient, at 1.1% next year and 1.0% in 2028
-- 12/18 19:01 [financialjuice] Bundesbank sees Germany growing 0.4% in Q4 2026, 0.3% in Q1 2027; growth driven by Govt spending, rising exports and a recovery in private domestic demand
-- 12/18 19:01 [financialjuice] Bundesbank lifts German inflation forecasts, sees inflation picking up to 3.2% in 2027 from 2.7% in 2026
-- 12/18 19:01 [financialjuice] ECB's Kazimir: ECB's measured approach is working, policy is doing its job
 - 12/18 19:30 [financialjuice] RUSSIAN INTEREST RATE DECISION ACTUAL 14.00% (FORECAST 14%, PREVIOUS 14.00%) $MACRO
 - 12/18 19:30 [financialjuice] ECB's Kazaks: Second-round wage effects remain a risk.
 - 12/18 19:30 [financialjuice] ECB's Kazaks: Weaker euro adds to medium-term inflation story.
@@ -152,3 +115,9 @@
 - 12/19 03:03 [financialjuice] Hyperscale data's alliance cloud services receives city approval to complete its Dowagiac, Michigan, AI data center
 - 12/19 03:39 [financialjuice] Ooredoo has paused talks to acquire a group of data centers in Indonesia after new US curbs on advanced AI chips - The Information
 - 12/19 03:43 [financialjuice] Saudi-led coalition: Yemen's Houthis attacked electricity distribution station in Jazan
+- 12/19 04:31 [financialjuice] NYMEX WTI crude January futures settle at $81.25 a barrel, down 26 cents, 0.32%
+- 12/19 04:31 [financialjuice] NYMEX diesel January futures settle at $3.3316 a gallon
+- 12/19 04:31 [financialjuice] NYMEX gasoline January futures settle at $2.4526 a gallon
+- 12/19 04:32 [financialjuice] NYMEX Nat Gas January futures settle at $3.5710/mmbtu
+- 12/19 04:43 [financialjuice] Brent crude futures settle at $90.02/bbl, up 36 cents, 0.4%
+- 12/19 04:50 [financialjuice] South Korea's President Lee: BoK rate policy independence to be guaranteed; independence not basis for relocation exception
