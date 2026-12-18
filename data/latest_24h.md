@@ -7,53 +7,23 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近24時間
-生成: 2026-12-18 10:49 JST／対象: 12/17 10:49 〜 12/18 10:49 JST（時刻はすべて日本時間）
+生成: 2026-12-18 16:22 JST／対象: 12/17 16:22 〜 12/18 16:22 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 426 | 12/17 11:31 | 12/18 10:21 | ⚠ 64分（11:36→12:40） |
+| financialjuice | 469 | 12/17 16:45 | 12/18 16:19 | ⚠ 81分（12:39→14:01） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 426 行（統合前 427 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 469 行（統合前 470 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/17 11:31 [financialjuice] Saudi-led coalition: destroyed two ballistic missiles launched by Yemen's Houthis towards kingdom's eastern region
-- 12/17 11:36 [financialjuice] Japan mulls new levy on electric and hybrid vehicles from 27,000 yen to 87,000 yen annually: Nikkei
-- 12/17 12:40 [financialjuice] Japan's next fiscal year budget calls for about 40 trillion yen in new government bond issuance: sources
-- 12/17 12:41 [financialjuice] Japan tax revenue for next fiscal year at record above 90 trillion yen: says
-- 12/17 13:21 [financialjuice] Drone strike triggers fire at industrial site in Russia's Ryazan region: governor
-- 12/17 13:43 [financialjuice] US House press gallery: clerk reads veto message from President Trump on H.R.185 - Epstein files transparency act II
-- 12/17 14:01 [financialjuice] Trump: returning without my approval H.R. 185, the Epstein Files transparency act II
-- 12/17 14:02 [financialjuice] Trump: H.R. 185 billion wouldn't lead to more public transparency
-- 12/17 14:03 [financialjuice] Taiwan shares gain over 4%
-- 12/17 14:03 [financialjuice] Trump: H.R. 185 billion would force DOJ to reveal highly sensitive details about Epstein’s alleged victims without consent
-- 12/17 14:03 [financialjuice] Trump: Legislation would undo DOJ’s meticulous efforts over past two years to safeguard victim identities
-- 12/17 14:03 [financialjuice] Trump: legislation wouldn’t adequately safeguard personal or identifying data of innocent witnesses
-- 12/17 14:04 [financialjuice] Trump: I will not approve laws penalizing witnesses who helped law enforcement
-- 12/17 14:04 [financialjuice] Trump: H.R. 185 is plainly unconstitutional
-- 12/17 14:05 [financialjuice] Russian Defence Ministry: strike vessel carrying military cargo in Black Sea - RIA
-- 12/17 14:25 [financialjuice] UKMTO: report received of an event in Strait of Hormuz on December 16
-- 12/17 14:26 [financialjuice] UKMTO: the master reported tanker hit by unknown projectile while transiting outbound through the strait
-- 12/17 14:26 [financialjuice] UKMTO: all crew safe and accounted for
-- 12/17 14:30 [financialjuice] DUTCH UNEMPLOYMENT RATE SA ACTUAL 4.2% (FORECAST -, PREVIOUS 4.0%) $MACRO
-- 12/17 14:32 [financialjuice] Dutch November unemployment rate at 4.2%: CBS
-- 12/17 15:01 [financialjuice] UK govt: PM's 10-year plan for Britain includes ending rip-off rail fares and free bus travel for 16- and 17-year-olds
-- 12/17 15:02 [financialjuice] UK government: millions to benefit from new 60p-a-mile train fare cap
-- 12/17 15:02 [financialjuice] UK govt: government will set new 60p-a-mile limit on long-distance anytime train fares
-- 12/17 15:02 [financialjuice] UK govt: cuts to rail fares and free bus travel for young people fully backed by £550 million in government savings
-- 12/17 15:59 [financialjuice] Goldman Sachs sees 35% chance of Australia recession in next 12 months.
-- 12/17 15:59 [financialjuice] Goldman Sachs sees 17% peak-to-trough drop in Australia house prices.
-- 12/17 16:02 [financialjuice] SWISS TRADE BALANCE ACTUAL 3M (FORECAST -, PREVIOUS 4,089M) $MACRO
-- 12/17 16:16 [financialjuice] China MofCom's Huang: China to launch subsidy probes on some EU firms.
-- 12/17 16:18 [financialjuice] China Foreign Ministry, on US Chinese car ban: Urges US to abide by market economy principles.
-- 12/17 16:18 [financialjuice] China's MofCom: China, US to implement further trade truce.
 - 12/17 16:45 [financialjuice] FRENCH BUSINESS CLIMATE OVERALL ACTUAL 95 (FORECAST 96, PREVIOUS 95) $MACRO
 - 12/17 16:45 [financialjuice] FRENCH BUSINESS CLIMATE MFG ACTUAL 105 (FORECAST 103.5, PREVIOUS 104) $MACRO
 - 12/17 17:00 [financialjuice] Swiss Government sees 2026 GDP (sport event adj) growth at 1.7% (previous forecast was 1.7%).
@@ -450,3 +420,76 @@
 - 12/18 10:14 [financialjuice] China ministry of industry and information technology: 10 departments issue guide for national humanoid robot industry standard
 - 12/18 10:16 [financialjuice] China ministry of industry and information technology: systematic, scientific and coordinated framework of industrial standards for humanoid robots to be established by 2028
 - 12/18 10:21 [financialjuice] China central bank injects 246.5 billion yuan via overnight reverse repos at 1.25%: statement
+- 12/18 11:05 [financialjuice] South Korea government approves $7.6 billion transfer to US for Texas power plant investment: industry ministry
+- 12/18 11:21 [financialjuice] Dollar/yen extends losses, last down 0.25% at 161.110
+- 12/18 11:53 [financialjuice] BoJ lifts short-term interest rate target to 1.50% from 1.25%, highest since 1995
+- 12/18 11:53 [financialjuice] BoJ lifts short-term interest rate target, first time delivering three hikes in a year since 1989
+- 12/18 11:53 [financialjuice] Dollar/yen last slips 0.32% to 161
+- 12/18 11:53 [financialjuice] BoJ lifts short-term interest rate target to 1.5%, highest since 1995
+- 12/18 11:53 [financialjuice] BOJ sets rate policy with 7-2 split vote
+- 12/18 11:53 [financialjuice] BoJ: financial conditions remain accommodative
+- 12/18 11:53 [financialjuice] boj: japan's economy improving moderately despite some vulnerabilities
+- 12/18 11:54 [financialjuice] BOJ: plans to continue hiking interest rates amid economic, price, financial changes
+- 12/18 11:54 [financialjuice] South Korea government approves $7.6 billion transfer to US for Texas power plant investment
+- 12/18 11:54 [financialjuice] BOJ board members Asada, Sato opposed decision on rates
+- 12/18 11:54 [financialjuice] BOJ: real interest rates stay low, mostly in short-term range
+- 12/18 11:54 [financialjuice] Boj: Japan's economy likely to keep moderate growth
+- 12/18 11:54 [financialjuice] BoJ: companies' funding demand rises, financial institutions maintain proactive lending stance
+- 12/18 11:54 [financialjuice] ‼ BREAKING: BOJ RATE DECISION ACTUAL 1.5% (FORECAST 1.5%, PREVIOUS 1.25%) $MACRO
+- 12/18 11:54 [financialjuice] BOJ: accommodative financial conditions likely to persist after policy rate shift
+- 12/18 11:54 [financialjuice] BOJ: will consider timing, pace of policy changes in assessing likelihood of baseline scenario and risks to outlook
+- 12/18 11:54 [financialjuice] oj: stabilising core inflation near 2% is crucial to avoid risk of inflation overshoot
+- 12/18 11:54 [financialjuice] BOJ: will conduct monetary policy as appropriate to sustainably and stably achieve price target
+- 12/18 11:54 [financialjuice] BOJ’s Asada considered: to further assess cumulative impact of past rate hikes on economic activity, prices emerging with time lag
+- 12/18 11:55 [financialjuice] BoJ: expect to continue hiking interest rates amid economic conditions
+- 12/18 11:55 [financialjuice] BOJ: risk of medium- to long-term inflation expectations rising and core CPI inflation exceeding 2% price stability target
+- 12/18 11:55 [financialjuice] BOJ's Asada considered desirable to maintain guidance for money market operations
+- 12/18 11:55 [financialjuice] BOJ: must stay alert to risks like Middle East conflict, AI progress, FX swings and effects on Japan's economy, prices
+- 12/18 11:55 [financialjuice] BOJ's Sato considered both upside and downside uncertainties in economic activity, prices increased recently
+- 12/18 11:55 [financialjuice] BOJ: companies' conduct increasingly favors boosting wages and prices, with multiple factors potentially pushing prices higher
+- 12/18 11:56 [financialjuice] BOJ: risk underlying inflation could exceed 2% from multiple price pressures
+- 12/18 11:56 [financialjuice] Boj’s Sato: Best to carefully examine cumulative effects of past adjustments on financial conditions, maintain current monetary policy
+- 12/18 11:56 [financialjuice] Dollar/yen holds steady after Bank of Japan decision, last at 161.30
+- 12/18 11:57 [financialjuice] oj: underlying inflation expected to hold at about 2% level
+- 12/18 11:59 [financialjuice] BOJ: yen depreciation likely to boost prices, mainly of durable goods
+- 12/18 12:02 [financialjuice] BOJ says inflation expectations have stayed near 2%
+- 12/18 12:02 [financialjuice] BoJ Rate Statement
+- 12/18 12:03 [financialjuice] BoJ: CPI rising to about 2.5% recently on import price increase and other factors
+- 12/18 12:05 [financialjuice] BoJ: underlying CPI inflation likely to stay near 2% as central bank tweaks monetary easing
+- 12/18 12:14 [financialjuice] US Southcom: joint task force western hemisphere carried out lethal strike on fast vessel along narco-trafficking routes in Caribbean
+- 12/18 12:14 [financialjuice] US Southcom: operation kills three narco-terrorists
+- 12/18 12:15 [financialjuice] US Southcom: confirmed intelligence reveals vessel's active role in drug trafficking
+- 12/18 12:39 [financialjuice] China finance ministry offers 3-year bonds at 1.0289% yield: traders
+- 12/18 14:01 [financialjuice] Jpmorgan's Dimon tells bank CEOs he targets July for post-quantum encryption readiness, sources say
+- 12/18 14:37 [financialjuice] Three killed, eight wounded in Ukrainian strike on Russia-held Luhansk: Russia-installed official
+- 12/18 14:45 [financialjuice] Dollar/yen extends losses, last down 0.43% at 160.820
+- 12/18 15:01 [financialjuice] Russian Defence Ministry: vessel with military cargo struck in Black Sea
+- 12/18 15:15 [financialjuice] Saudi Energy : HSBC lifts target price to SAR 15.9 from SAR 15.6
+- 12/18 15:34 [financialjuice] BoJ's Governor Ueda: Underlying inflation is consistent with price goal.
+- 12/18 15:34 [financialjuice] BoJ's Governor Ueda: We need to keep paying attention to impact of middle east situation, AI development, Forex moves on Japan's economy, prices.
+- 12/18 15:35 [financialjuice] BoJ's Governor Ueda: Japan's financial conditions have been accommodative.
+- 12/18 15:36 [financialjuice] BoJ's Governor Ueda: BoJ will consider adjustment timing, pace while looking at likelihood of achieving economic, price outlook baseline scenario as well as risks to those outlook.
+- 12/18 15:39 [financialjuice] BoJ's Governor Ueda: Need to be mindful of various upside price risks.
+- 12/18 15:40 [financialjuice] BoJ's Governor Ueda: No specific pace of rate hike in mind.
+- 12/18 15:41 [financialjuice] CitiGroup sets 12-month bitcoin target at $72,597.
+- 12/18 15:44 [financialjuice] BoJ's Governor Ueda: Will examine upside price risks toward January meeting.
+- 12/18 15:48 [financialjuice] BoJ's Governor Ueda: More difficult from now will be to anchor underlying inflation at 2%.
+- 12/18 15:53 [financialjuice] BoJ's Governor Ueda: Our surveys have shown that increasing number of small, medium-sized firms are feeling the impact of rising borrowing costs.
+- 12/18 15:55 [financialjuice] BoJ's Governor Ueda: Will revise estimated range for neutral rates once we have a little more data.
+- 12/18 16:00 [financialjuice] GERMAN GFK CONSUMER SENTIMENT ACTUAL -31.2 (FORECAST -29.8, PREVIOUS -30.2) $MACRO
+- 12/18 16:00 [financialjuice] UK CORE RETAIL SALES YOY ACTUAL 2.9% (FORECAST 2.6%, PREVIOUS 2.5%) $MACRO
+- 12/18 16:00 [financialjuice] ❗ UK RETAIL SALES YOY ACTUAL 2.7% (FORECAST 2.4%, PREVIOUS 2.3%) $MACRO
+- 12/18 16:00 [financialjuice] ❗ UK CORE RETAIL SALES MOM ACTUAL 0.1% (FORECAST -0.5%, PREVIOUS 0.9%) $MACRO
+- 12/18 16:00 [financialjuice] ‼ BREAKING: UK RETAIL SALES MOM ACTUAL 0.3% (FORECAST -0.3%, PREVIOUS 0.7%) $MACRO
+- 12/18 16:00 [financialjuice] GERMAN PPI YOY ACTUAL 8.5% (FORECAST 8.1%, PREVIOUS 8.1%) $MACRO
+- 12/18 16:00 [financialjuice] GERMAN PPI MOM ACTUAL 0.4% (FORECAST -0.1%, PREVIOUS 1.4%) $MACRO
+- 12/18 16:00 [financialjuice] SWEDISH UNEMPLOYMENT RATE SA ACTUAL 8.6% (FORECAST 8.5%, PREVIOUS 8.2%) $MACRO
+- 12/18 16:01 [financialjuice] SWEDISH UNEMPLOYMENT RATE ACTUAL 7.9% (FORECAST -, PREVIOUS 7.7%) $MACRO
+- 12/18 16:01 [financialjuice] NORWEGIAN UNEMPLOYMENT RATE NSA ACTUAL 2% (FORECAST -, PREVIOUS 2.0%) $MACRO
+- 12/18 16:02 [financialjuice] Bank of France raises 2027 inflation forecast to 2.9% from 1.9% previously; sees 2026 inflation at 2.5%
+- 12/18 16:02 [financialjuice] Bank of France cuts 2026 GDP growth forecast to 0.2% from 0.4%, cuts 2027 view to 0.5% from 0.9%
+- 12/18 16:03 [financialjuice] ECB's Moulin: Policy rate still at a "very moderate" level
+- 12/18 16:07 [financialjuice] BoJ Governor Ueda: Inflation will accelerate toward next spring
+- 12/18 16:15 [financialjuice] ECB's Moulin: Rate hikes unlikely to stifle french economic growth.
+- 12/18 16:16 [financialjuice] ECB's Moulin: Rate of 2.75% remains 'very moderate' compared with expected 2027 inflation.
+- 12/18 16:19 [financialjuice] BoJ's Governor Ueda: No comment on FX moves right after our policy change.

@@ -7,228 +7,23 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近12時間
-生成: 2026-12-18 10:49 JST／対象: 12/17 22:49 〜 12/18 10:49 JST（時刻はすべて日本時間）
+生成: 2026-12-18 16:22 JST／対象: 12/18 04:22 〜 12/18 16:22 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 294 | 12/17 22:50 | 12/18 10:21 | ⚠ 46分（09:15→10:01） |
+| financialjuice | 162 | 12/18 04:31 | 12/18 16:19 | ⚠ 81分（12:39→14:01） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 294 行（統合前 295 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 162 行（統合前 162 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/17 22:50 [financialjuice] Fed's Goolsbee: One of the 'most optimistic' on the Fed about the longer-run future of low rates
-- 12/17 22:52 [financialjuice] ECB's President Lagarde: Labour market solid, showing some softening
-- 12/17 22:52 [financialjuice] ECB's Lagarde: Demand for labour cooled further
-- 12/17 22:52 [financialjuice] ECB's President Lagarde: In the near term, the economy is set to grow modestly and unevenly
-- 12/17 22:53 [financialjuice] ECB's Lagarde: AI-related manufacturing, services expanding
-- 12/17 22:53 [financialjuice] ECB's Lagarde: Growth should benefit from lower energy prices in the medium term
-- 12/17 22:54 [financialjuice] ECB's Lagarde: Consumption, AI and public spending to drive growth
-- 12/17 22:54 [financialjuice] ECB's Lagarde: Exports should also pick up
-- 12/17 22:54 [financialjuice] ECB's Lagarde reiterates call for temporary, tailored energy support
-- 12/17 22:55 [financialjuice] ECB's Lagarde: ECB ready to move ahead with digital euro preparations
-- 12/17 22:57 [financialjuice] ECB's Lagarde: Energy shock impact limited, it's driving up production costs for intermediate goods
-- 12/17 22:57 [financialjuice] ECB's Lagarde: Wage pressures remained moderate in 3Q
-- 12/17 22:57 [financialjuice] ECB's Lagarde: Will closely monitor wage deals
-- 12/17 22:57 [financialjuice] ECB's Lagarde: Wage tracker suggests pay growth of 2.7% in '2026 and 2027
-- 12/17 22:58 [financialjuice] ECB's Lagarde: Most measures of longer-term inflation expectations stand at around 2%
-- 12/17 22:58 [financialjuice] ECB's Lagarde: Headline inflation to rise in coming months
-- 12/17 22:58 [financialjuice] ECB's Lagarde: Will remain somewhat above target in 2028
-- 12/17 22:58 [financialjuice] ECB's Lagarde: Outlook highly uncertain
-- 12/17 22:59 [financialjuice] ❗ Fitch affirms Japan at ‘a’; Outlook Stable
-- 12/17 23:00 [financialjuice] Effective fed funds rate 4.14% Dec. 16th vs 4.14% Dec. 15th
-- 12/17 23:01 [financialjuice] Fitch Ratings: Expect Japan's fiscal policy to turn more expansionary
-- 12/17 23:01 [financialjuice] ECB's President Lagarde: Conflict could keep energy prices higher for longer
-- 12/17 23:01 [financialjuice] ECB's President Lagarde: Gas prices could still increase if supplies are disrupted or winter is cold
-- 12/17 23:02 [financialjuice] Major banks lift 1927 Brent crude price forecast - WSJ survey
-- 12/17 23:03 [financialjuice] Supermicro Computer: Announces petascale all-flash storage server for all data centers
-- 12/17 23:04 [financialjuice] WATCH LIVE: US Commerce Secretary Lutnick Speaks
-- 12/17 23:04 [financialjuice] ECB's President Lagarde: Easing financial conditions offsetting prior tightening
-- 12/17 23:05 [financialjuice] Sen. Scott asks Lutnick when the State Department first warned of Megaspeed's China access to US chips; asks about delays in placing restrictions $NVDA
-- 12/17 23:05 [financialjuice] Micron and Wolfspeed announce $600 million strategic collaboration $MU
-- 12/17 23:06 [financialjuice] Wolfspeed: pact includes $200m equity investment $MU
-- 12/17 23:07 [financialjuice] ECB's President Lagarde: Strong sense in governing council of uncertainty
-- 12/17 23:07 [financialjuice] ECB's President Lagarde: We're really under a cloud of uncertainty
-- 12/17 23:07 [financialjuice] ECB's President Lagarde: Shouldn't commit to any particular path
-- 12/17 23:08 [financialjuice] Ecb's Lagarde: Should stick to a measured approach
-- 12/17 23:08 [financialjuice] ECB's Lagarde: Will come back to the MRR
-- 12/17 23:09 [financialjuice] ECB's Lagarde: Stocktaking of ops framework would be a good opportunity
-- 12/17 23:09 [financialjuice] Japan Finmin Katayama: Discussed global economy, Ukraine at G7 finance meeting
-- 12/17 23:09 [financialjuice] ECB's Lagarde: Financing conditions have eased in the most recent weeks
-- 12/17 23:11 [financialjuice] ECB's President Lagarde: We are seeing some indirect, second-round effects
-- 12/17 23:12 [financialjuice] ECB's President Lagarde: Seeing some indirect, second-round effects; still to crosscheck assumptions on second-round effects partly embedded in projections
-- 12/17 23:12 [financialjuice] Japan Finmin Katayama: No change to Japan, US commitments on forex
-- 12/17 23:13 [financialjuice] ECB's President Lagarde: will be receiving a lot of information in Q1 2027
-- 12/17 23:14 [financialjuice] Japan Finmin Katayama: Told the G7 meeting that forex has impact on global capital flows, trade
-- 12/17 23:14 [financialjuice] ECB's Lagarde: Not fixated on any particular FX rate
-- 12/17 23:14 [financialjuice] ECB's President Lagarde: Weakening Euro has an impact on inflation
-- 12/17 23:16 [financialjuice] ECB's Lagarde: Deepening dialogue with banks on cybersecurity
-- 12/17 23:21 [financialjuice] Micron to invest $25 billion in Marcy, New York, for first US HBM advanced packaging site, production from 2031; pilot line at Wolfspeed facility by 2028 $MU
-- 12/17 23:21 [financialjuice] Japan's Fin. Min. Katayama: Global economy resilient despite various risks
-- 12/17 23:22 [financialjuice] Micron: The Marcy site is expected to create about 18,000 jobs, including 3,000 Micron jobs $MU
-- 12/17 23:22 [financialjuice] Putin: Russia and Belarus to hold military drills in 2027 - IFX
-- 12/17 23:23 [financialjuice] ECB's President Lagarde: Burden of proof shouldn't depend on the neutral rate
-- 12/17 23:24 [financialjuice] ECB's President Lagarde: The neutral rate is elusive.
-- 12/17 23:24 [financialjuice] US Commerce Secretary Lutnick: Grew export enforcement staffing by 50%
-- 12/17 23:24 [financialjuice] US Commerce Secretary Lutnick: I expect Alice Huang to soon be indicted.
-- 12/17 23:24 [financialjuice] ECB's President Lagarde: Economic growth may well be close to potential
-- 12/17 23:25 [financialjuice] US Commerce Secretary Lutnick: Alice Huang indictment coming very very soon.
-- 12/17 23:25 [financialjuice] US Commerce Secretary Lutnick: I expect Kang Wei to be indicted.
-- 12/17 23:25 [financialjuice] US Senator Scott: Will ask Commerce's Kessler, Nvidia's Teter to come before committee $NVDA
-- 12/17 23:27 [financialjuice] ECB's President Lagarde: Cutoff date for projections was November 2027
-- 12/17 23:27 [financialjuice] US Commerce Secretary Lutnick: I got a text from Huang complaining about licenses. $NVDA
-- 12/17 23:27 [financialjuice] US Commerce Secretary Lutnick: Huang said lost $40b of sales due to licenses $NVDA
-- 12/17 23:29 [financialjuice] US Commerce Secretary Lutnick: We will make all communications with Nvidia and Huang available to the committee. $NVDA
-- 12/17 23:29 [financialjuice] US Commerce Secretary Lutnick: Nvidia only sold 130,000 controlled chips. $NVDA
-- 12/17 23:30 [financialjuice] US Commerce Secretary Lutnick: Nvidia did what it was supposed to do on Megaspeed $NVDA
-- 12/17 23:31 [financialjuice] ❗ MOO IMBALANCE S&P 500: -93.4 MLN NASDAQ 100: -24.9 MLN DOW 30: -28.8 MLN MAG 7: -21.3 MLN $MACRO
-- 12/17 23:31 [financialjuice] US Commerce Secretary Lutnick: We are doing a good job stopping smuggling to China.
-- 12/17 23:32 [financialjuice] ECB's Lagarde: Seeing a few more banks coming to the MRO and LTRO
-- 12/17 23:32 [financialjuice] US Commerce Secretary Lutnick: Nvidia did what it was supposed to do on Megaspeed; it was BIS that found Megaspeed and Alice Huang and interviewed her.
-- 12/17 23:32 [financialjuice] ECB's President Lagarde: We haven't debated opening liquidity operations to NBFIs
-- 12/17 23:32 [financialjuice] JPMorgan rolling out new AI platform to wealth advisors - CNBC. $JPM
-- 12/17 23:33 [financialjuice] US Commerce Secretary Lutnick denies that he stood in the way of Trump taking action against suspected diversions of Nvidia chips. $NVDA
-- 12/17 23:36 [financialjuice] US Commerce Secretary Lutnick: US Treasury Secretary Bessent was wrong about Megaspeed and Blacklist
-- 12/17 23:36 [financialjuice] US Commerce Secretary Lutnick: Bessent was wrong to say he refused to put Megaspeed on the export control blacklist.
-- 12/17 23:36 [financialjuice] ECB's President Lagarde ends press conference.
-- 12/17 23:37 [financialjuice] US Commerce Secretary Lutnick: State Department cable was spreading BIS statement
-- 12/17 23:38 [financialjuice] US Commerce Secretary Lutnick takes credit for warning on chip diversion
-- 12/17 23:39 [financialjuice] US Commerce Secretary Lutnick: Did not delay rule restricting China's ability to access US chips in foreign data centers.
-- 12/17 23:42 [financialjuice] US Commerce Secretary Lutnick: Smuggled chips are selling for more money now in China
-- 12/17 23:42 [financialjuice] US Commerce Secretary Lutnick: Smuggled chips worth more in China due to our rules
-- 12/17 23:42 [financialjuice] Standard Chartered expects the BoE to deliver a 25 bp rate hike in February 2027.
-- 12/17 23:42 [financialjuice] US Commerce Secretary Lutnick: Of course there are smugglers, we all know that
-- 12/17 23:43 [financialjuice] US Commerce Secretary Lutnick: Nvidia chips were smuggled into China by Megaspeed $NVDA
-- 12/17 23:43 [financialjuice] US Commerce Secretary Lutnick: Some, not all, of Megaspeed's chips were diverted to China.
-- 12/17 23:43 [financialjuice] US Commerce Secretary Lutnick: Believe billions in Nvidia advanced chips got smuggled into China $NVDA
-- 12/17 23:44 [financialjuice] US Commerce Secretary Lutnick: Unlikely chips went directly from Nvidia to Megaspeed
-- 12/17 23:44 [financialjuice] US Commerce Secretary Lutnick gives Dell as an example of mid-stream packager of chips. $DELL
-- 12/17 23:46 [financialjuice] US Commerce Secretary Lutnick: I learned commerce was investigating Megaspeed for chip smuggling from the New York Times.
-- 12/17 23:47 [financialjuice] US Commerce Secretary Lutnick: Didn't talk to Jensen after Alice was detained $NVDA
-- 12/17 23:47 [financialjuice] US Commerce Secretary Lutnick: Never been involved in BIS probe of any company
-- 12/17 23:48 [financialjuice] ECB forecasts assume a 2026 oil price of $96/barrel
-- 12/17 23:49 [financialjuice] US Commerce Secretary Lutnick, asked on Rubio briefing: I don't know about it.
-- 12/17 23:49 [financialjuice] ECB forecasts assume a 2027 oil price of $83/barrel
-- 12/17 23:49 [financialjuice] ECB forecasts assume EUR/USD exchange rate of $1.10 in 2027, 2028 and 2029.
-- 12/17 23:50 [financialjuice] ECB forecasts assume a 2028 oil price of $73.8/barrel
-- 12/17 23:50 [financialjuice] ECB's adverse scenario sees 2027 inflation at 3.7%
-- 12/17 23:50 [financialjuice] ECB forecasts assume a 2029 oil price of $71.2/barrel
-- 12/17 23:50 [financialjuice] ECB forecasts assume an exchange rate of $1.15 in 2026.
-- 12/17 23:50 [financialjuice] ECB's milder scenario sees 2027 inflation at 2.5%
-- 12/17 23:51 [financialjuice] ECB forecasts see inflation peaking at 3.9% in Q1 2027
-- 12/17 23:51 [financialjuice] US Commerce Secretary Lutnick: No money has gone from the US government to USA rare earth
-- 12/17 23:52 [financialjuice] ECB forecasts see inflation back at 2% in Q2 2029
-- 12/17 23:54 [financialjuice] US Commerce Secretary Lutnick: State Department sent note saying it wanted to blacklist Megaspeed.
-- 12/17 23:54 [financialjuice] US Commerce Secretary Lutnick: Vote on blacklist was pushed due to Xi visit
-- 12/17 23:56 [financialjuice] US Commerce Secretary Lutnick: Red flags were waving on Megaspeed in June 2025, that was when Megaspeed was put on the no-sale list
-- 12/18 00:00 [financialjuice] US PENDING HOME SALES CHANGE MOM ACTUAL -0.6% (FORECAST 0%, PREVIOUS -4.7%) $MACRO
-- 12/18 00:00 [financialjuice] US PENDING HOMES INDEX ACTUAL 62.7 (FORECAST -, PREVIOUS 63.0 ,REVISION 63.1) $MACRO
-- 12/18 00:00 [financialjuice] US Pending Home Sales November Report
-- 12/18 00:01 [financialjuice] BoE's Bailey: UK PM Burnham is right to say that cyber risks could cause disruption to the UK
-- 12/18 00:02 [financialjuice] BoE's Gov. Bailey: I can understand why people are nervous about cyber risks, BoE's working on defences
-- 12/18 00:05 [financialjuice] Semafor Reporter: There is, in fact, a massive difference between Nvidia’s private no-sell list and the BIS’s entity list, which carries the weight of law. $NVDA
-- 12/18 00:07 [financialjuice] Semafor Reporter: There is a difference between Nvidia’s private no-sell list and the BIS’s entity list, which carries the weight of law. $NVDA
-- 12/18 00:09 [financialjuice] US Commerce Secretary Lutnick: some NVIDIA chip licenses approved over objections $NVDA
-- 12/18 00:10 [financialjuice] US net international migration negative for the first time in 72 years
-- 12/18 00:13 [financialjuice] Charles Schwab: Took thinkorswim desktop offline after identifying activity warranting review in routine security monitoring; expects to begin restoring access as early as today $SCHW
-- 12/18 00:15 [financialjuice] Crude oil processing in Russia stays at post-Soviet lows in December, at half of nominal refining capacity - Two Industry Sources
-- 12/18 00:16 [financialjuice] US Commerce Secretary Lutnick: We wanted many companies blacklisted, the trade team waited
-- 12/18 00:19 [financialjuice] Fear & Greed Index: 31/100 - Fear - CNN
-- 12/18 00:19 [financialjuice] Crypto Fear & Greed Index: 8/100 - Extreme Fear
-- 12/18 00:24 [financialjuice] US Commerce Secretary Lutnick: Chinese compute is based on Biden-approved chips
-- 12/18 00:28 [financialjuice] Majority of ECB policymakers see scope for further rate hike if inflation develops as expected - ECB Sources
-- 12/18 00:28 [financialjuice] A hike in February is highly unlikely; the first opportunity for a move would be in March if data confirms trends - ECB Sources
-- 12/18 00:29 [financialjuice] US Commerce Secretary Lutnick: Nobody asked me not to put Megaspeed on Commerce Entity List.
-- 12/18 00:30 [financialjuice] EIA NATURAL GAS CHANGE BCF ACTUAL -55B (FORECAST -42B, PREVIOUS -23B) $MACRO
-- 12/18 00:30 [financialjuice] US Commerce Secretary Lutnick: Did not know Trump was trading Nvidia stock $NVDA
-- 12/18 00:30 [financialjuice] BoE Gov. Bailey: Services inflation strong, watching carefully.
-- 12/18 00:30 [financialjuice] BoE Gov. Bailey: Evidence did not justify a back-to-back hike.
-- 12/18 00:30 [financialjuice] BoE Gov. Bailey: can’t rule out that we’ll have to raise rates
-- 12/18 00:31 [financialjuice] BoE Gov. Bailey: Lower inflation peak due to energy prices
-- 12/18 00:31 [financialjuice] BoE Gov. Bailey: I haven't seen energy inflation passing through.
-- 12/18 00:34 [financialjuice] US Commerce Secretary Lutnick admits megaspeed entities kept getting Nvidia chips $NVDA
-- 12/18 00:34 [financialjuice] US Commerce Secretary Lutnick blames Bessent and Greer on Entity List, China.
-- 12/18 00:35 [financialjuice] Putin: Russia is open to dialogue and restoring ties
-- 12/18 00:38 [financialjuice] Senate Banking on Export Control probe: Will subpoena if necessary to conduct oversight
-- 12/18 00:39 [financialjuice] Senate Banking Committee: Teter and Kessler asked to publicly testify
-- 12/18 00:41 [financialjuice] US Commerce Secretary Lutnick: 127,000 H200 chips were sold, licensed. $NVDA
-- 12/18 00:41 [financialjuice] Fitch Ratings: Oil prices will fall in 2027, but the geopolitical risk premium will stay.
-- 12/18 00:43 [financialjuice] US Commerce Secretary Lutnick: We're able to check the location of licensed chips in China.
-- 12/18 00:44 [financialjuice] Fitch Ratings: Expect Middle Eastern liquefied natural gas exports to recover steadily over 2027.
-- 12/18 00:45 [financialjuice] Oil Prices Will Fall in 2027, but Geopolitical Risk Premium Will Stay - Fitch Ratings
-- 12/18 00:47 [financialjuice] Trump maintains complete confidence in Lutnick - US Official
-- 12/18 00:47 [financialjuice] Senate Banking Committee requests Nvidia board testimony before January 29th. $NVDA
-- 12/18 00:47 [financialjuice] US Commerce Secretary Lutnick: I do not know what entities are on Nvidia's no-sell list $NVDA
-- 12/18 00:48 [financialjuice] US Commerce Secretary Lutnick: Wouldn't know who is on Megaspeed's no-sell list
-- 12/18 00:49 [financialjuice] US Commerce Secretary Lutnick: Nobody asked him not to put Megaspeed on the Commerce entity list.
-- 12/18 00:49 [financialjuice] US Commerce Secretary Lutnick: There's a rule coming on foreign misuse of US-based data centers.
-- 12/18 00:49 [financialjuice] US ban on Chinese cars is on track for final passage in the House
-- 12/18 00:50 [financialjuice] US Commerce Secretary Lutnick: Working on a rule to include a tracker in chip software; seeking to have chips brick themselves when in China.
-- 12/18 00:51 [financialjuice] US Commerce Secretary Lutnick: I do believe Megaspeed is a smuggler.
-- 12/18 00:51 [financialjuice] Binance: to complete post-quantum system upgrades by January 31st, 2027
-- 12/18 00:52 [financialjuice] Binance: Target single-use addresses for eligible cold-wallet operations by the end of March 2027
-- 12/18 00:52 [financialjuice] US Commerce Secretary Lutnick: I don't not think Huang knew Megaspeed was smuggling.
-- 12/18 00:52 [financialjuice] US Commerce Secretary Lutnick: Don't think Jensen Huang should be indicted. $NVDA
-- 12/18 00:53 [financialjuice] US Commerce Secretary Lutnick: Don't know if Jensen Huang put national security at risk
-- 12/18 00:54 [financialjuice] US Commerce Secretary Lutnick denies sole responsibility for end-use review rules
-- 12/18 00:56 [financialjuice] House passes bill to ban Chinese cars from the US market.
-- 12/18 00:57 [financialjuice] FERC approves pipe for Oracle-OpenAI data center in New Mexico $ORCL
-- 12/18 00:57 [financialjuice] US Commerce Secretary Lutnick denies son sold Nvidia stock after smuggling briefing $NVDA
-- 12/18 00:58 [financialjuice] KANSAS CITY FED COMPOSITE INDEX ACTUAL 14 (FORECAST 14, PREVIOUS 18) $MACRO
-- 12/18 01:00 [financialjuice] KANSAS CITY FED MANUFACTURING ACTUAL 20 (FORECAST -, PREVIOUS 23) $MACRO
-- 12/18 01:01 [financialjuice] US Commerce Secretary Lutnick: Rule blocking us data centers from serving Chinese customers remotely should be published in the next couple of weeks
-- 12/18 01:05 [financialjuice] US Commerce Secretary Lutnick: I never stopped anybody from being on the trade blacklist
-- 12/18 01:14 [financialjuice] US Commerce Secretary Lutnick: Staff never talked to me about megaspeed, smuggling
-- 12/18 01:15 [financialjuice] US Energy Secretary Wright: Talks with China on oil are in early stages.
-- 12/18 01:15 [financialjuice] Fed bids for 4-week bills total $8.2 bln
-- 12/18 01:18 [financialjuice] US Commerce Secretary Lutnick blames US Treasury Secretary Bessent and USTR Greer for suspending affiliate rule
-- 12/18 01:19 [financialjuice] US Commerce Secretary Lutnick: Not sure 127,000 H200s ever made it into China $NVDA
-- 12/18 01:19 [financialjuice] US Commerce Secretary Lutnick: I think China blocked H200s at the border. $NVDA
-- 12/18 01:23 [financialjuice] US Commerce Secretary Lutnick: Didn't blacklist Megaspeed because of active probe
-- 12/18 01:24 [financialjuice] Grok Build: Introducing Grok build for Android
-- 12/18 01:29 [financialjuice] UKMTO: Received multiple reports from verified sources of an incident within the Fujairah anchorage in the UAE.
-- 12/18 01:29 [financialjuice] US Commerce Secretary Lutnick: Sure, Jensen Huang should be investigated $NVDA
-- 12/18 01:30 [financialjuice] US Commerce Secretary Lutnick: Don't know if Jensen Huang was aligned with Alice Huang on smuggling. $NVDA
-- 12/18 01:32 [financialjuice] US 4-WEEK BILL BID-TO-COVER ACTUAL 2.94 (FORECAST -, PREVIOUS 2.920) $MACRO
-- 12/18 01:32 [financialjuice] US 4-WEEK BILL HIGH YIELD ACTUAL 4.135% (FORECAST -, PREVIOUS 4.105%) $MACRO
-- 12/18 01:33 [financialjuice] Traders add to BoE rate bets; favor three 25bps hikes next year.
-- 12/18 01:33 [financialjuice] US 4-Week Bill Auction High Yield 4.135% Bid-to-cover 2.94 Sells $100 bln Awards 11.97% of bids at high
-- 12/18 01:39 [financialjuice] UK's PM Burnham Speaks - LISTEN LIVE
-- 12/18 01:39 [financialjuice] US Commerce Secretary Lutnick: Never asked staff to delay, narrow, or discontinue probe or enforcement action involving Megaspeed
-- 12/18 01:46 [financialjuice] US Commerce Secretary Lutnick: If China ever attacks Taiwan, we are in big trouble.
-- 12/18 01:49 [financialjuice] UK's PM Burnham: The UK state is quite bloated at the national level.
-- 12/18 01:57 [financialjuice] Fitch Ratings: Rising AI use could pressure European banks' deposit costs
-- 12/18 01:58 [financialjuice] Israeli FM Lapid visited Abu Dhabi, met with Emirati FM - Axios.
-- 12/18 02:00 [financialjuice] US 30-yr fixed rate mortgage averages 7.15% in Dec 17 week vs 7.23% prior week - Freddie Mac.
-- 12/18 02:00 [financialjuice] UK's PM Burnham: Have developed good personal relations with Trump.
-- 12/18 02:04 [financialjuice] US Commerce Secretary Lutnick: You can't let Nvidia and AMD off the hook. They must know where their chips are. $NVDA $AMD
-- 12/18 02:04 [financialjuice] OpenAI, Google, and Meta queried over AI threat to privacy - Politico. $GOOGL $META
-- 12/18 02:05 [financialjuice] lawmakers write tech firms including Meta and SpaceXAI - Politico. $SPCX $META
-- 12/18 02:08 [financialjuice] US Commerce Secretary Lutnick: Jensen Huang was no fan of my actions. $NVDA
-- 12/18 02:09 [financialjuice] US Commerce Secretary Lutnick: Trump, Bessent, and Greer lead China export controls.
-- 12/18 02:10 [financialjuice] US Commerce Secretary Lutnick: US Treasury Secretary Bessent is in charge of export control policy, and he is an implementer.
-- 12/18 02:17 [financialjuice] US Senator Tim Scott: Will propose codifying the affiliates rule.
-- 12/18 02:18 [financialjuice] US AG Blanche: Not aware of any immediate Alice Huang charges.
-- 12/18 02:19 [financialjuice] US Commerce Secretary Lutnick hearing is over.
-- 12/18 02:22 [financialjuice] US State Department takes some systems offline following 'potential security incident' - Internal Memo.
-- 12/18 02:22 [financialjuice] Microsoft withheld Copilot figure after seat growth slowed sharply - The Information. $MSFT
-- 12/18 02:24 [financialjuice] Microsoft Withheld Copilot Figure After Seat Growth Slowed Sharply - The Information
-- 12/18 03:01 [financialjuice] Anthropic: Live translation available in beta on iPhone & Android for Pro, Max, Ultra plans $ANT
-- 12/18 03:08 [financialjuice] Iran claims vessel hit mine, caught fire in Eastern Hormuz - IRNA
-- 12/18 03:16 [financialjuice] Fitch Ratings: North American private credit conditions weaken modestly in Q3 2026
-- 12/18 03:29 [financialjuice] Mistral AI launches Mistral 5 Nano and Flash with Nvidia $NVDA
-- 12/18 03:41 [financialjuice] Nvidia offers details of business model shift announced December 10th $NVDA
-- 12/18 03:41 [financialjuice] Nvidia to retain ownership of overseas chips under new approach $NVDA
-- 12/18 03:44 [financialjuice] Nvidia proposes new revenue-sharing terms to cloud providers $NVDA
-- 12/18 03:45 [financialjuice] Nvidia is seeking commitments of multiple years from cloud computing companies to use its latest Vera Rubin 200 chips under new model $NVDA
-- 12/18 04:03 [financialjuice] Treasury debt buyback targets coupons maturing in 2031 - 2033; Treasury receives $4.893B of offers, accepts $897M; accepts 11 of 25 eligible issues
 - 12/18 04:31 [financialjuice] NYMEX WTI crude futures settle at $81.51 a barrel, up $3.17, 4.05%
 - 12/18 04:31 [financialjuice] NYMEX gasoline January futures settle at $2.4621 a gallon
 - 12/18 04:31 [financialjuice] NYMEX diesel January futures settle at $3.3443 a gallon
@@ -318,3 +113,76 @@
 - 12/18 10:14 [financialjuice] China ministry of industry and information technology: 10 departments issue guide for national humanoid robot industry standard
 - 12/18 10:16 [financialjuice] China ministry of industry and information technology: systematic, scientific and coordinated framework of industrial standards for humanoid robots to be established by 2028
 - 12/18 10:21 [financialjuice] China central bank injects 246.5 billion yuan via overnight reverse repos at 1.25%: statement
+- 12/18 11:05 [financialjuice] South Korea government approves $7.6 billion transfer to US for Texas power plant investment: industry ministry
+- 12/18 11:21 [financialjuice] Dollar/yen extends losses, last down 0.25% at 161.110
+- 12/18 11:53 [financialjuice] BoJ lifts short-term interest rate target to 1.50% from 1.25%, highest since 1995
+- 12/18 11:53 [financialjuice] BoJ lifts short-term interest rate target, first time delivering three hikes in a year since 1989
+- 12/18 11:53 [financialjuice] Dollar/yen last slips 0.32% to 161
+- 12/18 11:53 [financialjuice] BoJ lifts short-term interest rate target to 1.5%, highest since 1995
+- 12/18 11:53 [financialjuice] BOJ sets rate policy with 7-2 split vote
+- 12/18 11:53 [financialjuice] BoJ: financial conditions remain accommodative
+- 12/18 11:53 [financialjuice] boj: japan's economy improving moderately despite some vulnerabilities
+- 12/18 11:54 [financialjuice] BOJ: plans to continue hiking interest rates amid economic, price, financial changes
+- 12/18 11:54 [financialjuice] South Korea government approves $7.6 billion transfer to US for Texas power plant investment
+- 12/18 11:54 [financialjuice] BOJ board members Asada, Sato opposed decision on rates
+- 12/18 11:54 [financialjuice] BOJ: real interest rates stay low, mostly in short-term range
+- 12/18 11:54 [financialjuice] Boj: Japan's economy likely to keep moderate growth
+- 12/18 11:54 [financialjuice] BoJ: companies' funding demand rises, financial institutions maintain proactive lending stance
+- 12/18 11:54 [financialjuice] ‼ BREAKING: BOJ RATE DECISION ACTUAL 1.5% (FORECAST 1.5%, PREVIOUS 1.25%) $MACRO
+- 12/18 11:54 [financialjuice] BOJ: accommodative financial conditions likely to persist after policy rate shift
+- 12/18 11:54 [financialjuice] BOJ: will consider timing, pace of policy changes in assessing likelihood of baseline scenario and risks to outlook
+- 12/18 11:54 [financialjuice] oj: stabilising core inflation near 2% is crucial to avoid risk of inflation overshoot
+- 12/18 11:54 [financialjuice] BOJ: will conduct monetary policy as appropriate to sustainably and stably achieve price target
+- 12/18 11:54 [financialjuice] BOJ’s Asada considered: to further assess cumulative impact of past rate hikes on economic activity, prices emerging with time lag
+- 12/18 11:55 [financialjuice] BoJ: expect to continue hiking interest rates amid economic conditions
+- 12/18 11:55 [financialjuice] BOJ: risk of medium- to long-term inflation expectations rising and core CPI inflation exceeding 2% price stability target
+- 12/18 11:55 [financialjuice] BOJ's Asada considered desirable to maintain guidance for money market operations
+- 12/18 11:55 [financialjuice] BOJ: must stay alert to risks like Middle East conflict, AI progress, FX swings and effects on Japan's economy, prices
+- 12/18 11:55 [financialjuice] BOJ's Sato considered both upside and downside uncertainties in economic activity, prices increased recently
+- 12/18 11:55 [financialjuice] BOJ: companies' conduct increasingly favors boosting wages and prices, with multiple factors potentially pushing prices higher
+- 12/18 11:56 [financialjuice] BOJ: risk underlying inflation could exceed 2% from multiple price pressures
+- 12/18 11:56 [financialjuice] Boj’s Sato: Best to carefully examine cumulative effects of past adjustments on financial conditions, maintain current monetary policy
+- 12/18 11:56 [financialjuice] Dollar/yen holds steady after Bank of Japan decision, last at 161.30
+- 12/18 11:57 [financialjuice] oj: underlying inflation expected to hold at about 2% level
+- 12/18 11:59 [financialjuice] BOJ: yen depreciation likely to boost prices, mainly of durable goods
+- 12/18 12:02 [financialjuice] BOJ says inflation expectations have stayed near 2%
+- 12/18 12:02 [financialjuice] BoJ Rate Statement
+- 12/18 12:03 [financialjuice] BoJ: CPI rising to about 2.5% recently on import price increase and other factors
+- 12/18 12:05 [financialjuice] BoJ: underlying CPI inflation likely to stay near 2% as central bank tweaks monetary easing
+- 12/18 12:14 [financialjuice] US Southcom: joint task force western hemisphere carried out lethal strike on fast vessel along narco-trafficking routes in Caribbean
+- 12/18 12:14 [financialjuice] US Southcom: operation kills three narco-terrorists
+- 12/18 12:15 [financialjuice] US Southcom: confirmed intelligence reveals vessel's active role in drug trafficking
+- 12/18 12:39 [financialjuice] China finance ministry offers 3-year bonds at 1.0289% yield: traders
+- 12/18 14:01 [financialjuice] Jpmorgan's Dimon tells bank CEOs he targets July for post-quantum encryption readiness, sources say
+- 12/18 14:37 [financialjuice] Three killed, eight wounded in Ukrainian strike on Russia-held Luhansk: Russia-installed official
+- 12/18 14:45 [financialjuice] Dollar/yen extends losses, last down 0.43% at 160.820
+- 12/18 15:01 [financialjuice] Russian Defence Ministry: vessel with military cargo struck in Black Sea
+- 12/18 15:15 [financialjuice] Saudi Energy : HSBC lifts target price to SAR 15.9 from SAR 15.6
+- 12/18 15:34 [financialjuice] BoJ's Governor Ueda: Underlying inflation is consistent with price goal.
+- 12/18 15:34 [financialjuice] BoJ's Governor Ueda: We need to keep paying attention to impact of middle east situation, AI development, Forex moves on Japan's economy, prices.
+- 12/18 15:35 [financialjuice] BoJ's Governor Ueda: Japan's financial conditions have been accommodative.
+- 12/18 15:36 [financialjuice] BoJ's Governor Ueda: BoJ will consider adjustment timing, pace while looking at likelihood of achieving economic, price outlook baseline scenario as well as risks to those outlook.
+- 12/18 15:39 [financialjuice] BoJ's Governor Ueda: Need to be mindful of various upside price risks.
+- 12/18 15:40 [financialjuice] BoJ's Governor Ueda: No specific pace of rate hike in mind.
+- 12/18 15:41 [financialjuice] CitiGroup sets 12-month bitcoin target at $72,597.
+- 12/18 15:44 [financialjuice] BoJ's Governor Ueda: Will examine upside price risks toward January meeting.
+- 12/18 15:48 [financialjuice] BoJ's Governor Ueda: More difficult from now will be to anchor underlying inflation at 2%.
+- 12/18 15:53 [financialjuice] BoJ's Governor Ueda: Our surveys have shown that increasing number of small, medium-sized firms are feeling the impact of rising borrowing costs.
+- 12/18 15:55 [financialjuice] BoJ's Governor Ueda: Will revise estimated range for neutral rates once we have a little more data.
+- 12/18 16:00 [financialjuice] GERMAN GFK CONSUMER SENTIMENT ACTUAL -31.2 (FORECAST -29.8, PREVIOUS -30.2) $MACRO
+- 12/18 16:00 [financialjuice] UK CORE RETAIL SALES YOY ACTUAL 2.9% (FORECAST 2.6%, PREVIOUS 2.5%) $MACRO
+- 12/18 16:00 [financialjuice] ❗ UK RETAIL SALES YOY ACTUAL 2.7% (FORECAST 2.4%, PREVIOUS 2.3%) $MACRO
+- 12/18 16:00 [financialjuice] ❗ UK CORE RETAIL SALES MOM ACTUAL 0.1% (FORECAST -0.5%, PREVIOUS 0.9%) $MACRO
+- 12/18 16:00 [financialjuice] ‼ BREAKING: UK RETAIL SALES MOM ACTUAL 0.3% (FORECAST -0.3%, PREVIOUS 0.7%) $MACRO
+- 12/18 16:00 [financialjuice] GERMAN PPI YOY ACTUAL 8.5% (FORECAST 8.1%, PREVIOUS 8.1%) $MACRO
+- 12/18 16:00 [financialjuice] GERMAN PPI MOM ACTUAL 0.4% (FORECAST -0.1%, PREVIOUS 1.4%) $MACRO
+- 12/18 16:00 [financialjuice] SWEDISH UNEMPLOYMENT RATE SA ACTUAL 8.6% (FORECAST 8.5%, PREVIOUS 8.2%) $MACRO
+- 12/18 16:01 [financialjuice] SWEDISH UNEMPLOYMENT RATE ACTUAL 7.9% (FORECAST -, PREVIOUS 7.7%) $MACRO
+- 12/18 16:01 [financialjuice] NORWEGIAN UNEMPLOYMENT RATE NSA ACTUAL 2% (FORECAST -, PREVIOUS 2.0%) $MACRO
+- 12/18 16:02 [financialjuice] Bank of France raises 2027 inflation forecast to 2.9% from 1.9% previously; sees 2026 inflation at 2.5%
+- 12/18 16:02 [financialjuice] Bank of France cuts 2026 GDP growth forecast to 0.2% from 0.4%, cuts 2027 view to 0.5% from 0.9%
+- 12/18 16:03 [financialjuice] ECB's Moulin: Policy rate still at a "very moderate" level
+- 12/18 16:07 [financialjuice] BoJ Governor Ueda: Inflation will accelerate toward next spring
+- 12/18 16:15 [financialjuice] ECB's Moulin: Rate hikes unlikely to stifle french economic growth.
+- 12/18 16:16 [financialjuice] ECB's Moulin: Rate of 2.75% remains 'very moderate' compared with expected 2027 inflation.
+- 12/18 16:19 [financialjuice] BoJ's Governor Ueda: No comment on FX moves right after our policy change.
