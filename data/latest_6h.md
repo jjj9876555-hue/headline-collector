@@ -7,51 +7,23 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近6時間
-生成: 2026-12-18 23:07 JST／対象: 12/18 17:07 〜 12/18 23:07 JST（時刻はすべて日本時間）
+生成: 2026-12-19 03:51 JST／対象: 12/18 21:51 〜 12/19 03:51 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 60 | 12/18 18:00 | 12/18 23:00 | ⚠ 48分（18:10→18:59） |
+| financialjuice | 74 | 12/18 22:00 | 12/19 03:43 | 36分（03:03→03:39） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 60 行（統合前 60 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 74 行（統合前 75 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/18 18:00 [financialjuice] EUROZONE CURRENT ACCOUNT ACTUAL 2.594B (FORECAST -, PREVIOUS 12.500B) $MACRO
-- 12/18 18:01 [financialjuice] ITALIAN INDUSTRIAL SALES MOM ACTUAL 0.5% (FORECAST -, PREVIOUS 3.0%) $MACRO
-- 12/18 18:01 [financialjuice] ECB sees wage growth at 2.7% in 3q 2027, 2.5% in 4q 2027
-- 12/18 18:04 [financialjuice] EUROZONE CURRENT ACCOUNT NSA ACTUAL 8.50B (FORECAST -, PREVIOUS 27.50B) $MACRO
-- 12/18 18:10 [financialjuice] UBS global research expects BoE to hike rates by 25 bps in February 2027 vs prior forecast of rates on hold.
-- 12/18 18:59 [financialjuice] ECB Rehn: Thursday's hike was a measured, precautionary move.
-- 12/18 19:00 [financialjuice] EUROZONE CONSTRUCTION OUTPUT MOM ACTUAL -0.4% (FORECAST -, PREVIOUS 0.10%) $MACRO
-- 12/18 19:00 [financialjuice] Bundesbank: German economic growth seen resilient, at 1.1% next year and 1.0% in 2028
-- 12/18 19:01 [financialjuice] Bundesbank sees Germany growing 0.4% in Q4 2026, 0.3% in Q1 2027; growth driven by Govt spending, rising exports and a recovery in private domestic demand
-- 12/18 19:01 [financialjuice] Bundesbank lifts German inflation forecasts, sees inflation picking up to 3.2% in 2027 from 2.7% in 2026
-- 12/18 19:01 [financialjuice] ECB's Kazimir: ECB's measured approach is working, policy is doing its job
-- 12/18 19:30 [financialjuice] RUSSIAN INTEREST RATE DECISION ACTUAL 14.00% (FORECAST 14%, PREVIOUS 14.00%) $MACRO
-- 12/18 19:30 [financialjuice] ECB's Kazaks: Second-round wage effects remain a risk.
-- 12/18 19:30 [financialjuice] ECB's Kazaks: Weaker euro adds to medium-term inflation story.
-- 12/18 19:44 [financialjuice] Fitch on global steel demand in 2027: Declining steel consumption in China is likely to be offset by growth in other key markets.
-- 12/18 19:47 [financialjuice] Alibaba annualized revenue from AI products tops $4.5b - Information
-- 12/18 19:55 [financialjuice] Morgan Stanley cuts Micron target price to $1000.00 from $1080.00
-- 12/18 20:00 [financialjuice] UK CBI ORDERS ACTUAL -15 (FORECAST -13, PREVIOUS -12) $MACRO
-- 12/18 20:01 [financialjuice] US Justice Department sought to question commerce official following his intervention in NVIDIA chip smuggling probe.
-- 12/18 20:15 [financialjuice] ECB’s Makhlouf: Stable energy prices could weaken case for tightening.
-- 12/18 20:15 [financialjuice] ECB's Makhlouf: Would back hike if inflation expectations rise.
-- 12/18 20:16 [financialjuice] Citigroup cuts Microsoft target price to $650 from $680.
-- 12/18 20:18 [financialjuice] ECB’s Makhlouf: Risks around medium-term outlook are two-sided.
-- 12/18 20:29 [financialjuice] ECB's Zigman: Energy prices must fall faster to avoid 2027 hike.
-- 12/18 21:00 [financialjuice] ECB's Wunsch: More confident than before in ECB forecasts, with more consideration of real wages.
-- 12/18 21:01 [financialjuice] ECB's Wunsch: 2.3% is close to 2%, referring to ECB forecasts.
-- 12/18 21:01 [financialjuice] ECB’s Wunsch: More tightening may be needed to hit 2% goal.
-- 12/18 21:42 [financialjuice] BofA Global Research raises Micron price objective to $1,100 from $950.
 - 12/18 22:00 [financialjuice] Secured Overnight Financing Rate 4.17% December 17 vs 4.18% December 16.
 - 12/18 22:12 [financialjuice] Morning Juice - US Session Prep (18th December)
 - 12/18 22:15 [financialjuice] WH Sr. Adviser Hassett: There's an argument for the Fed holding, cutting or hiking
@@ -84,3 +56,45 @@
 - 12/18 22:43 [financialjuice] Fed's Williams: Do not think markets are signaling recession fears
 - 12/18 22:53 [financialjuice] Nike: UBS cuts target price to $32 from $33.
 - 12/18 23:00 [financialjuice] Effective Fed Funds Rate 4.14% December 17 vs 4.14% December 16
+- 12/18 23:23 [financialjuice] US House has enough votes to pass Chinese car ban; voting continues.
+- 12/18 23:31 [financialjuice] ❗ MOO IMBALANCE S&P 500: 1250.8 MLN NASDAQ 100: 505.5 MLN DOW 30: 656.6 MLN MAG 7: 293.7 MLN $MACRO
+- 12/18 23:32 [financialjuice] China's Foreign Ministry: We're strongly dissatisfied with and firmly oppose Japan's revised security documents, and have lodged solemn representations.
+- 12/18 23:33 [financialjuice] CPC oil loadings surge as third mooring resumes; loadings hit 2.5m b/d this week - Port agents, tracking.
+- 12/19 00:00 [financialjuice] UNIVERSITY MICHIGAN CONDITIONS FINAL ACTUAL 52.9 (FORECAST 50.8, PREVIOUS 50.8) $MACRO
+- 12/19 00:00 [financialjuice] ‼ BREAKING: UNIVERSITY MICHIGAN SENTIMENT FINAL ACTUAL 56.4 (FORECAST 55.8, PREVIOUS 55.7) $MACRO
+- 12/19 00:00 [financialjuice] UNIVERSITY MICHIGAN 1 YR INFLATION FINAL ACTUAL 3.5% (FORECAST 3.4%, PREVIOUS 3.5%) $MACRO
+- 12/19 00:00 [financialjuice] UNIVERSITY MICHIGAN EXPECTATIONS FINAL ACTUAL 58.7 (FORECAST 58.6, PREVIOUS 58.8) $MACRO
+- 12/19 00:00 [financialjuice] US LEADING INDEX CHANGE MOM ACTUAL -0.5% (FORECAST -0.1%, PREVIOUS -0.3%) $MACRO
+- 12/19 00:02 [financialjuice] University of Michigan Sentiment Final December Report
+- 12/19 00:18 [financialjuice] Fear and Greed Index: 40/100 = Fear
+- 12/19 00:19 [financialjuice] Crypto Fear and Greed Index: 10/100 = Extreme Fear
+- 12/19 00:29 [financialjuice] Anthropic: Investigating elevated errors on requests to Claude Fable 5.2 and Claude Mythos 5.2. $ANT
+- 12/19 00:56 [financialjuice] The EU and the UK expected to agree a two-year delay to the post-Brexit EV trade deal to avoid tariffs - Sources
+- 12/19 01:02 [financialjuice] OpenAI: Introducing GPT-Live-1.2 with full-duplex video
+- 12/19 01:08 [financialjuice] GM eases plans to have suppliers pull out of China - Sources $GM
+- 12/19 01:10 [financialjuice] Google launches Gemini Helium AI model that can cut coding costs - CNBC
+- 12/19 01:16 [financialjuice] Edison: QatarEnergy extends force majeure until early May 2027; 51 LNG cargoes (6.4 bcm) affected since April 2026, over 80% replaced as of December 18th.
+- 12/19 01:33 [financialjuice] Canada working toward expansion of steel, aluminum tariffs.
+- 12/19 01:34 [financialjuice] Google: Gemini Helium priced at $1.50 per mln input tokens and $7.50 per mln output tokens, with a 1 mln-token context window. $GOOGL
+- 12/19 01:34 [financialjuice] Google: Gemini Helium rolling out today across Gemini API, AI Studio, Antigravity, Gemini app and Google Search. $GOOGL
+- 12/19 01:54 [financialjuice] Nvidia’s board tells Congress it had to bring Huang back - NYT. $NVDA
+- 12/19 01:55 [financialjuice] Nvidia board told Congress that they were worried about a future without Huang. $NVDA
+- 12/19 02:00 [financialjuice] Microsoft accelerates effort to ward off AI-assisted hacking. $MSFT
+- 12/19 02:01 [financialjuice] Microsoft joins Post-Quantum Cryptography Alliance to form industry standard for changing cryptographic algorithms without rewriting applications. $MSFT
+- 12/19 02:01 [financialjuice] Microsoft: Accelerating target to transition critical products and services to hybrid cryptography to end-2027 from 2029. $MSFT
+- 12/19 02:01 [financialjuice] Microsoft: To update technical guidance and mobilize field and partner ecosystem under move to post-quantum cryptography. $MSFT
+- 12/19 02:01 [financialjuice] OpenAI introduces ChatGPT for marketing
+- 12/19 02:04 [financialjuice] Amazon taps Zipline for first drone delivery partnership - Axios $AMZN
+- 12/19 02:11 [financialjuice] Senate Democratic Leader Schumer: We'll explore strong AI guardrails in first 6 months
+- 12/19 02:14 [financialjuice] Quebec asks banks to prevent bond deal clashes with hyperscalers.
+- 12/19 02:17 [financialjuice] Fitch Ratings: Middle East de-escalation to support 2027 economic growth.
+- 12/19 02:18 [financialjuice] Middle East De-Escalation to Support 2027 Economic Growth -Fitch Ratings
+- 12/19 02:40 [financialjuice] Fitch Ratings: Developed Europe 2027 credit performance to be uneven
+- 12/19 02:43 [financialjuice] US Commerce Department to add 47 entities to trade blacklist Friday, including China's Alprotek Technology, UAE's Phoenix Aviation, and Japanese, South Korean, Taiwanese firms - Source.
+- 12/19 02:49 [financialjuice] The US adds Megaspeed International Indonesia to the entity list.
+- 12/19 03:01 [financialjuice] US BAKER HUGHES TOTAL RIG COUNT ACTUAL 612 (FORECAST -, PREVIOUS 608) $MACRO
+- 12/19 03:01 [financialjuice] US BAKER HUGHES OIL RIG COUNT ACTUAL 476 (FORECAST -, PREVIOUS 472) $MACRO
+- 12/19 03:03 [financialjuice] Hyperscale Data - Alliance Cloud services to begin energizing the Michigan facility.
+- 12/19 03:03 [financialjuice] Hyperscale data's alliance cloud services receives city approval to complete its Dowagiac, Michigan, AI data center
+- 12/19 03:39 [financialjuice] Ooredoo has paused talks to acquire a group of data centers in Indonesia after new US curbs on advanced AI chips - The Information
+- 12/19 03:43 [financialjuice] Saudi-led coalition: Yemen's Houthis attacked electricity distribution station in Jazan

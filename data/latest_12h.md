@@ -7,76 +7,23 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近12時間
-生成: 2026-12-18 23:07 JST／対象: 12/18 11:07 〜 12/18 23:07 JST（時刻はすべて日本時間）
+生成: 2026-12-19 03:51 JST／対象: 12/18 15:51 〜 12/19 03:51 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 139 | 12/18 11:21 | 12/18 23:00 | ⚠ 81分（12:39→14:01） |
+| financialjuice | 128 | 12/18 15:53 | 12/19 03:43 | ⚠ 55分（17:05→18:00） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 139 行（統合前 139 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 128 行（統合前 129 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/18 11:21 [financialjuice] Dollar/yen extends losses, last down 0.25% at 161.110
-- 12/18 11:53 [financialjuice] BoJ lifts short-term interest rate target to 1.50% from 1.25%, highest since 1995
-- 12/18 11:53 [financialjuice] BoJ lifts short-term interest rate target, first time delivering three hikes in a year since 1989
-- 12/18 11:53 [financialjuice] Dollar/yen last slips 0.32% to 161
-- 12/18 11:53 [financialjuice] BoJ lifts short-term interest rate target to 1.5%, highest since 1995
-- 12/18 11:53 [financialjuice] BOJ sets rate policy with 7-2 split vote
-- 12/18 11:53 [financialjuice] BoJ: financial conditions remain accommodative
-- 12/18 11:53 [financialjuice] boj: japan's economy improving moderately despite some vulnerabilities
-- 12/18 11:54 [financialjuice] BOJ: plans to continue hiking interest rates amid economic, price, financial changes
-- 12/18 11:54 [financialjuice] South Korea government approves $7.6 billion transfer to US for Texas power plant investment
-- 12/18 11:54 [financialjuice] BOJ board members Asada, Sato opposed decision on rates
-- 12/18 11:54 [financialjuice] BOJ: real interest rates stay low, mostly in short-term range
-- 12/18 11:54 [financialjuice] Boj: Japan's economy likely to keep moderate growth
-- 12/18 11:54 [financialjuice] BoJ: companies' funding demand rises, financial institutions maintain proactive lending stance
-- 12/18 11:54 [financialjuice] ‼ BREAKING: BOJ RATE DECISION ACTUAL 1.5% (FORECAST 1.5%, PREVIOUS 1.25%) $MACRO
-- 12/18 11:54 [financialjuice] BOJ: accommodative financial conditions likely to persist after policy rate shift
-- 12/18 11:54 [financialjuice] BOJ: will consider timing, pace of policy changes in assessing likelihood of baseline scenario and risks to outlook
-- 12/18 11:54 [financialjuice] oj: stabilising core inflation near 2% is crucial to avoid risk of inflation overshoot
-- 12/18 11:54 [financialjuice] BOJ: will conduct monetary policy as appropriate to sustainably and stably achieve price target
-- 12/18 11:54 [financialjuice] BOJ’s Asada considered: to further assess cumulative impact of past rate hikes on economic activity, prices emerging with time lag
-- 12/18 11:55 [financialjuice] BoJ: expect to continue hiking interest rates amid economic conditions
-- 12/18 11:55 [financialjuice] BOJ: risk of medium- to long-term inflation expectations rising and core CPI inflation exceeding 2% price stability target
-- 12/18 11:55 [financialjuice] BOJ's Asada considered desirable to maintain guidance for money market operations
-- 12/18 11:55 [financialjuice] BOJ: must stay alert to risks like Middle East conflict, AI progress, FX swings and effects on Japan's economy, prices
-- 12/18 11:55 [financialjuice] BOJ's Sato considered both upside and downside uncertainties in economic activity, prices increased recently
-- 12/18 11:55 [financialjuice] BOJ: companies' conduct increasingly favors boosting wages and prices, with multiple factors potentially pushing prices higher
-- 12/18 11:56 [financialjuice] BOJ: risk underlying inflation could exceed 2% from multiple price pressures
-- 12/18 11:56 [financialjuice] Boj’s Sato: Best to carefully examine cumulative effects of past adjustments on financial conditions, maintain current monetary policy
-- 12/18 11:56 [financialjuice] Dollar/yen holds steady after Bank of Japan decision, last at 161.30
-- 12/18 11:57 [financialjuice] oj: underlying inflation expected to hold at about 2% level
-- 12/18 11:59 [financialjuice] BOJ: yen depreciation likely to boost prices, mainly of durable goods
-- 12/18 12:02 [financialjuice] BOJ says inflation expectations have stayed near 2%
-- 12/18 12:02 [financialjuice] BoJ Rate Statement
-- 12/18 12:03 [financialjuice] BoJ: CPI rising to about 2.5% recently on import price increase and other factors
-- 12/18 12:05 [financialjuice] BoJ: underlying CPI inflation likely to stay near 2% as central bank tweaks monetary easing
-- 12/18 12:14 [financialjuice] US Southcom: joint task force western hemisphere carried out lethal strike on fast vessel along narco-trafficking routes in Caribbean
-- 12/18 12:14 [financialjuice] US Southcom: operation kills three narco-terrorists
-- 12/18 12:15 [financialjuice] US Southcom: confirmed intelligence reveals vessel's active role in drug trafficking
-- 12/18 12:39 [financialjuice] China finance ministry offers 3-year bonds at 1.0289% yield: traders
-- 12/18 14:01 [financialjuice] Jpmorgan's Dimon tells bank CEOs he targets July for post-quantum encryption readiness, sources say
-- 12/18 14:37 [financialjuice] Three killed, eight wounded in Ukrainian strike on Russia-held Luhansk: Russia-installed official
-- 12/18 14:45 [financialjuice] Dollar/yen extends losses, last down 0.43% at 160.820
-- 12/18 15:01 [financialjuice] Russian Defence Ministry: vessel with military cargo struck in Black Sea
-- 12/18 15:15 [financialjuice] Saudi Energy : HSBC lifts target price to SAR 15.9 from SAR 15.6
-- 12/18 15:34 [financialjuice] BoJ's Governor Ueda: Underlying inflation is consistent with price goal.
-- 12/18 15:34 [financialjuice] BoJ's Governor Ueda: We need to keep paying attention to impact of middle east situation, AI development, Forex moves on Japan's economy, prices.
-- 12/18 15:35 [financialjuice] BoJ's Governor Ueda: Japan's financial conditions have been accommodative.
-- 12/18 15:36 [financialjuice] BoJ's Governor Ueda: BoJ will consider adjustment timing, pace while looking at likelihood of achieving economic, price outlook baseline scenario as well as risks to those outlook.
-- 12/18 15:39 [financialjuice] BoJ's Governor Ueda: Need to be mindful of various upside price risks.
-- 12/18 15:40 [financialjuice] BoJ's Governor Ueda: No specific pace of rate hike in mind.
-- 12/18 15:41 [financialjuice] CitiGroup sets 12-month bitcoin target at $72,597.
-- 12/18 15:44 [financialjuice] BoJ's Governor Ueda: Will examine upside price risks toward January meeting.
-- 12/18 15:48 [financialjuice] BoJ's Governor Ueda: More difficult from now will be to anchor underlying inflation at 2%.
 - 12/18 15:53 [financialjuice] BoJ's Governor Ueda: Our surveys have shown that increasing number of small, medium-sized firms are feeling the impact of rising borrowing costs.
 - 12/18 15:55 [financialjuice] BoJ's Governor Ueda: Will revise estimated range for neutral rates once we have a little more data.
 - 12/18 16:00 [financialjuice] GERMAN GFK CONSUMER SENTIMENT ACTUAL -31.2 (FORECAST -29.8, PREVIOUS -30.2) $MACRO
@@ -163,3 +110,45 @@
 - 12/18 22:43 [financialjuice] Fed's Williams: Do not think markets are signaling recession fears
 - 12/18 22:53 [financialjuice] Nike: UBS cuts target price to $32 from $33.
 - 12/18 23:00 [financialjuice] Effective Fed Funds Rate 4.14% December 17 vs 4.14% December 16
+- 12/18 23:23 [financialjuice] US House has enough votes to pass Chinese car ban; voting continues.
+- 12/18 23:31 [financialjuice] ❗ MOO IMBALANCE S&P 500: 1250.8 MLN NASDAQ 100: 505.5 MLN DOW 30: 656.6 MLN MAG 7: 293.7 MLN $MACRO
+- 12/18 23:32 [financialjuice] China's Foreign Ministry: We're strongly dissatisfied with and firmly oppose Japan's revised security documents, and have lodged solemn representations.
+- 12/18 23:33 [financialjuice] CPC oil loadings surge as third mooring resumes; loadings hit 2.5m b/d this week - Port agents, tracking.
+- 12/19 00:00 [financialjuice] UNIVERSITY MICHIGAN CONDITIONS FINAL ACTUAL 52.9 (FORECAST 50.8, PREVIOUS 50.8) $MACRO
+- 12/19 00:00 [financialjuice] ‼ BREAKING: UNIVERSITY MICHIGAN SENTIMENT FINAL ACTUAL 56.4 (FORECAST 55.8, PREVIOUS 55.7) $MACRO
+- 12/19 00:00 [financialjuice] UNIVERSITY MICHIGAN 1 YR INFLATION FINAL ACTUAL 3.5% (FORECAST 3.4%, PREVIOUS 3.5%) $MACRO
+- 12/19 00:00 [financialjuice] UNIVERSITY MICHIGAN EXPECTATIONS FINAL ACTUAL 58.7 (FORECAST 58.6, PREVIOUS 58.8) $MACRO
+- 12/19 00:00 [financialjuice] US LEADING INDEX CHANGE MOM ACTUAL -0.5% (FORECAST -0.1%, PREVIOUS -0.3%) $MACRO
+- 12/19 00:02 [financialjuice] University of Michigan Sentiment Final December Report
+- 12/19 00:18 [financialjuice] Fear and Greed Index: 40/100 = Fear
+- 12/19 00:19 [financialjuice] Crypto Fear and Greed Index: 10/100 = Extreme Fear
+- 12/19 00:29 [financialjuice] Anthropic: Investigating elevated errors on requests to Claude Fable 5.2 and Claude Mythos 5.2. $ANT
+- 12/19 00:56 [financialjuice] The EU and the UK expected to agree a two-year delay to the post-Brexit EV trade deal to avoid tariffs - Sources
+- 12/19 01:02 [financialjuice] OpenAI: Introducing GPT-Live-1.2 with full-duplex video
+- 12/19 01:08 [financialjuice] GM eases plans to have suppliers pull out of China - Sources $GM
+- 12/19 01:10 [financialjuice] Google launches Gemini Helium AI model that can cut coding costs - CNBC
+- 12/19 01:16 [financialjuice] Edison: QatarEnergy extends force majeure until early May 2027; 51 LNG cargoes (6.4 bcm) affected since April 2026, over 80% replaced as of December 18th.
+- 12/19 01:33 [financialjuice] Canada working toward expansion of steel, aluminum tariffs.
+- 12/19 01:34 [financialjuice] Google: Gemini Helium priced at $1.50 per mln input tokens and $7.50 per mln output tokens, with a 1 mln-token context window. $GOOGL
+- 12/19 01:34 [financialjuice] Google: Gemini Helium rolling out today across Gemini API, AI Studio, Antigravity, Gemini app and Google Search. $GOOGL
+- 12/19 01:54 [financialjuice] Nvidia’s board tells Congress it had to bring Huang back - NYT. $NVDA
+- 12/19 01:55 [financialjuice] Nvidia board told Congress that they were worried about a future without Huang. $NVDA
+- 12/19 02:00 [financialjuice] Microsoft accelerates effort to ward off AI-assisted hacking. $MSFT
+- 12/19 02:01 [financialjuice] Microsoft joins Post-Quantum Cryptography Alliance to form industry standard for changing cryptographic algorithms without rewriting applications. $MSFT
+- 12/19 02:01 [financialjuice] Microsoft: Accelerating target to transition critical products and services to hybrid cryptography to end-2027 from 2029. $MSFT
+- 12/19 02:01 [financialjuice] Microsoft: To update technical guidance and mobilize field and partner ecosystem under move to post-quantum cryptography. $MSFT
+- 12/19 02:01 [financialjuice] OpenAI introduces ChatGPT for marketing
+- 12/19 02:04 [financialjuice] Amazon taps Zipline for first drone delivery partnership - Axios $AMZN
+- 12/19 02:11 [financialjuice] Senate Democratic Leader Schumer: We'll explore strong AI guardrails in first 6 months
+- 12/19 02:14 [financialjuice] Quebec asks banks to prevent bond deal clashes with hyperscalers.
+- 12/19 02:17 [financialjuice] Fitch Ratings: Middle East de-escalation to support 2027 economic growth.
+- 12/19 02:18 [financialjuice] Middle East De-Escalation to Support 2027 Economic Growth -Fitch Ratings
+- 12/19 02:40 [financialjuice] Fitch Ratings: Developed Europe 2027 credit performance to be uneven
+- 12/19 02:43 [financialjuice] US Commerce Department to add 47 entities to trade blacklist Friday, including China's Alprotek Technology, UAE's Phoenix Aviation, and Japanese, South Korean, Taiwanese firms - Source.
+- 12/19 02:49 [financialjuice] The US adds Megaspeed International Indonesia to the entity list.
+- 12/19 03:01 [financialjuice] US BAKER HUGHES TOTAL RIG COUNT ACTUAL 612 (FORECAST -, PREVIOUS 608) $MACRO
+- 12/19 03:01 [financialjuice] US BAKER HUGHES OIL RIG COUNT ACTUAL 476 (FORECAST -, PREVIOUS 472) $MACRO
+- 12/19 03:03 [financialjuice] Hyperscale Data - Alliance Cloud services to begin energizing the Michigan facility.
+- 12/19 03:03 [financialjuice] Hyperscale data's alliance cloud services receives city approval to complete its Dowagiac, Michigan, AI data center
+- 12/19 03:39 [financialjuice] Ooredoo has paused talks to acquire a group of data centers in Indonesia after new US curbs on advanced AI chips - The Information
+- 12/19 03:43 [financialjuice] Saudi-led coalition: Yemen's Houthis attacked electricity distribution station in Jazan
