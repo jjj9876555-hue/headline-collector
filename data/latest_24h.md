@@ -7,76 +7,23 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近24時間
-生成: 2026-12-19 15:53 JST／対象: 12/18 15:53 〜 12/19 15:53 JST（時刻はすべて日本時間）
+生成: 2026-12-19 21:52 JST／対象: 12/18 21:52 〜 12/19 21:52 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 133 | 12/18 15:55 | 12/19 04:50 | ⚠ 55分（17:05→18:00） |
+| financialjuice | 80 | 12/18 22:00 | 12/19 04:50 | ⚠ 48分（03:43→04:31） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 133 行（統合前 134 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 80 行（統合前 81 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/18 15:55 [financialjuice] BoJ's Governor Ueda: Will revise estimated range for neutral rates once we have a little more data.
-- 12/18 16:00 [financialjuice] GERMAN GFK CONSUMER SENTIMENT ACTUAL -31.2 (FORECAST -29.8, PREVIOUS -30.2) $MACRO
-- 12/18 16:00 [financialjuice] UK CORE RETAIL SALES YOY ACTUAL 2.9% (FORECAST 2.6%, PREVIOUS 2.5%) $MACRO
-- 12/18 16:00 [financialjuice] ❗ UK RETAIL SALES YOY ACTUAL 2.7% (FORECAST 2.4%, PREVIOUS 2.3%) $MACRO
-- 12/18 16:00 [financialjuice] ❗ UK CORE RETAIL SALES MOM ACTUAL 0.1% (FORECAST -0.5%, PREVIOUS 0.9%) $MACRO
-- 12/18 16:00 [financialjuice] ‼ BREAKING: UK RETAIL SALES MOM ACTUAL 0.3% (FORECAST -0.3%, PREVIOUS 0.7%) $MACRO
-- 12/18 16:00 [financialjuice] GERMAN PPI YOY ACTUAL 8.5% (FORECAST 8.1%, PREVIOUS 8.1%) $MACRO
-- 12/18 16:00 [financialjuice] GERMAN PPI MOM ACTUAL 0.4% (FORECAST -0.1%, PREVIOUS 1.4%) $MACRO
-- 12/18 16:00 [financialjuice] SWEDISH UNEMPLOYMENT RATE SA ACTUAL 8.6% (FORECAST 8.5%, PREVIOUS 8.2%) $MACRO
-- 12/18 16:01 [financialjuice] SWEDISH UNEMPLOYMENT RATE ACTUAL 7.9% (FORECAST -, PREVIOUS 7.7%) $MACRO
-- 12/18 16:01 [financialjuice] NORWEGIAN UNEMPLOYMENT RATE NSA ACTUAL 2% (FORECAST -, PREVIOUS 2.0%) $MACRO
-- 12/18 16:02 [financialjuice] Bank of France raises 2027 inflation forecast to 2.9% from 1.9% previously; sees 2026 inflation at 2.5%
-- 12/18 16:02 [financialjuice] Bank of France cuts 2026 GDP growth forecast to 0.2% from 0.4%, cuts 2027 view to 0.5% from 0.9%
-- 12/18 16:03 [financialjuice] ECB's Moulin: Policy rate still at a "very moderate" level
-- 12/18 16:07 [financialjuice] BoJ Governor Ueda: Inflation will accelerate toward next spring
-- 12/18 16:15 [financialjuice] ECB's Moulin: Rate hikes unlikely to stifle french economic growth.
-- 12/18 16:16 [financialjuice] ECB's Moulin: Rate of 2.75% remains 'very moderate' compared with expected 2027 inflation.
-- 12/18 16:19 [financialjuice] BoJ's Governor Ueda: No comment on FX moves right after our policy change.
-- 12/18 16:23 [financialjuice] BoJ's Governor Ueda: Underlying inflation has broadly reached 2%, but that does not mean the 2% target has been achieved in a sustainable and stable manner.
-- 12/18 16:37 [financialjuice] ECB's Rehn: Too much uncertainty to comment on hikes next year.
-- 12/18 16:38 [financialjuice] ECB's Rehn: We'll know in early 2027 if second-round effects are emerging.
-- 12/18 16:45 [financialjuice] FRENCH PPI MOM ACTUAL 2.6% (FORECAST -, PREVIOUS 1.3%) $MACRO
-- 12/18 16:45 [financialjuice] FRENCH PPI YOY ACTUAL 7.8% (FORECAST -, PREVIOUS 8.2%) $MACRO
-- 12/18 17:01 [financialjuice] Currency Strength Chart: Strongest: AUD, JPY, CHF, CAD, NZD, USD, GBP, EUR - Weakest
-- 12/18 17:05 [financialjuice] MUFG to raise yen deposit rate to 0.6% from 0.5% from February 1.
-- 12/18 18:00 [financialjuice] EUROZONE CURRENT ACCOUNT ACTUAL 2.594B (FORECAST -, PREVIOUS 12.500B) $MACRO
-- 12/18 18:01 [financialjuice] ITALIAN INDUSTRIAL SALES MOM ACTUAL 0.5% (FORECAST -, PREVIOUS 3.0%) $MACRO
-- 12/18 18:01 [financialjuice] ECB sees wage growth at 2.7% in 3q 2027, 2.5% in 4q 2027
-- 12/18 18:04 [financialjuice] EUROZONE CURRENT ACCOUNT NSA ACTUAL 8.50B (FORECAST -, PREVIOUS 27.50B) $MACRO
-- 12/18 18:10 [financialjuice] UBS global research expects BoE to hike rates by 25 bps in February 2027 vs prior forecast of rates on hold.
-- 12/18 18:59 [financialjuice] ECB Rehn: Thursday's hike was a measured, precautionary move.
-- 12/18 19:00 [financialjuice] EUROZONE CONSTRUCTION OUTPUT MOM ACTUAL -0.4% (FORECAST -, PREVIOUS 0.10%) $MACRO
-- 12/18 19:00 [financialjuice] Bundesbank: German economic growth seen resilient, at 1.1% next year and 1.0% in 2028
-- 12/18 19:01 [financialjuice] Bundesbank sees Germany growing 0.4% in Q4 2026, 0.3% in Q1 2027; growth driven by Govt spending, rising exports and a recovery in private domestic demand
-- 12/18 19:01 [financialjuice] Bundesbank lifts German inflation forecasts, sees inflation picking up to 3.2% in 2027 from 2.7% in 2026
-- 12/18 19:01 [financialjuice] ECB's Kazimir: ECB's measured approach is working, policy is doing its job
-- 12/18 19:30 [financialjuice] RUSSIAN INTEREST RATE DECISION ACTUAL 14.00% (FORECAST 14%, PREVIOUS 14.00%) $MACRO
-- 12/18 19:30 [financialjuice] ECB's Kazaks: Second-round wage effects remain a risk.
-- 12/18 19:30 [financialjuice] ECB's Kazaks: Weaker euro adds to medium-term inflation story.
-- 12/18 19:44 [financialjuice] Fitch on global steel demand in 2027: Declining steel consumption in China is likely to be offset by growth in other key markets.
-- 12/18 19:47 [financialjuice] Alibaba annualized revenue from AI products tops $4.5b - Information
-- 12/18 19:55 [financialjuice] Morgan Stanley cuts Micron target price to $1000.00 from $1080.00
-- 12/18 20:00 [financialjuice] UK CBI ORDERS ACTUAL -15 (FORECAST -13, PREVIOUS -12) $MACRO
-- 12/18 20:01 [financialjuice] US Justice Department sought to question commerce official following his intervention in NVIDIA chip smuggling probe.
-- 12/18 20:15 [financialjuice] ECB’s Makhlouf: Stable energy prices could weaken case for tightening.
-- 12/18 20:15 [financialjuice] ECB's Makhlouf: Would back hike if inflation expectations rise.
-- 12/18 20:16 [financialjuice] Citigroup cuts Microsoft target price to $650 from $680.
-- 12/18 20:18 [financialjuice] ECB’s Makhlouf: Risks around medium-term outlook are two-sided.
-- 12/18 20:29 [financialjuice] ECB's Zigman: Energy prices must fall faster to avoid 2027 hike.
-- 12/18 21:00 [financialjuice] ECB's Wunsch: More confident than before in ECB forecasts, with more consideration of real wages.
-- 12/18 21:01 [financialjuice] ECB's Wunsch: 2.3% is close to 2%, referring to ECB forecasts.
-- 12/18 21:01 [financialjuice] ECB’s Wunsch: More tightening may be needed to hit 2% goal.
-- 12/18 21:42 [financialjuice] BofA Global Research raises Micron price objective to $1,100 from $950.
 - 12/18 22:00 [financialjuice] Secured Overnight Financing Rate 4.17% December 17 vs 4.18% December 16.
 - 12/18 22:12 [financialjuice] Morning Juice - US Session Prep (18th December)
 - 12/18 22:15 [financialjuice] WH Sr. Adviser Hassett: There's an argument for the Fed holding, cutting or hiking
