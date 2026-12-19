@@ -7,35 +7,21 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近24時間
-生成: 2026-12-20 02:23 JST／対象: 12/19 02:23 〜 12/20 02:23 JST（時刻はすべて日本時間）
+生成: 2026-12-20 05:23 JST／対象: 12/19 05:23 〜 12/20 05:23 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 15 | 12/19 02:40 | 12/19 04:50 | ⚠ 48分（03:43→04:31） |
+| financialjuice | 0 | - | - | - |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 15 行（統合前 16 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 0 行（統合前 0 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/19 02:40 [financialjuice] Fitch Ratings: Developed Europe 2027 credit performance to be uneven
-- 12/19 02:43 [financialjuice] US Commerce Department to add 47 entities to trade blacklist Friday, including China's Alprotek Technology, UAE's Phoenix Aviation, and Japanese, South Korean, Taiwanese firms - Source.
-- 12/19 02:49 [financialjuice] The US adds Megaspeed International Indonesia to the entity list.
-- 12/19 03:01 [financialjuice] US BAKER HUGHES TOTAL RIG COUNT ACTUAL 612 (FORECAST -, PREVIOUS 608) $MACRO
-- 12/19 03:01 [financialjuice] US BAKER HUGHES OIL RIG COUNT ACTUAL 476 (FORECAST -, PREVIOUS 472) $MACRO
-- 12/19 03:03 [financialjuice] Hyperscale Data - Alliance Cloud services to begin energizing the Michigan facility.
-- 12/19 03:03 [financialjuice] Hyperscale data's alliance cloud services receives city approval to complete its Dowagiac, Michigan, AI data center
-- 12/19 03:39 [financialjuice] Ooredoo has paused talks to acquire a group of data centers in Indonesia after new US curbs on advanced AI chips - The Information
-- 12/19 03:43 [financialjuice] Saudi-led coalition: Yemen's Houthis attacked electricity distribution station in Jazan
-- 12/19 04:31 [financialjuice] NYMEX WTI crude January futures settle at $81.25 a barrel, down 26 cents, 0.32%
-- 12/19 04:31 [financialjuice] NYMEX diesel January futures settle at $3.3316 a gallon
-- 12/19 04:31 [financialjuice] NYMEX gasoline January futures settle at $2.4526 a gallon
-- 12/19 04:32 [financialjuice] NYMEX Nat Gas January futures settle at $3.5710/mmbtu
-- 12/19 04:43 [financialjuice] Brent crude futures settle at $90.02/bbl, up 36 cents, 0.4%
-- 12/19 04:50 [financialjuice] South Korea's President Lee: BoK rate policy independence to be guaranteed; independence not basis for relocation exception
+（この時間帯の取得なし）
