@@ -7,57 +7,23 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近24時間
-生成: 2026-12-19 07:30 JST／対象: 12/18 07:30 〜 12/19 07:30 JST（時刻はすべて日本時間）
+生成: 2026-12-19 10:34 JST／対象: 12/18 10:34 〜 12/19 10:34 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 222 | 12/18 07:34 | 12/19 04:50 | ⚠ 81分（12:39→14:01） |
+| financialjuice | 188 | 12/18 11:05 | 12/19 04:50 | ⚠ 81分（12:39→14:01） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 222 行（統合前 223 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 188 行（統合前 189 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/18 07:34 [financialjuice] Claude: certified queries and live sharing in Claude data now broadly accessible - website
-- 12/18 07:35 [financialjuice] Alkaidsemi Shanghai Technologies plans 18.9 million h-shares in global offering
-- 12/18 07:52 [financialjuice] IMF: executive board completes initial review of 36-month extended fund facility for Bolivia
-- 12/18 07:52 [financialjuice] IMF: first review under Bolivia’s 36-month extended fund facility triggers immediate US$214 million disbursement
-- 12/18 08:07 [financialjuice] Samsung Electronics: partners with Nvidia to introduce HDR10+ gaming and HDR10+ adaptive to GeForce Now, launching in H1 2027
-- 12/18 08:30 [financialjuice] ‼ BREAKING: JAPANESE CPI OVERALL NATIONWIDE ACTUAL 2.5% (FORECAST 2.5%, PREVIOUS 2.3%) $MACRO
-- 12/18 08:30 [financialjuice] ❗ JAPANESE CORE CPI NATIONWIDE YOY ACTUAL 2.6% (FORECAST 2.6%, PREVIOUS 2.2%) $MACRO
-- 12/18 08:30 [financialjuice] Japan Nov Nationwide overall CPI rises 2.5% yr/yr: govt
-- 12/18 08:30 [financialjuice] Japan Nov CPI excluding fresh food, energy rises 2.2% yr/yr: govt
-- 12/18 08:30 [financialjuice] Japan Nov nationwide core CPI rises 2.6% yr/yr: govt (Poll: 2.6%)
-- 12/18 08:30 [financialjuice] Japan Nov nationwide core-core CPI excluding fresh food, energy prices rises 2.2% yr/yr: govt
-- 12/18 08:31 [financialjuice] Japan core CPI climbs at fastest rate since November 2025
-- 12/18 08:31 [financialjuice] Find the best Prop Firm for your trading!
-- 12/18 08:56 [financialjuice] Japan economy minister Kiuchi: declines to comment on BoJ policy and economic impact
-- 12/18 08:56 [financialjuice] Japan economy minister kiuchi: hopes BoJ will keep cooperating and communicating closely with government, aim for stable and sustainable 2% inflation target
-- 12/18 08:59 [financialjuice] Japan economy minister Kiuchi: decided to have deputy attend today's BoJ meeting
-- 12/18 09:00 [financialjuice] NBNZ BUSINESS OUTLOOK ACTUAL 54.3 (FORECAST -, PREVIOUS 57.0) $MACRO
-- 12/18 09:00 [financialjuice] NBNZ OWN ACTIVITY ACTUAL 45.7 (FORECAST -, PREVIOUS 49.6) $MACRO
-- 12/18 09:00 [financialjuice] Japan Nov Nationwide core CPI rises 2.6% year/year, government source says
-- 12/18 09:00 [financialjuice] New Zealand business activity outlook slips to 45.7% in December from 49.6% in prior survey: ANZ
-- 12/18 09:00 [financialjuice] New Zealand business confidence at 54.3% in December vs 57% in previous survey: ANZ Bank survey
-- 12/18 09:01 [financialjuice] UK's Miliband to pursue diplomatic solution to Iran conflict, restore safe navigation through Strait of Hormuz
-- 12/18 09:01 [financialjuice] UK GfK major purchases index drops 2 points to -19
-- 12/18 09:01 [financialjuice] UK vehicle output dropped 16.1% YoY to 55,369 units in November: SMMT
-- 12/18 09:01 [financialjuice] UK government: Foreign Secretary Miliband to visit Berlin Friday for talks with European counterparts, ministers from Saudi Arabia, Pakistan, Egypt, Turkey
-- 12/18 09:01 [financialjuice] UK GfK consumer confidence index -22 in Dec vs -22 in Nov Poll -21
-- 12/18 09:12 [financialjuice] IMF completes sixth review under extended fund facility and third review under resilience and sustainability facility arrangement for Jordan
-- 12/18 09:12 [financialjuice] IMF: agreements with Jordan to provide about $130 million under fund and about $158 million under facility
-- 12/18 09:15 [financialjuice] China PBOC likely to set yuan midpoint at 6.7015 per dollar: estimate
-- 12/18 10:01 [financialjuice] Taiwan stocks climb over 2%
-- 12/18 10:01 [financialjuice] Taiwan overnight interbank rate starts at 0.930% (previous session open 0.805%)
-- 12/18 10:14 [financialjuice] China ministry of industry and information technology: 10 departments issue guide for national humanoid robot industry standard
-- 12/18 10:16 [financialjuice] China ministry of industry and information technology: systematic, scientific and coordinated framework of industrial standards for humanoid robots to be established by 2028
-- 12/18 10:21 [financialjuice] China central bank injects 246.5 billion yuan via overnight reverse repos at 1.25%: statement
 - 12/18 11:05 [financialjuice] South Korea government approves $7.6 billion transfer to US for Texas power plant investment: industry ministry
 - 12/18 11:21 [financialjuice] Dollar/yen extends losses, last down 0.25% at 161.110
 - 12/18 11:53 [financialjuice] BoJ lifts short-term interest rate target to 1.50% from 1.25%, highest since 1995

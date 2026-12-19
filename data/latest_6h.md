@@ -7,50 +7,22 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近6時間
-生成: 2026-12-19 07:30 JST／対象: 12/19 01:30 〜 12/19 07:30 JST（時刻はすべて日本時間）
+生成: 2026-12-19 10:34 JST／対象: 12/19 04:34 〜 12/19 10:34 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 30 | 12/19 01:33 | 12/19 04:50 | ⚠ 48分（03:43→04:31） |
+| financialjuice | 2 | 12/19 04:43 | 12/19 04:50 | 6分（04:43→04:50） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 30 行（統合前 31 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 2 行（統合前 2 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/19 01:33 [financialjuice] Canada working toward expansion of steel, aluminum tariffs.
-- 12/19 01:34 [financialjuice] Google: Gemini Helium priced at $1.50 per mln input tokens and $7.50 per mln output tokens, with a 1 mln-token context window. $GOOGL
-- 12/19 01:34 [financialjuice] Google: Gemini Helium rolling out today across Gemini API, AI Studio, Antigravity, Gemini app and Google Search. $GOOGL
-- 12/19 01:54 [financialjuice] Nvidia’s board tells Congress it had to bring Huang back - NYT. $NVDA
-- 12/19 01:55 [financialjuice] Nvidia board told Congress that they were worried about a future without Huang. $NVDA
-- 12/19 02:00 [financialjuice] Microsoft accelerates effort to ward off AI-assisted hacking. $MSFT
-- 12/19 02:01 [financialjuice] Microsoft joins Post-Quantum Cryptography Alliance to form industry standard for changing cryptographic algorithms without rewriting applications. $MSFT
-- 12/19 02:01 [financialjuice] Microsoft: Accelerating target to transition critical products and services to hybrid cryptography to end-2027 from 2029. $MSFT
-- 12/19 02:01 [financialjuice] Microsoft: To update technical guidance and mobilize field and partner ecosystem under move to post-quantum cryptography. $MSFT
-- 12/19 02:01 [financialjuice] OpenAI introduces ChatGPT for marketing
-- 12/19 02:04 [financialjuice] Amazon taps Zipline for first drone delivery partnership - Axios $AMZN
-- 12/19 02:11 [financialjuice] Senate Democratic Leader Schumer: We'll explore strong AI guardrails in first 6 months
-- 12/19 02:14 [financialjuice] Quebec asks banks to prevent bond deal clashes with hyperscalers.
-- 12/19 02:17 [financialjuice] Fitch Ratings: Middle East de-escalation to support 2027 economic growth.
-- 12/19 02:18 [financialjuice] Middle East De-Escalation to Support 2027 Economic Growth -Fitch Ratings
-- 12/19 02:40 [financialjuice] Fitch Ratings: Developed Europe 2027 credit performance to be uneven
-- 12/19 02:43 [financialjuice] US Commerce Department to add 47 entities to trade blacklist Friday, including China's Alprotek Technology, UAE's Phoenix Aviation, and Japanese, South Korean, Taiwanese firms - Source.
-- 12/19 02:49 [financialjuice] The US adds Megaspeed International Indonesia to the entity list.
-- 12/19 03:01 [financialjuice] US BAKER HUGHES TOTAL RIG COUNT ACTUAL 612 (FORECAST -, PREVIOUS 608) $MACRO
-- 12/19 03:01 [financialjuice] US BAKER HUGHES OIL RIG COUNT ACTUAL 476 (FORECAST -, PREVIOUS 472) $MACRO
-- 12/19 03:03 [financialjuice] Hyperscale Data - Alliance Cloud services to begin energizing the Michigan facility.
-- 12/19 03:03 [financialjuice] Hyperscale data's alliance cloud services receives city approval to complete its Dowagiac, Michigan, AI data center
-- 12/19 03:39 [financialjuice] Ooredoo has paused talks to acquire a group of data centers in Indonesia after new US curbs on advanced AI chips - The Information
-- 12/19 03:43 [financialjuice] Saudi-led coalition: Yemen's Houthis attacked electricity distribution station in Jazan
-- 12/19 04:31 [financialjuice] NYMEX WTI crude January futures settle at $81.25 a barrel, down 26 cents, 0.32%
-- 12/19 04:31 [financialjuice] NYMEX diesel January futures settle at $3.3316 a gallon
-- 12/19 04:31 [financialjuice] NYMEX gasoline January futures settle at $2.4526 a gallon
-- 12/19 04:32 [financialjuice] NYMEX Nat Gas January futures settle at $3.5710/mmbtu
 - 12/19 04:43 [financialjuice] Brent crude futures settle at $90.02/bbl, up 36 cents, 0.4%
 - 12/19 04:50 [financialjuice] South Korea's President Lee: BoK rate policy independence to be guaranteed; independence not basis for relocation exception
