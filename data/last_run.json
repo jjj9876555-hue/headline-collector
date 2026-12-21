@@ -1,5 +1,5 @@
 {
- "run_utc": "2026-12-21T06:19:29+00:00",
+ "run_utc": "2026-12-21T15:49:36+00:00",
  "sources": {
   "tg:WalterBloomberg": {
    "ok": false,
@@ -17,7 +17,7 @@
    "newest_jst": "2026-12-19 04:50"
   }
  },
- "stored": 144,
+ "stored": 36,
  "cme": null,
  "cme_detail": "20261221/F http 403"
 }
