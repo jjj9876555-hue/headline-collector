@@ -7,17 +7,17 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近24時間
-生成: 2026-12-23 02:42 JST／対象: 12/22 02:42 〜 12/23 02:42 JST（時刻はすべて日本時間）
+生成: 2026-12-23 07:28 JST／対象: 12/22 07:28 〜 12/23 07:28 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 33 | 12/22 10:42 | 12/23 02:18 | ⚠ 313分（10:42→15:56） |
+| financialjuice | 42 | 12/22 10:42 | 12/23 06:31 | ⚠ 313分（10:42→15:56） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 33 行（統合前 33 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 42 行（統合前 42 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
@@ -57,3 +57,12 @@
 - 12/23 02:06 [financialjuice] S&P: Nvidia faces potential export-control violations. $NVDA
 - 12/23 02:06 [financialjuice] S&P: business and financial fundamentals strong but potential export-control violations, ongoing investigations pose downside credit risks. $NVDA
 - 12/23 02:18 [financialjuice] Meta can't use Section 230 against ad deception suit. $META
+- 12/23 03:02 [financialjuice] Treasury WI 20y yield 5.439% before the $13 billion auction
+- 12/23 03:27 [financialjuice] CENTCOM: Commander concluded Middle East trip on Dec. 22, meeting senior civilian, military leaders in Bahrain, Kuwait, Jordan and Israel while visiting deployed US troops - Post on X
+- 12/23 04:02 [financialjuice] METR warns Anthropic's AI infeasible for humans to monitor.
+- 12/23 04:23 [financialjuice] Trump to Axios' Ravid about Israel's PM Eisankot Meeting: "I feel good about the meeting. There is a lot of good spirit - Phone Interview.
+- 12/23 04:24 [financialjuice] OpenAI issues update on approach to safety cases, requires safety cases for all research inference jobs.
+- 12/23 05:59 [financialjuice] MOC Imbalance S&P 500: +3086 mln Nasdaq 100: +1395 mln Dow 30: +691 mln Mag 7: +601 mln
+- 12/23 06:04 [financialjuice] Nvidia chips found this year in Iranian drones - NYT.
+- 12/23 06:16 [financialjuice] Kyiv Mayor: Under Russian ballistic missile attack - AFP.
+- 12/23 06:31 [financialjuice] UKMTO gets a report of an incident involving a bulk carrier and forces.
