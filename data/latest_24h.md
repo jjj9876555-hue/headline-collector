@@ -7,17 +7,17 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近24時間
-生成: 2026-12-22 12:35 JST／対象: 12/21 12:35 〜 12/22 12:35 JST（時刻はすべて日本時間）
+生成: 2026-12-22 19:43 JST／対象: 12/21 19:43 〜 12/22 19:43 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 1 | 12/22 10:42 | 12/22 10:42 | - |
+| financialjuice | 7 | 12/22 10:42 | 12/22 18:02 | ⚠ 313分（10:42→15:56） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 1 行（統合前 1 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 7 行（統合前 7 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
@@ -25,3 +25,9 @@
 
 ## ヘッドライン（時刻順）
 - 12/22 10:42 [financialjuice] RBA Meeting Minutes Summary
+- 12/22 15:56 [financialjuice] Iran's Security Chief Rezaei on X: Iran's enemies have resorted to hasty assassinations, a painful revenge awaits them.
+- 12/22 15:56 [financialjuice] Bytedance, Alibaba, Tencent committed to buy Intel chips.
+- 12/22 16:05 [financialjuice] UK GDP QoQ Actual 0.6% (Forecast 0.7%, Previous 0.7%)
+- 12/22 16:06 [financialjuice] UK GDP YoY Actual 1.8% (Forecast 1.9%, Previous 1.9%)
+- 12/22 16:06 [financialjuice] ASML: Congressional vote on MATCH Act does not in itself introduce immediate changes to ASML's operations Still intend to increase our capacity for DUV immersion in 2027 by 30%; continue to investigate increasing capacity for 2028 beyond th…
+- 12/22 18:02 [financialjuice] UKMTO gets report of incident 7nm southeast of Khor Fakkan, UAE.
