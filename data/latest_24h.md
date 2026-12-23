@@ -7,43 +7,23 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近24時間
-生成: 2026-12-23 18:13 JST／対象: 12/22 18:13 〜 12/23 18:13 JST（時刻はすべて日本時間）
+生成: 2026-12-24 01:38 JST／対象: 12/23 01:38 〜 12/24 01:38 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 39 | 12/22 22:32 | 12/23 16:42 | ⚠ 311分（06:31→11:42） |
+| financialjuice | 28 | 12/23 01:40 | 12/24 01:38 | ⚠ 401分（16:42→23:23） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 39 行（統合前 39 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 28 行（統合前 29 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/22 22:32 [financialjuice] Bitmine announces formation of Post-Quantum Institutional Alliance. Bitmine: Alliance includes Bitmine, Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, ETHLabs, Fireblocks, Kraken.
-- 12/22 22:38 [financialjuice] China Semiconductor Association urges China to review tariff on US chip products.
-- 12/22 22:42 [financialjuice] Adviser to Iran's Supreme Leader: 'Terrorist' attack on Iranian nationals and interests in Iraq will not go unanswered - State Media
-- 12/22 22:57 [financialjuice] US Redbook YoY Actual 11.6% (Forecast -, Previous 9.8%)
-- 12/22 23:03 [financialjuice] Hegseth summoned to testify before Senate panel on Jan. 12 - NYT.
-- 12/22 23:03 [financialjuice] France keeps 2027 issuance target unchanged at record €340B net of buybacks, plans optional fourth monthly bond auction depending on demand - AFT.
-- 12/22 23:03 [financialjuice] Marvell LiquidSecurity 2 hardware security module receives NIST certification for post-quantum cryptography algorithms. $MRVL
-- 12/22 23:03 [financialjuice] Hegseth summoned to testify before Senate panel on Jan. 12 about the war against Iran - NYT.
-- 12/22 23:08 [financialjuice] METR: Amazon Ergo model poses loss-of-control risks no greater than most capable public frontier models - Website
-- 12/22 23:08 [financialjuice] METR believe its capabilities insufficient for severe loss of control risks - Website. $AMZN
-- 12/22 23:08 [financialjuice] METR: Not significantly more misaligned or harder to control than other public models - Website $AMZN
-- 12/22 23:09 [financialjuice] Sen. Reed to summon CENTCOM's Cooper to Senate hearing in January.
-- 12/22 23:33 [financialjuice] Google DeepMind: Security agent cut prompt injections by 3x. $GOOGL
-- 12/23 00:09 [financialjuice] US CB consumer Confidence December 2026 Report
-- 12/23 00:19 [financialjuice] Crypto Fear & Greed Index: 12/100 - Fear
-- 12/23 00:19 [financialjuice] Fear & Greed Index: 45/100 - Neutral
-- 12/23 01:17 [financialjuice] Fed bids for 52-Week bills total $4.7 bln
-- 12/23 01:17 [financialjuice] Google: GM is building its new in-car OnStar assistant with Google Cloud and Gemini. AI assistant to debut on 2027 Cadillac Lyriq - Blog. $GOOGL $GM
-- 12/23 01:35 [financialjuice] BofA's Moynihan: Constructive growth puts economy in a good place.
-- 12/23 01:35 [financialjuice] BofA's Moynihan: Labor market in good shape despite effects of AI.
 - 12/23 01:40 [financialjuice] BofA's Moynihan: Focused and aggressive on growing data center books. $BAC
 - 12/23 01:47 [financialjuice] Senator Rochester asks FBI to seize Nvidia's Huang's devices. $NVDA
 - 12/23 02:06 [financialjuice] ❗ S&P: Nvidia Corp. rating lowered to 'AA-' on elevated M&G risk $NVDA
@@ -63,3 +43,12 @@
 - 12/23 16:34 [financialjuice] Japan's debt-servicing costs said to hit record ¥34.7 trillion.
 - 12/23 16:34 [financialjuice] Japan to compile second supplementary budget of ¥14.1 trillion.
 - 12/23 16:42 [financialjuice] Iran claims two oil tankers hit mines near Hormuz - Press TV.
+- 12/23 23:23 [financialjuice] Finland Air Force: Declines to comment on country of origin of object shot down in Finnish airspace.
+- 12/23 23:23 [financialjuice] Iran army claims vessel carrying gas hit mine in Hormuz - Tasnim
+- 12/23 23:35 [financialjuice] MOO Imbalance S&P 500: +67 mln Nasdaq 100: -19 mln Dow 30: +11 mln Mag 7: -3 mln
+- 12/24 00:15 [financialjuice] French presidential election first round set for April 11. Second round on April 25 - Elysee
+- 12/24 00:20 [financialjuice] Crypto Fear & Greed Index: 10/100 - Extreme Fear
+- 12/24 00:20 [financialjuice] Fear & Greed Index: 52/100 - Neutral
+- 12/24 00:35 [financialjuice] EIA Weekly Inventories Report
+- 12/24 01:36 [financialjuice] ASML plans lobbying push against US AI chip bill that targeted Nvidia - CNBC. $NVDA $ASML
+- 12/24 01:38 [financialjuice] Specific change ASML is seeking concerns the company's ability to service its hundred-million-dollar machines - CNBC. $ASML $NVDA
