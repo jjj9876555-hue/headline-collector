@@ -7,36 +7,23 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近12時間
-生成: 2026-12-23 07:28 JST／対象: 12/22 19:28 〜 12/23 07:28 JST（時刻はすべて日本時間）
+生成: 2026-12-23 11:49 JST／対象: 12/22 23:49 〜 12/23 11:49 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 35 | 12/22 22:32 | 12/23 06:31 | ⚠ 95分（04:24→05:59） |
+| financialjuice | 23 | 12/23 00:09 | 12/23 11:42 | ⚠ 311分（06:31→11:42） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 35 行（統合前 35 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 23 行（統合前 23 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/22 22:32 [financialjuice] Bitmine announces formation of Post-Quantum Institutional Alliance. Bitmine: Alliance includes Bitmine, Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, ETHLabs, Fireblocks, Kraken.
-- 12/22 22:38 [financialjuice] China Semiconductor Association urges China to review tariff on US chip products.
-- 12/22 22:42 [financialjuice] Adviser to Iran's Supreme Leader: 'Terrorist' attack on Iranian nationals and interests in Iraq will not go unanswered - State Media
-- 12/22 22:57 [financialjuice] US Redbook YoY Actual 11.6% (Forecast -, Previous 9.8%)
-- 12/22 23:03 [financialjuice] Hegseth summoned to testify before Senate panel on Jan. 12 - NYT.
-- 12/22 23:03 [financialjuice] France keeps 2027 issuance target unchanged at record €340B net of buybacks, plans optional fourth monthly bond auction depending on demand - AFT.
-- 12/22 23:03 [financialjuice] Marvell LiquidSecurity 2 hardware security module receives NIST certification for post-quantum cryptography algorithms. $MRVL
-- 12/22 23:03 [financialjuice] Hegseth summoned to testify before Senate panel on Jan. 12 about the war against Iran - NYT.
-- 12/22 23:08 [financialjuice] METR: Amazon Ergo model poses loss-of-control risks no greater than most capable public frontier models - Website
-- 12/22 23:08 [financialjuice] METR believe its capabilities insufficient for severe loss of control risks - Website. $AMZN
-- 12/22 23:08 [financialjuice] METR: Not significantly more misaligned or harder to control than other public models - Website $AMZN
-- 12/22 23:09 [financialjuice] Sen. Reed to summon CENTCOM's Cooper to Senate hearing in January.
-- 12/22 23:33 [financialjuice] Google DeepMind: Security agent cut prompt injections by 3x. $GOOGL
 - 12/23 00:09 [financialjuice] US CB consumer Confidence December 2026 Report
 - 12/23 00:19 [financialjuice] Crypto Fear & Greed Index: 12/100 - Fear
 - 12/23 00:19 [financialjuice] Fear & Greed Index: 45/100 - Neutral
@@ -59,3 +46,4 @@
 - 12/23 06:04 [financialjuice] Nvidia chips found this year in Iranian drones - NYT.
 - 12/23 06:16 [financialjuice] Kyiv Mayor: Under Russian ballistic missile attack - AFP.
 - 12/23 06:31 [financialjuice] UKMTO gets a report of an incident involving a bulk carrier and forces.
+- 12/23 11:42 [financialjuice] Japan Government to Reclaim About ¥3.5 Trillion from Funds to Help Finance Next Fiscal Year's Budget, About ¥1 Trillion Likely for Defense - TV Asahi

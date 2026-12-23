@@ -1,5 +1,5 @@
 {
- "run_utc": "2026-12-22T22:28:11+00:00",
+ "run_utc": "2026-12-23T02:49:32+00:00",
  "sources": {
   "tg:WalterBloomberg": {
    "ok": false,
@@ -12,12 +12,12 @@
   "tg:FinancialJuice": {
    "ok": true,
    "fetched": 20,
-   "new": 9,
-   "oldest_jst": "2026-12-23 00:19",
-   "newest_jst": "2026-12-23 06:31"
+   "new": 1,
+   "oldest_jst": "2026-12-23 01:17",
+   "newest_jst": "2026-12-23 11:42"
   }
  },
- "stored": 42,
+ "stored": 43,
  "cme": null,
- "cme_detail": "20261222/F http 403"
+ "cme_detail": "20261223/F http 403"
 }

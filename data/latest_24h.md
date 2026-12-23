@@ -7,14 +7,14 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近24時間
-生成: 2026-12-23 07:28 JST／対象: 12/22 07:28 〜 12/23 07:28 JST（時刻はすべて日本時間）
+生成: 2026-12-23 11:49 JST／対象: 12/22 11:49 〜 12/23 11:49 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 42 | 12/22 10:42 | 12/23 06:31 | ⚠ 313分（10:42→15:56） |
+| financialjuice | 42 | 12/22 15:56 | 12/23 11:42 | ⚠ 311分（06:31→11:42） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
 - 統合後 42 行（統合前 42 件）。同文は1行にまとめ、アカウントを併記しています
@@ -24,7 +24,6 @@
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/22 10:42 [financialjuice] RBA Meeting Minutes Summary
 - 12/22 15:56 [financialjuice] Iran's Security Chief Rezaei on X: Iran's enemies have resorted to hasty assassinations, a painful revenge awaits them.
 - 12/22 15:56 [financialjuice] Bytedance, Alibaba, Tencent committed to buy Intel chips.
 - 12/22 16:05 [financialjuice] UK GDP QoQ Actual 0.6% (Forecast 0.7%, Previous 0.7%)
@@ -66,3 +65,4 @@
 - 12/23 06:04 [financialjuice] Nvidia chips found this year in Iranian drones - NYT.
 - 12/23 06:16 [financialjuice] Kyiv Mayor: Under Russian ballistic missile attack - AFP.
 - 12/23 06:31 [financialjuice] UKMTO gets a report of an incident involving a bulk carrier and forces.
+- 12/23 11:42 [financialjuice] Japan Government to Reclaim About ¥3.5 Trillion from Funds to Help Finance Next Fiscal Year's Budget, About ¥1 Trillion Likely for Defense - TV Asahi
