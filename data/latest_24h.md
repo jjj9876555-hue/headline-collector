@@ -7,29 +7,23 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近24時間
-生成: 2026-12-23 11:49 JST／対象: 12/22 11:49 〜 12/23 11:49 JST（時刻はすべて日本時間）
+生成: 2026-12-23 18:13 JST／対象: 12/22 18:13 〜 12/23 18:13 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 42 | 12/22 15:56 | 12/23 11:42 | ⚠ 311分（06:31→11:42） |
+| financialjuice | 39 | 12/22 22:32 | 12/23 16:42 | ⚠ 311分（06:31→11:42） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 42 行（統合前 42 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 39 行（統合前 39 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/22 15:56 [financialjuice] Iran's Security Chief Rezaei on X: Iran's enemies have resorted to hasty assassinations, a painful revenge awaits them.
-- 12/22 15:56 [financialjuice] Bytedance, Alibaba, Tencent committed to buy Intel chips.
-- 12/22 16:05 [financialjuice] UK GDP QoQ Actual 0.6% (Forecast 0.7%, Previous 0.7%)
-- 12/22 16:06 [financialjuice] UK GDP YoY Actual 1.8% (Forecast 1.9%, Previous 1.9%)
-- 12/22 16:06 [financialjuice] ASML: Congressional vote on MATCH Act does not in itself introduce immediate changes to ASML's operations Still intend to increase our capacity for DUV immersion in 2027 by 30%; continue to investigate increasing capacity for 2028 beyond th…
-- 12/22 18:02 [financialjuice] UKMTO gets report of incident 7nm southeast of Khor Fakkan, UAE.
 - 12/22 22:32 [financialjuice] Bitmine announces formation of Post-Quantum Institutional Alliance. Bitmine: Alliance includes Bitmine, Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, ETHLabs, Fireblocks, Kraken.
 - 12/22 22:38 [financialjuice] China Semiconductor Association urges China to review tariff on US chip products.
 - 12/22 22:42 [financialjuice] Adviser to Iran's Supreme Leader: 'Terrorist' attack on Iranian nationals and interests in Iraq will not go unanswered - State Media
@@ -66,3 +60,6 @@
 - 12/23 06:16 [financialjuice] Kyiv Mayor: Under Russian ballistic missile attack - AFP.
 - 12/23 06:31 [financialjuice] UKMTO gets a report of an incident involving a bulk carrier and forces.
 - 12/23 11:42 [financialjuice] Japan Government to Reclaim About ¥3.5 Trillion from Funds to Help Finance Next Fiscal Year's Budget, About ¥1 Trillion Likely for Defense - TV Asahi
+- 12/23 16:34 [financialjuice] Japan's debt-servicing costs said to hit record ¥34.7 trillion.
+- 12/23 16:34 [financialjuice] Japan to compile second supplementary budget of ¥14.1 trillion.
+- 12/23 16:42 [financialjuice] Iran claims two oil tankers hit mines near Hormuz - Press TV.
