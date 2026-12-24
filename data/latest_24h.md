@@ -7,44 +7,32 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近24時間
-生成: 2026-12-25 00:36 JST／対象: 12/24 00:36 〜 12/25 00:36 JST（時刻はすべて日本時間）
+生成: 2026-12-25 05:51 JST／対象: 12/24 05:51 〜 12/25 05:51 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 24 | 12/24 01:36 | 12/25 00:03 | ⚠ 870分（08:51→23:22） |
+| financialjuice | 12 | 12/24 05:53 | 12/25 04:56 | ⚠ 870分（08:51→23:22） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 24 行（統合前 25 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 12 行（統合前 12 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/24 01:36 [financialjuice] ASML plans lobbying push against US AI chip bill that targeted Nvidia - CNBC. $NVDA $ASML
-- 12/24 01:38 [financialjuice] Specific change ASML is seeking concerns the company's ability to service its hundred-million-dollar machines - CNBC. $ASML $NVDA
-- 12/24 01:41 [financialjuice] US plans for possible Cuba strikes - NYT.
-- 12/24 02:01 [financialjuice] EIA Weekly Natural Gas Report
-- 12/24 02:19 [financialjuice] Senator asks if Nvidia received tax breaks on Megaspeed sales. $NVDA
-- 12/24 02:29 [financialjuice] Iraqi investigative committee: Established that the attacks on tankers were not launched from within Iraqi territory - State News Agency.
-- 12/24 03:05 [financialjuice] US 5Yr Note Auction High Yield 2.712% Bid-to-Cover 2.62 Sells $24 bln Primary dealers take 4.68% Direct 23.02% Indirect 72.31% Awards 28.36% of bids at high
-- 12/24 03:20 [financialjuice] Oil export operations through Iraq's southern terminals continue despite attacks on tankers - Oil and Port Sources
-- 12/24 03:35 [financialjuice] BoC Meeting Minutes: Governing Council members no longer expected inflation to continue rising in 2026. Ahead of Bank of Canada's Oct 28 rate announcement, GC members reached a clear consensus to raise the policy rate to 2.75% Near-term inf…
-- 12/24 03:35 [financialjuice] BoC Meeting Minutes
-- 12/24 03:35 [financialjuice] US money-market fund assets up $54.1b for week ended Dec. 22 - iMoneyNet
-- 12/24 03:50 [financialjuice] Trump to Israel's N12 News: Israel's PM Eisenkot is the same as Bibi when it comes to Iran.
-- 12/24 03:55 [financialjuice] National Security Advisor Allon will arrive in Washington in the coming weeks for talks with his counterparts - Israel's N12 News
-- 12/24 03:55 [financialjuice] Senior Israeli official: Parties intend to formulate a joint action plan and move forward from there - Israel's N12 News
-- 12/24 04:37 [financialjuice] NYMEX WTI crude futures settle at $81.29 a barrel, down $3.05, 3.62%
-- 12/24 04:37 [financialjuice] Zelenskiy: Ukraine has proposed to Trump administration extending Ukraine-Russia ceasefire beyond January 8 - Axios
-- 12/24 04:37 [financialjuice] Trump: Asked Russia not to attack Ukraine; asked Russians not to escalate before Christmas - Axios
-- 12/24 04:43 [financialjuice] Brent crude futures settle at $90.65/bbl, down $3.25, 3.46%
 - 12/24 05:53 [financialjuice] ❗ US Treasury's Bessent: US and China have agreed to a six-month extension of the Busan agreement to July 10th, 2027.
 - 12/24 08:21 [financialjuice] FinancialJuice Urdu, and 18 other languages now LIVE on
 - 12/24 08:31 [financialjuice] South Korea's Foreign Minister to Rubio: Korea's recent trade surplus is not due to unfair trade practices - Korean Foreign Ministry
 - 12/24 08:51 [financialjuice] Japan FY2027 JGB sales will total 168.5 trillion yen, unchanged from initial FY2026 budget - Sources
 - 12/24 23:22 [financialjuice] Michael Burry buys Broadcom, says it is 'natural winner' as Nvidia's reign fades - CNBC. $AVGO $NVDA
 - 12/25 00:03 [financialjuice] US 4-Week Bill Auction High Yield 4.165% Bid-to-cover 2.89 Sells $90 bln Awards 81.32% of bids at high
+- 12/25 01:11 [financialjuice] Putin: Ceasefire is being respected as a whole
+- 12/25 02:53 [financialjuice] MOC Imbalance S&P 500: -949 mln Nasdaq 100: -255 mln Dow 30: -285 mln Mag 7: -175 mln
+- 12/25 03:34 [financialjuice] Total money market funds rose by $13.45b for week ended Dec. 23rd - ICI
+- 12/25 03:34 [financialjuice] NYMEX Nat Gas January futures settle at $3.4440/MMBTU NYMEX WTI crude February futures settle at $80.93 a barrel, down 36 cents, 0.44% NYMEX diesel January futures settle at $3.1600 a gallon NYMEX gasoline January futures settle at $2.4180 …
+- 12/25 04:56 [financialjuice] China repeats call for US to stop 'politicizing and weaponizing' trade and tech issues and halt the legislation process - Chinese Embassy in Washington Otherwise China will respond with resolute countermeasures.
+- 12/25 04:56 [financialjuice] US Treasury Secretary Bessent: Iran is lying about tankers hitting mines in Hormuz US Treasury Secretary Bessent: The Strait of Hormuz is open for all except Iran.

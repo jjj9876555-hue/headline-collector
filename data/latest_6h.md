@@ -7,22 +7,27 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近6時間
-生成: 2026-12-25 00:36 JST／対象: 12/24 18:36 〜 12/25 00:36 JST（時刻はすべて日本時間）
+生成: 2026-12-25 05:51 JST／対象: 12/24 23:51 〜 12/25 05:51 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 2 | 12/24 23:22 | 12/25 00:03 | 41分（23:22→00:03） |
+| financialjuice | 7 | 12/25 00:03 | 12/25 04:56 | ⚠ 101分（01:11→02:53） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 2 行（統合前 2 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 7 行（統合前 7 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/24 23:22 [financialjuice] Michael Burry buys Broadcom, says it is 'natural winner' as Nvidia's reign fades - CNBC. $AVGO $NVDA
 - 12/25 00:03 [financialjuice] US 4-Week Bill Auction High Yield 4.165% Bid-to-cover 2.89 Sells $90 bln Awards 81.32% of bids at high
+- 12/25 01:11 [financialjuice] Putin: Ceasefire is being respected as a whole
+- 12/25 02:53 [financialjuice] MOC Imbalance S&P 500: -949 mln Nasdaq 100: -255 mln Dow 30: -285 mln Mag 7: -175 mln
+- 12/25 03:34 [financialjuice] Total money market funds rose by $13.45b for week ended Dec. 23rd - ICI
+- 12/25 03:34 [financialjuice] NYMEX Nat Gas January futures settle at $3.4440/MMBTU NYMEX WTI crude February futures settle at $80.93 a barrel, down 36 cents, 0.44% NYMEX diesel January futures settle at $3.1600 a gallon NYMEX gasoline January futures settle at $2.4180 …
+- 12/25 04:56 [financialjuice] China repeats call for US to stop 'politicizing and weaponizing' trade and tech issues and halt the legislation process - Chinese Embassy in Washington Otherwise China will respond with resolute countermeasures.
+- 12/25 04:56 [financialjuice] US Treasury Secretary Bessent: Iran is lying about tankers hitting mines in Hormuz US Treasury Secretary Bessent: The Strait of Hormuz is open for all except Iran.
