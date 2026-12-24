@@ -7,48 +7,23 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近12時間
-生成: 2026-12-24 10:49 JST／対象: 12/23 22:49 〜 12/24 10:49 JST（時刻はすべて日本時間）
+生成: 2026-12-24 16:56 JST／対象: 12/24 04:56 〜 12/24 16:56 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 29 | 12/23 23:23 | 12/24 08:51 | ⚠ 147分（05:53→08:21） |
+| financialjuice | 4 | 12/24 05:53 | 12/24 08:51 | ⚠ 147分（05:53→08:21） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 29 行（統合前 30 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 4 行（統合前 4 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/23 23:23 [financialjuice] Finland Air Force: Declines to comment on country of origin of object shot down in Finnish airspace.
-- 12/23 23:23 [financialjuice] Iran army claims vessel carrying gas hit mine in Hormuz - Tasnim
-- 12/23 23:35 [financialjuice] MOO Imbalance S&P 500: +67 mln Nasdaq 100: -19 mln Dow 30: +11 mln Mag 7: -3 mln
-- 12/24 00:15 [financialjuice] French presidential election first round set for April 11. Second round on April 25 - Elysee
-- 12/24 00:20 [financialjuice] Crypto Fear & Greed Index: 10/100 - Extreme Fear
-- 12/24 00:20 [financialjuice] Fear & Greed Index: 52/100 - Neutral
-- 12/24 00:35 [financialjuice] EIA Weekly Inventories Report
-- 12/24 01:36 [financialjuice] ASML plans lobbying push against US AI chip bill that targeted Nvidia - CNBC. $NVDA $ASML
-- 12/24 01:38 [financialjuice] Specific change ASML is seeking concerns the company's ability to service its hundred-million-dollar machines - CNBC. $ASML $NVDA
-- 12/24 01:41 [financialjuice] US plans for possible Cuba strikes - NYT.
-- 12/24 02:01 [financialjuice] EIA Weekly Natural Gas Report
-- 12/24 02:19 [financialjuice] Senator asks if Nvidia received tax breaks on Megaspeed sales. $NVDA
-- 12/24 02:29 [financialjuice] Iraqi investigative committee: Established that the attacks on tankers were not launched from within Iraqi territory - State News Agency.
-- 12/24 03:05 [financialjuice] US 5Yr Note Auction High Yield 2.712% Bid-to-Cover 2.62 Sells $24 bln Primary dealers take 4.68% Direct 23.02% Indirect 72.31% Awards 28.36% of bids at high
-- 12/24 03:20 [financialjuice] Oil export operations through Iraq's southern terminals continue despite attacks on tankers - Oil and Port Sources
-- 12/24 03:35 [financialjuice] BoC Meeting Minutes: Governing Council members no longer expected inflation to continue rising in 2026. Ahead of Bank of Canada's Oct 28 rate announcement, GC members reached a clear consensus to raise the policy rate to 2.75% Near-term inf…
-- 12/24 03:35 [financialjuice] BoC Meeting Minutes
-- 12/24 03:35 [financialjuice] US money-market fund assets up $54.1b for week ended Dec. 22 - iMoneyNet
-- 12/24 03:50 [financialjuice] Trump to Israel's N12 News: Israel's PM Eisenkot is the same as Bibi when it comes to Iran.
-- 12/24 03:55 [financialjuice] National Security Advisor Allon will arrive in Washington in the coming weeks for talks with his counterparts - Israel's N12 News
-- 12/24 03:55 [financialjuice] Senior Israeli official: Parties intend to formulate a joint action plan and move forward from there - Israel's N12 News
-- 12/24 04:37 [financialjuice] NYMEX WTI crude futures settle at $81.29 a barrel, down $3.05, 3.62%
-- 12/24 04:37 [financialjuice] Zelenskiy: Ukraine has proposed to Trump administration extending Ukraine-Russia ceasefire beyond January 8 - Axios
-- 12/24 04:37 [financialjuice] Trump: Asked Russia not to attack Ukraine; asked Russians not to escalate before Christmas - Axios
-- 12/24 04:43 [financialjuice] Brent crude futures settle at $90.65/bbl, down $3.25, 3.46%
 - 12/24 05:53 [financialjuice] ❗ US Treasury's Bessent: US and China have agreed to a six-month extension of the Busan agreement to July 10th, 2027.
 - 12/24 08:21 [financialjuice] FinancialJuice Urdu, and 18 other languages now LIVE on
 - 12/24 08:31 [financialjuice] South Korea's Foreign Minister to Rubio: Korea's recent trade surplus is not due to unfair trade practices - Korean Foreign Ministry

@@ -7,27 +7,23 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近24時間
-生成: 2026-12-24 10:49 JST／対象: 12/23 10:49 〜 12/24 10:49 JST（時刻はすべて日本時間）
+生成: 2026-12-24 16:56 JST／対象: 12/23 16:56 〜 12/24 16:56 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 33 | 12/23 11:42 | 12/24 08:51 | ⚠ 401分（16:42→23:23） |
+| financialjuice | 29 | 12/23 23:23 | 12/24 08:51 | ⚠ 147分（05:53→08:21） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 33 行（統合前 34 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 29 行（統合前 30 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/23 11:42 [financialjuice] Japan Government to Reclaim About ¥3.5 Trillion from Funds to Help Finance Next Fiscal Year's Budget, About ¥1 Trillion Likely for Defense - TV Asahi
-- 12/23 16:34 [financialjuice] Japan's debt-servicing costs said to hit record ¥34.7 trillion.
-- 12/23 16:34 [financialjuice] Japan to compile second supplementary budget of ¥14.1 trillion.
-- 12/23 16:42 [financialjuice] Iran claims two oil tankers hit mines near Hormuz - Press TV.
 - 12/23 23:23 [financialjuice] Finland Air Force: Declines to comment on country of origin of object shot down in Finnish airspace.
 - 12/23 23:23 [financialjuice] Iran army claims vessel carrying gas hit mine in Hormuz - Tasnim
 - 12/23 23:35 [financialjuice] MOO Imbalance S&P 500: +67 mln Nasdaq 100: -19 mln Dow 30: +11 mln Mag 7: -3 mln
