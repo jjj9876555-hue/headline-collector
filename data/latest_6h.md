@@ -7,21 +7,22 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近6時間
-生成: 2026-12-24 16:56 JST／対象: 12/24 10:56 〜 12/24 16:56 JST（時刻はすべて日本時間）
+生成: 2026-12-25 00:36 JST／対象: 12/24 18:36 〜 12/25 00:36 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 0 | - | - | - |
+| financialjuice | 2 | 12/24 23:22 | 12/25 00:03 | 41分（23:22→00:03） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 0 行（統合前 0 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 2 行（統合前 2 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-（この時間帯の取得なし）
+- 12/24 23:22 [financialjuice] Michael Burry buys Broadcom, says it is 'natural winner' as Nvidia's reign fades - CNBC. $AVGO $NVDA
+- 12/25 00:03 [financialjuice] US 4-Week Bill Auction High Yield 4.165% Bid-to-cover 2.89 Sells $90 bln Awards 81.32% of bids at high

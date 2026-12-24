@@ -7,30 +7,23 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近24時間
-生成: 2026-12-24 16:56 JST／対象: 12/23 16:56 〜 12/24 16:56 JST（時刻はすべて日本時間）
+生成: 2026-12-25 00:36 JST／対象: 12/24 00:36 〜 12/25 00:36 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 29 | 12/23 23:23 | 12/24 08:51 | ⚠ 147分（05:53→08:21） |
+| financialjuice | 24 | 12/24 01:36 | 12/25 00:03 | ⚠ 870分（08:51→23:22） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 29 行（統合前 30 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 24 行（統合前 25 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/23 23:23 [financialjuice] Finland Air Force: Declines to comment on country of origin of object shot down in Finnish airspace.
-- 12/23 23:23 [financialjuice] Iran army claims vessel carrying gas hit mine in Hormuz - Tasnim
-- 12/23 23:35 [financialjuice] MOO Imbalance S&P 500: +67 mln Nasdaq 100: -19 mln Dow 30: +11 mln Mag 7: -3 mln
-- 12/24 00:15 [financialjuice] French presidential election first round set for April 11. Second round on April 25 - Elysee
-- 12/24 00:20 [financialjuice] Crypto Fear & Greed Index: 10/100 - Extreme Fear
-- 12/24 00:20 [financialjuice] Fear & Greed Index: 52/100 - Neutral
-- 12/24 00:35 [financialjuice] EIA Weekly Inventories Report
 - 12/24 01:36 [financialjuice] ASML plans lobbying push against US AI chip bill that targeted Nvidia - CNBC. $NVDA $ASML
 - 12/24 01:38 [financialjuice] Specific change ASML is seeking concerns the company's ability to service its hundred-million-dollar machines - CNBC. $ASML $NVDA
 - 12/24 01:41 [financialjuice] US plans for possible Cuba strikes - NYT.
@@ -53,3 +46,5 @@
 - 12/24 08:21 [financialjuice] FinancialJuice Urdu, and 18 other languages now LIVE on
 - 12/24 08:31 [financialjuice] South Korea's Foreign Minister to Rubio: Korea's recent trade surplus is not due to unfair trade practices - Korean Foreign Ministry
 - 12/24 08:51 [financialjuice] Japan FY2027 JGB sales will total 168.5 trillion yen, unchanged from initial FY2026 budget - Sources
+- 12/24 23:22 [financialjuice] Michael Burry buys Broadcom, says it is 'natural winner' as Nvidia's reign fades - CNBC. $AVGO $NVDA
+- 12/25 00:03 [financialjuice] US 4-Week Bill Auction High Yield 4.165% Bid-to-cover 2.89 Sells $90 bln Awards 81.32% of bids at high
