@@ -7,17 +7,17 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近12時間
-生成: 2026-12-24 06:34 JST／対象: 12/23 18:34 〜 12/24 06:34 JST（時刻はすべて日本時間）
+生成: 2026-12-24 10:49 JST／対象: 12/23 22:49 〜 12/24 10:49 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 26 | 12/23 23:23 | 12/24 05:53 | ⚠ 69分（04:43→05:53） |
+| financialjuice | 29 | 12/23 23:23 | 12/24 08:51 | ⚠ 147分（05:53→08:21） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 26 行（統合前 27 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 29 行（統合前 30 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
@@ -50,3 +50,6 @@
 - 12/24 04:37 [financialjuice] Trump: Asked Russia not to attack Ukraine; asked Russians not to escalate before Christmas - Axios
 - 12/24 04:43 [financialjuice] Brent crude futures settle at $90.65/bbl, down $3.25, 3.46%
 - 12/24 05:53 [financialjuice] ❗ US Treasury's Bessent: US and China have agreed to a six-month extension of the Busan agreement to July 10th, 2027.
+- 12/24 08:21 [financialjuice] FinancialJuice Urdu, and 18 other languages now LIVE on
+- 12/24 08:31 [financialjuice] South Korea's Foreign Minister to Rubio: Korea's recent trade surplus is not due to unfair trade practices - Korean Foreign Ministry
+- 12/24 08:51 [financialjuice] Japan FY2027 JGB sales will total 168.5 trillion yen, unchanged from initial FY2026 budget - Sources
