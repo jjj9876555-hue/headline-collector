@@ -7,14 +7,14 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近24時間
-生成: 2026-12-25 16:34 JST／対象: 12/24 16:34 〜 12/25 16:34 JST（時刻はすべて日本時間）
+生成: 2026-12-26 00:07 JST／対象: 12/25 00:07 〜 12/26 00:07 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 10 | 12/24 23:22 | 12/25 09:20 | ⚠ 146分（04:56→07:23） |
+| financialjuice | 10 | 12/25 01:11 | 12/25 21:43 | ⚠ 740分（09:20→21:41） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
 - 統合後 10 行（統合前 10 件）。同文は1行にまとめ、アカウントを併記しています
@@ -24,8 +24,6 @@
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/24 23:22 [financialjuice] Michael Burry buys Broadcom, says it is 'natural winner' as Nvidia's reign fades - CNBC. $AVGO $NVDA
-- 12/25 00:03 [financialjuice] US 4-Week Bill Auction High Yield 4.165% Bid-to-cover 2.89 Sells $90 bln Awards 81.32% of bids at high
 - 12/25 01:11 [financialjuice] Putin: Ceasefire is being respected as a whole
 - 12/25 02:53 [financialjuice] MOC Imbalance S&P 500: -949 mln Nasdaq 100: -255 mln Dow 30: -285 mln Mag 7: -175 mln
 - 12/25 03:34 [financialjuice] Total money market funds rose by $13.45b for week ended Dec. 23rd - ICI
@@ -34,3 +32,5 @@
 - 12/25 04:56 [financialjuice] US Treasury Secretary Bessent: Iran is lying about tankers hitting mines in Hormuz US Treasury Secretary Bessent: The Strait of Hormuz is open for all except Iran.
 - 12/25 07:23 [financialjuice] Trump: Will read bill restricting China's access to AI chips tonight, will be signing it
 - 12/25 09:20 [financialjuice] Trump: Have just signed documents imposing a 100% tariff on anthracite coal imports that will make our coal mines boom
+- 12/25 21:41 [financialjuice] China Commerce Ministry: Firmly opposes US 2026 Export Control Modernization Act, will take resolute countermeasures If implemented, legislation will cause huge shocks and chaos in global supply chains
+- 12/25 21:43 [financialjuice] Iran designates Australian Navy as 'terrorist organisation' after Australia's similar move against the IRGC - Foreign Ministry
