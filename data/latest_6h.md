@@ -7,24 +7,21 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近6時間
-生成: 2026-12-25 09:55 JST／対象: 12/25 03:55 〜 12/25 09:55 JST（時刻はすべて日本時間）
+生成: 2026-12-25 16:34 JST／対象: 12/25 10:34 〜 12/25 16:34 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 4 | 12/25 04:56 | 12/25 09:20 | ⚠ 146分（04:56→07:23） |
+| financialjuice | 0 | - | - | - |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 4 行（統合前 4 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 0 行（統合前 0 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/25 04:56 [financialjuice] China repeats call for US to stop 'politicizing and weaponizing' trade and tech issues and halt the legislation process - Chinese Embassy in Washington Otherwise China will respond with resolute countermeasures.
-- 12/25 04:56 [financialjuice] US Treasury Secretary Bessent: Iran is lying about tankers hitting mines in Hormuz US Treasury Secretary Bessent: The Strait of Hormuz is open for all except Iran.
-- 12/25 07:23 [financialjuice] Trump: Will read bill restricting China's access to AI chips tonight, will be signing it
-- 12/25 09:20 [financialjuice] Trump: Have just signed documents imposing a 100% tariff on anthracite coal imports that will make our coal mines boom
+（この時間帯の取得なし）
