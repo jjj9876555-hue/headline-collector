@@ -7,24 +7,22 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近24時間
-生成: 2026-12-26 05:31 JST／対象: 12/25 05:31 〜 12/26 05:31 JST（時刻はすべて日本時間）
+生成: 2026-12-26 09:29 JST／対象: 12/25 09:29 〜 12/26 09:29 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 4 | 12/25 07:23 | 12/25 21:43 | ⚠ 740分（09:20→21:41） |
+| financialjuice | 2 | 12/25 21:41 | 12/25 21:43 | 2分（21:41→21:43） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 4 行（統合前 4 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 2 行（統合前 2 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/25 07:23 [financialjuice] Trump: Will read bill restricting China's access to AI chips tonight, will be signing it
-- 12/25 09:20 [financialjuice] Trump: Have just signed documents imposing a 100% tariff on anthracite coal imports that will make our coal mines boom
 - 12/25 21:41 [financialjuice] China Commerce Ministry: Firmly opposes US 2026 Export Control Modernization Act, will take resolute countermeasures If implemented, legislation will cause huge shocks and chaos in global supply chains
 - 12/25 21:43 [financialjuice] Iran designates Australian Navy as 'terrorist organisation' after Australia's similar move against the IRGC - Foreign Ministry
