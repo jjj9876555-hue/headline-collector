@@ -1,5 +1,5 @@
 {
- "run_utc": "2026-12-27T01:29:34+00:00",
+ "run_utc": "2026-12-27T07:41:56+00:00",
  "sources": {
   "tg:WalterBloomberg": {
    "ok": false,
@@ -12,7 +12,7 @@
   "tg:FinancialJuice": {
    "ok": true,
    "fetched": 20,
-   "new": 4,
+   "new": 5,
    "oldest_jst": "2026-12-24 04:37",
    "newest_jst": "2026-12-27 08:34"
   }
