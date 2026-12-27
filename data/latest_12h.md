@@ -7,17 +7,17 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近12時間
-生成: 2026-12-27 07:11 JST／対象: 12/26 19:11 〜 12/27 07:11 JST（時刻はすべて日本時間）
+生成: 2026-12-27 10:29 JST／対象: 12/26 22:29 〜 12/27 10:29 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 2 | 12/26 23:12 | 12/27 04:36 | ⚠ 324分（23:12→04:36） |
+| financialjuice | 3 | 12/26 23:12 | 12/27 08:34 | ⚠ 324分（23:12→04:36） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 2 行（統合前 2 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 3 行（統合前 3 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
@@ -26,3 +26,4 @@
 ## ヘッドライン（時刻順）
 - 12/26 23:12 [financialjuice] Iraqi Interior Minister orders deployment of security forces across Baghdad, tightening of security measures Iraq Defence Ministry: Will firmly confront any threat to Iraq's security and the safety of its citizens - State News Agency
 - 12/27 04:36 [financialjuice] Polish Army: Russian UAV breached Polish airspace at 19:24 Preliminary findings suggest the object most likely entered as a result of the impact of Ukrainian electronic warfare measures
+- 12/27 08:34 [financialjuice] SK Hynix: Begins mass production of HBM4E
