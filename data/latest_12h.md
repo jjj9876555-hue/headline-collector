@@ -7,47 +7,23 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近12時間
-生成: 2026-12-29 12:17 JST／対象: 12/29 00:17 〜 12/29 12:17 JST（時刻はすべて日本時間）
+生成: 2026-12-29 20:21 JST／対象: 12/29 08:21 〜 12/29 20:21 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 65 | 12/29 00:18 | 12/29 11:13 | ⚠ 112分（05:50→07:43） |
+| financialjuice | 56 | 12/29 08:32 | 12/29 20:19 | ⚠ 127分（17:41→19:49） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 65 行（統合前 65 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 56 行（統合前 56 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/29 00:18 [financialjuice] Trump: If Cuba doesn't satisfy us, we're not finished
-- 12/29 00:21 [financialjuice] Trump on Cuba: Can't be confident we got every last drone.
-- 12/29 00:23 [financialjuice] Trump on Cuba: We may go 'all the way'
-- 12/29 00:23 [financialjuice] Trump: Strategically we didn't have to 'go all the way'.
-- 12/29 00:30 [financialjuice] Trump: Haven't seen activity at Iran's Pickaxe Mountain
-- 12/29 00:31 [financialjuice] DALLAS FED MFG. BUS. INDEX ACTUAL -1.9 (FORECAST 5, PREVIOUS 6.80) $MACRO
-- 12/29 00:35 [financialjuice] Trump on Cuba: Phase one starts now, but it's not the end
-- 12/29 00:40 [financialjuice] Trump ends news conference on Cuba
-- 12/29 01:31 [financialjuice] Treasury WI 2-year yield about 4.86% before $69 billion auction.
-- 12/29 01:32 [financialjuice] US 2-YEAR NOTE HIGH YIELD ACTUAL 4.864% (FORECAST -, PREVIOUS 4.700%) $MACRO US 6-MONTH BILL HIGH YIELD ACTUAL 4.51% (FORECAST -, PREVIOUS 4.500%) $MACRO US 6-MONTH BILL BID-TO-COVER ACTUAL 3.02 (FORECAST -, PREVIOUS 2.690) $MACRO
-- 12/29 01:32 [financialjuice] US 2-YEAR NOTE BID-TO-COVER ACTUAL 2.47 (FORECAST -, PREVIOUS 2.650) $MACRO
-- 12/29 02:16 [financialjuice] Sen. Coons: Will call Rubio to testify in January before Senate panel
-- 12/29 02:45 [financialjuice] Fed bids for 5-year notes total $6.9 bln.
-- 12/29 02:45 [financialjuice] Fed bids for 3-month bills total $8.9 bln.
-- 12/29 03:00 [financialjuice] Treasury WI 5-year yield 4.880% before $70 billion auction.
-- 12/29 03:02 [financialjuice] US 3-MONTH BILL BID-TO-COVER ACTUAL 2.92 (FORECAST -, PREVIOUS 2.820) $MACRO US 3-MONTH BILL HIGH YIELD ACTUAL 4.365% (FORECAST -, PREVIOUS 4.345%) $MACRO US 5-YEAR NOTE HIGH YIELD ACTUAL 4.888% (FORECAST -, PREVIOUS 4.719%) $MACRO
-- 12/29 03:02 [financialjuice] US 5-YEAR NOTE BID-TO-COVER ACTUAL 2.26 (FORECAST -, PREVIOUS 2.370) $MACRO
-- 12/29 03:29 [financialjuice] Cuba's Diaz-Canel: Cuba willing to establish constructive dialogue with US
-- 12/29 04:31 [financialjuice] NYMEX WTI crude futures settle at $79.89 a barrel, down $1.04, 1.29%
-- 12/29 04:31 [financialjuice] NYMEX diesel Jan. futures settle at $3.1516 a gallon
-- 12/29 04:32 [financialjuice] NYMEX gasoline Jan. futures settle at $2.4168 a gallon
-- 12/29 04:32 [financialjuice] NYMEX Nat Gas Jan. futures settle at $2.9870/MMBTU
-- 12/29 05:50 [financialjuice] ❗ MOC IMBALANCE S&P 500: -1158.5 MLN NASDAQ 100: 75.3 MLN DOW 30: -633.7 MLN MAG 7: -142.5 MLN $MACRO
-- 12/29 07:43 [financialjuice] Yemen's Houthi-run Saba news agency: At least 10 killed in Saudi strike on Yemen's Mocha, no immediate Riyadh response
 - 12/29 08:32 [financialjuice] U.S. Central Command: destroyed iranian sea drone suspected of planting mines in Strait of Hormuz
 - 12/29 08:53 [financialjuice] American Airlines suspends flights to Cuba through January 1 amid US military strikes
 - 12/29 09:20 [financialjuice] China PBOC likely to set yuan midpoint at 6.6821 per dollar: estimate
@@ -89,3 +65,18 @@
 - 12/29 11:11 [financialjuice] China's foreign minister: persistently pursue solutions to hotspot issues, with Chinese characteristics
 - 12/29 11:12 [financialjuice] China's foreign minister: we will enhance quality and impact of personnel protection
 - 12/29 11:13 [financialjuice] China's foreign minister: boost collaboration with law enforcement and security agencies
+- 12/29 13:20 [financialjuice] US State Dept: rethink travel to Cuba over unrest, crime, unreliable power and US travel ban
+- 12/29 13:28 [financialjuice] One Indian sailor killed in drone strike on Antigua & Barbuda-flagged ship on Dec. 28: India shipping minister
+- 12/29 14:02 [financialjuice] Kingdom Holding: disposed shares in Citigroup, Meta Platforms, Uber, Lyft, JD.com , Alibaba, Baidu, Tencent, Didi, Rio Tinto, BHP, Telefonica
+- 12/29 15:00 [financialjuice] Russia S&P Global December manufacturing PMI at 51.9 Versus 48.9 in November
+- 12/29 17:01 [financialjuice] Currency Strength Chart: Strongest: JPY, AUD, USD, GBP, CHF, EUR, NZD, CAD - Weakest
+- 12/29 17:27 [financialjuice] UK Foreign Secretary: UK not going to be involved in military action vs Cuba.
+- 12/29 17:41 [financialjuice] Iran's Foreign Minister: Misunderstandings occurred between Tehran and baghdad but Iran's position is clear - State Media.
+- 12/29 19:49 [financialjuice] China to improve approaches on consumer goods trade-in
+- 12/29 20:03 [financialjuice] Brazil Dec. IGP-M price gauge increases 6.73% y/y; est. 6.66% Brazil Dec. IGP-M price index climbs 0.43% m/m; est. 0.37%
+- 12/29 20:06 [financialjuice] Xinyi Solar joint announcement: renewal of connected transactions’ 2026 sales framework agreements
+- 12/29 20:10 [financialjuice] Tusk: drone that crashed in Poland was Russian Polish Premier Tusk addresses audience in Warsaw
+- 12/29 20:10 [financialjuice] Poland to provide evidence of drone incident to Russia: Tusk
+- 12/29 20:14 [financialjuice] Tusk expresses concern that Russia aims to divide NATO members
+- 12/29 20:18 [financialjuice] Tusk: Poland prepared to host US military base at any time
+- 12/29 20:19 [financialjuice] Diaz-Canel holds phone call with Sheinbaum

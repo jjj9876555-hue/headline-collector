@@ -7,54 +7,23 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近24時間
-生成: 2026-12-29 12:17 JST／対象: 12/28 12:17 〜 12/29 12:17 JST（時刻はすべて日本時間）
+生成: 2026-12-29 20:21 JST／対象: 12/28 20:21 〜 12/29 20:21 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 136 | 12/28 17:39 | 12/29 11:13 | ⚠ 112分（05:50→07:43） |
+| financialjuice | 120 | 12/28 20:41 | 12/29 20:19 | ⚠ 127分（17:41→19:49） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 136 行（統合前 136 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 120 行（統合前 120 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/28 17:39 [financialjuice] Trump: The US is not looking to strike Cuba again - WSJ
-- 12/28 17:42 [financialjuice] Trump cautioned that the US' posture could change if Cuba attempted to retaliate. If there is a response, which there shouldn't be - WSJ
-- 12/28 17:42 [financialjuice] Iran's state TV cites a security official as saying that a letter from the US requesting negotiations with Iran was sent to Iran through Qatar, the UAE, and Iraq
-- 12/28 17:43 [financialjuice] Iran's state TV citing security official: Negotiations will begin, and the Strait of Hormuz will be reopened if Iran's seven conditions are met
-- 12/28 17:48 [financialjuice] Trump administration expected to hold news briefing on US strike in Cuba on Monday morning from Mar-a-Lago - US official
-- 12/28 17:48 [financialjuice] Trump tells Fox Cuba had ‘a lot of torpedoes and big ones'
-- 12/28 17:49 [financialjuice] Trump: The strike on Cuba does not involve ground troops - NYT
-- 12/28 17:53 [financialjuice] The US was in touch with Cuba leaders hours before strikes - WSJ citing phone interview with Trump
-- 12/28 18:03 [financialjuice] US ready to engage in talks with Cuba - Trump tells Politico
-- 12/28 18:10 [financialjuice] Trump: Cuba is ‘ready to talk’ following US military strikes - Politico
-- 12/28 18:10 [financialjuice] Iran: No extraordinary development with regard to talks
-- 12/28 18:10 [financialjuice] Kremlin aide: US strike on Cuba could affect Russia-US relations to some degree
-- 12/28 18:19 [financialjuice] Japan's PM Takaichi: Gathering information about US strike on Cuba
-- 12/28 18:19 [financialjuice] Japan's PM Takaichi: No plans for phone call with President Trump
-- 12/28 18:48 [financialjuice] Russian Foreign Ministry: US strike on Cuba violated international law
-- 12/28 18:48 [financialjuice] Russian Foreign Ministry: US strike was irresponsible and aimed at undermining stability and security in Latin America
-- 12/28 18:49 [financialjuice] Russia: US wants EU in Ukraine talks, stalling next round - IFX
-- 12/28 18:49 [financialjuice] Russian Foreign Ministry: It's clear the US wants to destroy Cuba's political system
-- 12/28 19:14 [financialjuice] Deputy PM Tajani: Italy says the US should cease Cuba attacks
-- 12/28 19:22 [financialjuice] Cuban Foreign Ministry: US attack on Cuba is an unjustified act of aggression and a flagrant violation of international law and the Charter of the United Nations
-- 12/28 19:34 [financialjuice] Cuba does not represent any threat to the US - Foreign Ministry
-- 12/28 20:05 [financialjuice] China condemns the US for attacking Cuba
-- 12/28 20:07 [financialjuice] Cuba's Díaz-Canel: It was a limited strike that left one person injured, and units of the Cuban fire department extinguished the small fire
-- 12/28 20:07 [financialjuice] Cuba's Díaz-Canel: Armed forces remain ready to repel any aggression
-- 12/28 20:08 [financialjuice] Cuba's Díaz-Canel: Pretext used by the US government is false
-- 12/28 20:08 [financialjuice] Cuba's Díaz-Canel: Cuba has neither acquired nor developed offensive weapons to attack US territory, and it will not do so in the future
-- 12/28 20:09 [financialjuice] Cuba's Díaz-Cané: Cuba will not renounce its sovereign right to defend itself and to take all legitimate measures to do so
-- 12/28 20:10 [financialjuice] Cuba's Díaz-Canel: Cuba warns the American people that their government is trying to drag them into another war that will cause massive loss of life
-- 12/28 20:10 [financialjuice] Diaz-Canel: Cuba won't renounce its right to defend itself
-- 12/28 20:11 [financialjuice] Cuba's Díaz-Canel: Cuba will do everything possible to avoid a military escalation
-- 12/28 20:11 [financialjuice] Cuba's Díaz-Cané: Cuba calls on the UN to fulfill its duty to preserve international peace and security, and on the international community to defend Cuba
 - 12/28 20:41 [financialjuice] France’s President Macron: Military action in Cuba in violation of international law
 - 12/28 20:42 [financialjuice] France’s President Macron: US strikes against Cuba are a violation of international law
 - 12/28 20:43 [financialjuice] France’s President Macron: Condemns US strikes against Cuba
@@ -160,3 +129,18 @@
 - 12/29 11:11 [financialjuice] China's foreign minister: persistently pursue solutions to hotspot issues, with Chinese characteristics
 - 12/29 11:12 [financialjuice] China's foreign minister: we will enhance quality and impact of personnel protection
 - 12/29 11:13 [financialjuice] China's foreign minister: boost collaboration with law enforcement and security agencies
+- 12/29 13:20 [financialjuice] US State Dept: rethink travel to Cuba over unrest, crime, unreliable power and US travel ban
+- 12/29 13:28 [financialjuice] One Indian sailor killed in drone strike on Antigua & Barbuda-flagged ship on Dec. 28: India shipping minister
+- 12/29 14:02 [financialjuice] Kingdom Holding: disposed shares in Citigroup, Meta Platforms, Uber, Lyft, JD.com , Alibaba, Baidu, Tencent, Didi, Rio Tinto, BHP, Telefonica
+- 12/29 15:00 [financialjuice] Russia S&P Global December manufacturing PMI at 51.9 Versus 48.9 in November
+- 12/29 17:01 [financialjuice] Currency Strength Chart: Strongest: JPY, AUD, USD, GBP, CHF, EUR, NZD, CAD - Weakest
+- 12/29 17:27 [financialjuice] UK Foreign Secretary: UK not going to be involved in military action vs Cuba.
+- 12/29 17:41 [financialjuice] Iran's Foreign Minister: Misunderstandings occurred between Tehran and baghdad but Iran's position is clear - State Media.
+- 12/29 19:49 [financialjuice] China to improve approaches on consumer goods trade-in
+- 12/29 20:03 [financialjuice] Brazil Dec. IGP-M price gauge increases 6.73% y/y; est. 6.66% Brazil Dec. IGP-M price index climbs 0.43% m/m; est. 0.37%
+- 12/29 20:06 [financialjuice] Xinyi Solar joint announcement: renewal of connected transactions’ 2026 sales framework agreements
+- 12/29 20:10 [financialjuice] Tusk: drone that crashed in Poland was Russian Polish Premier Tusk addresses audience in Warsaw
+- 12/29 20:10 [financialjuice] Poland to provide evidence of drone incident to Russia: Tusk
+- 12/29 20:14 [financialjuice] Tusk expresses concern that Russia aims to divide NATO members
+- 12/29 20:18 [financialjuice] Tusk: Poland prepared to host US military base at any time
+- 12/29 20:19 [financialjuice] Diaz-Canel holds phone call with Sheinbaum
