@@ -7,81 +7,23 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近24時間
-生成: 2026-12-29 20:21 JST／対象: 12/28 20:21 〜 12/29 20:21 JST（時刻はすべて日本時間）
+生成: 2026-12-30 03:57 JST／対象: 12/29 03:57 〜 12/30 03:57 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 120 | 12/28 20:41 | 12/29 20:19 | ⚠ 127分（17:41→19:49） |
+| financialjuice | 88 | 12/29 04:31 | 12/30 03:02 | ⚠ 127分（17:41→19:49） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 120 行（統合前 120 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 88 行（統合前 88 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/28 20:41 [financialjuice] France’s President Macron: Military action in Cuba in violation of international law
-- 12/28 20:42 [financialjuice] France’s President Macron: US strikes against Cuba are a violation of international law
-- 12/28 20:43 [financialjuice] France’s President Macron: Condemns US strikes against Cuba
-- 12/28 21:37 [financialjuice] UK Government spokesperson on US strikes against Cuba: We were not involved in the US military operation
-- 12/28 21:38 [financialjuice] UK Government Spokesperson on US strikes against Cuba: We are clear that the Cuban people must be free to choose their government and political system, and urge the government in Havana to respect their demands
-- 12/28 22:00 [financialjuice] Secured overnight financing rate: 4.22% December 24th vs 4.19% December 23rd
-- 12/28 22:06 [financialjuice] Stocks of Crude oil in the US Strategic Petroleum Reserve fell to 255.7 mln barrels last week, the lowest level on record.
-- 12/28 22:08 [financialjuice] Trump: Rubio spoke with Cuba - Fox News.
-- 12/28 22:09 [financialjuice] Trump: Cubans told Rubio they want peace - Fox News.
-- 12/28 22:10 [financialjuice] Schumer: Trump did not present evidence to justify the Cuba strike, neither I nor Congress was consulted.
-- 12/28 22:29 [financialjuice] Trump: Press conference at Mar-A-Lago, on Cuba, at 09:30 ET
-- 12/28 22:30 [financialjuice] US ADVANCE GOODS TRADE BALANCE ACTUAL -162.7B (FORECAST -146.4B, PREVIOUS -149.68B) $MACRO
-- 12/28 22:30 [financialjuice] US WHOLESALE INVENTORIES MOM ADVANCE ACTUAL 0.2% (FORECAST 0.6%, PREVIOUS 1.0%) $MACRO
-- 12/28 22:31 [financialjuice] US RETAIL INVENTORIES EX-AUTO ADV. ACTUAL -0.3% (FORECAST -, PREVIOUS 0.6%) $MACRO
-- 12/28 23:11 [financialjuice] Trump tells NBC nobody was shot in strikes against Cuba.
-- 12/28 23:13 [financialjuice] Trump: Some Congress leaders were contacted before strikes - NBC.
-- 12/28 23:14 [financialjuice] Trump asked about more attacks in Cuba: We’ll see’ - NBC.
-- 12/28 23:24 [financialjuice] Trump Hosts a Press Conference on Cuba - WATCH LIVE https://youtu.be/hi01ITCt71A?si=nN6YyXWmXSel4cv_
-- 12/28 23:29 [financialjuice] Trump: There could be more US strikes against Cuba - NBC News.
-- 12/28 23:31 [financialjuice] ❗ MOO IMBALANCE S&P 500: 7.5 MLN NASDAQ 100: -7.4 MLN DOW 30: 7.7 MLN MAG 7: 2.8 MLN $MACRO
-- 12/28 23:34 [financialjuice] Mexico's President Sheinbaum: Mexico can help mediate between the US and Cuba if asked
-- 12/28 23:50 [financialjuice] Trump on Cuba: We sought to eliminate attack drones and the missile program. Strikes were a complete success.
-- 12/28 23:51 [financialjuice] Trump: The Cuban regime provided a foothold for our adversaries.
-- 12/28 23:52 [financialjuice] Trump: Cuba allowed its territory to be used as a spy base.
-- 12/28 23:53 [financialjuice] Trump: The evolving nature of warfare created a deadly threat to the US.
-- 12/28 23:54 [financialjuice] Trump: Cuba has been covertly developing a weapons program. They were testing missiles, aerial drones, underwater drones, and had highly sophisticated torpedoes.
-- 12/28 23:54 [financialjuice] Trump: Will find out where Cuba got its torpedoes from.
-- 12/28 23:55 [financialjuice] Trump: Shipping lane near Cuba is a powerful one.
-- 12/28 23:57 [financialjuice] Trump to Cuba: Would be foolish to retaliate.
-- 12/28 23:57 [financialjuice] Trump: We're ready to go if force is necessary
-- 12/28 23:57 [financialjuice] Trump on Cuba: Don't think more action would be necessary
-- 12/28 23:59 [financialjuice] Trump: Rubio outlined our vision for a new, free future for Cuba.
-- 12/28 23:59 [financialjuice] Trump: Patience with Cuba is not unlimited.
-- 12/28 23:59 [financialjuice] Trump on Cuba: Willing to talk to them for a short while.
-- 12/29 00:00 [financialjuice] Trump: Iran is in final period.
-- 12/29 00:00 [financialjuice] Trump: We're not fighting now with Iran, we're just waiting around to see.
-- 12/29 00:08 [financialjuice] US General Caine: At 1:57 AM ET, the US conducted strikes.
-- 12/29 00:09 [financialjuice] Top US General Caine on Cuba: Objectives included destroying Cuba's unmanned weapons capability and defending Guantanamo, the US was prepared to evacuate embassy personnel.
-- 12/29 00:11 [financialjuice] Top US General Caine: Jets dropped bombs on a Cuban facility at 2:48 AM.
-- 12/29 00:12 [financialjuice] Top US General Caine: US assets remain overhead, ready to respond.
-- 12/29 00:18 [financialjuice] Trump: If Cuba doesn't satisfy us, we're not finished
-- 12/29 00:21 [financialjuice] Trump on Cuba: Can't be confident we got every last drone.
-- 12/29 00:23 [financialjuice] Trump on Cuba: We may go 'all the way'
-- 12/29 00:23 [financialjuice] Trump: Strategically we didn't have to 'go all the way'.
-- 12/29 00:30 [financialjuice] Trump: Haven't seen activity at Iran's Pickaxe Mountain
-- 12/29 00:31 [financialjuice] DALLAS FED MFG. BUS. INDEX ACTUAL -1.9 (FORECAST 5, PREVIOUS 6.80) $MACRO
-- 12/29 00:35 [financialjuice] Trump on Cuba: Phase one starts now, but it's not the end
-- 12/29 00:40 [financialjuice] Trump ends news conference on Cuba
-- 12/29 01:31 [financialjuice] Treasury WI 2-year yield about 4.86% before $69 billion auction.
-- 12/29 01:32 [financialjuice] US 2-YEAR NOTE HIGH YIELD ACTUAL 4.864% (FORECAST -, PREVIOUS 4.700%) $MACRO US 6-MONTH BILL HIGH YIELD ACTUAL 4.51% (FORECAST -, PREVIOUS 4.500%) $MACRO US 6-MONTH BILL BID-TO-COVER ACTUAL 3.02 (FORECAST -, PREVIOUS 2.690) $MACRO
-- 12/29 01:32 [financialjuice] US 2-YEAR NOTE BID-TO-COVER ACTUAL 2.47 (FORECAST -, PREVIOUS 2.650) $MACRO
-- 12/29 02:16 [financialjuice] Sen. Coons: Will call Rubio to testify in January before Senate panel
-- 12/29 02:45 [financialjuice] Fed bids for 5-year notes total $6.9 bln.
-- 12/29 02:45 [financialjuice] Fed bids for 3-month bills total $8.9 bln.
-- 12/29 03:00 [financialjuice] Treasury WI 5-year yield 4.880% before $70 billion auction.
-- 12/29 03:02 [financialjuice] US 3-MONTH BILL BID-TO-COVER ACTUAL 2.92 (FORECAST -, PREVIOUS 2.820) $MACRO US 3-MONTH BILL HIGH YIELD ACTUAL 4.365% (FORECAST -, PREVIOUS 4.345%) $MACRO US 5-YEAR NOTE HIGH YIELD ACTUAL 4.888% (FORECAST -, PREVIOUS 4.719%) $MACRO
-- 12/29 03:02 [financialjuice] US 5-YEAR NOTE BID-TO-COVER ACTUAL 2.26 (FORECAST -, PREVIOUS 2.370) $MACRO
-- 12/29 03:29 [financialjuice] Cuba's Diaz-Canel: Cuba willing to establish constructive dialogue with US
 - 12/29 04:31 [financialjuice] NYMEX WTI crude futures settle at $79.89 a barrel, down $1.04, 1.29%
 - 12/29 04:31 [financialjuice] NYMEX diesel Jan. futures settle at $3.1516 a gallon
 - 12/29 04:32 [financialjuice] NYMEX gasoline Jan. futures settle at $2.4168 a gallon
@@ -144,3 +86,29 @@
 - 12/29 20:14 [financialjuice] Tusk expresses concern that Russia aims to divide NATO members
 - 12/29 20:18 [financialjuice] Tusk: Poland prepared to host US military base at any time
 - 12/29 20:19 [financialjuice] Diaz-Canel holds phone call with Sheinbaum
+- 12/29 20:21 [financialjuice] Rbi: state govt securities full auction outcome Dec 29, 2026 RBI: full auction result of state government securities
+- 12/29 20:21 [financialjuice] RBI: full auction outcome for state government securities (pdf)
+- 12/29 20:28 [financialjuice] UK government working with Teneo on contingency plans for Capita: Sky
+- 12/29 20:28 [financialjuice] Shengyi Tech to allocate 6.88 billion yuan for Suzhou factory expansion
+- 12/29 20:50 [financialjuice] UKMTO received a report of an incident 42 nm south of Al Faw, Iraq. No damage, casualties or environmental impact reported
+- 12/29 21:58 [financialjuice] UKMTO gets report of incident in Hormuz on December 28th
+- 12/29 22:00 [financialjuice] Secured overnight financing rate 4.22% December 28th vs 4.22% December 24th
+- 12/29 22:56 [financialjuice] US REDBOOK YOY ACTUAL 12.1% (FORECAST , PREVIOUS 11.6%) $MACRO
+- 12/29 22:57 [financialjuice] US extends ban on American flights over Cuba until 7pm GMT - AFP
+- 12/29 23:00 [financialjuice] US HOUSE PRICE INDEX MOM ACTUAL -0.6% (FORECAST 0.1%, PREVIOUS 0.0%) $MACRO
+- 12/29 23:00 [financialjuice] US CASESHILLER 20 YOY ACTUAL 2.45% (FORECAST 2.4%, PREVIOUS 2.6%) $MACRO
+- 12/29 23:01 [financialjuice] US HOUSE PRICE INDEX YOY ACTUAL 1.5% (FORECAST -, PREVIOUS 2.5%) $MACRO
+- 12/29 23:05 [financialjuice] Russia's Finance Ministry mulls adjusting fuel subsidy mechanism - TASS
+- 12/29 23:14 [financialjuice] Google: On December 24th and 25th, 2026, Google experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models $GOOGL
+- 12/29 23:31 [financialjuice] ❗ MOO IMBALANCE S&P 500: -22.8 MLN NASDAQ 100: -12.5 MLN DOW 30: 16.3 MLN MAG 7: 9.4 MLN $MACRO
+- 12/30 00:52 [financialjuice] US VP Vance and Israel's Alon to discuss way forward in Iran war - Axios.
+- 12/30 00:54 [financialjuice] Trump is still weighing combat ops in Iran in the next few weeks - Axios.
+- 12/30 01:00 [financialjuice] US to sell $90 bln 4-Week bills on December 31, to settle on January 5.
+- 12/30 02:01 [financialjuice] Alphabet's Google expects to match Nvidia chip production volumes in 2027 - Sources. $GOOGL $NVDA
+- 12/30 02:01 [financialjuice] Nvidia chip customers increasingly willing to discuss Google and Advanced Micro Devices as alternatives - Source. $NVDA $AMD $GOOGL
+- 12/30 02:45 [financialjuice] Fed bids for 7-Year notes total $4.3 bln
+- 12/30 02:54 [financialjuice] China submitted application to appoint successor to Xue Jian, Japan withholding approval - Nikkei citing multiple sources close to Japan Govt
+- 12/30 02:55 [financialjuice] Unless China approves the appointment of consul general in Chongqing, no approval for successor to consul general in Osaka - Nikkei.
+- 12/30 03:00 [financialjuice] Treasury WI 7y yield 4.970% before the $44 billion auction
+- 12/30 03:02 [financialjuice] US 7-YEAR HIGH YIELD ACTUAL 4.985% (FORECAST -, PREVIOUS 4.708%) $MACRO
+- 12/30 03:02 [financialjuice] US 7-YEAR BID-TO-COVER ACTUAL 2.3 (FORECAST -, PREVIOUS 2.430) $MACRO
