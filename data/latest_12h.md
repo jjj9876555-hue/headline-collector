@@ -7,44 +7,23 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近12時間
-生成: 2026-12-30 09:20 JST／対象: 12/29 21:20 〜 12/30 09:20 JST（時刻はすべて日本時間）
+生成: 2026-12-30 15:53 JST／対象: 12/30 03:53 〜 12/30 15:53 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 48 | 12/29 21:58 | 12/30 09:07 | ⚠ 81分（23:31→00:52） |
+| financialjuice | 50 | 12/30 04:13 | 12/30 15:41 | ⚠ 78分（12:31→13:50） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 48 行（統合前 49 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 50 行（統合前 51 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/29 21:58 [financialjuice] UKMTO gets report of incident in Hormuz on December 28th
-- 12/29 22:00 [financialjuice] Secured overnight financing rate 4.22% December 28th vs 4.22% December 24th
-- 12/29 22:56 [financialjuice] US REDBOOK YOY ACTUAL 12.1% (FORECAST , PREVIOUS 11.6%) $MACRO
-- 12/29 22:57 [financialjuice] US extends ban on American flights over Cuba until 7pm GMT - AFP
-- 12/29 23:00 [financialjuice] US HOUSE PRICE INDEX MOM ACTUAL -0.6% (FORECAST 0.1%, PREVIOUS 0.0%) $MACRO
-- 12/29 23:00 [financialjuice] US CASESHILLER 20 YOY ACTUAL 2.45% (FORECAST 2.4%, PREVIOUS 2.6%) $MACRO
-- 12/29 23:01 [financialjuice] US HOUSE PRICE INDEX YOY ACTUAL 1.5% (FORECAST -, PREVIOUS 2.5%) $MACRO
-- 12/29 23:05 [financialjuice] Russia's Finance Ministry mulls adjusting fuel subsidy mechanism - TASS
-- 12/29 23:14 [financialjuice] Google: On December 24th and 25th, 2026, Google experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models $GOOGL
-- 12/29 23:31 [financialjuice] ❗ MOO IMBALANCE S&P 500: -22.8 MLN NASDAQ 100: -12.5 MLN DOW 30: 16.3 MLN MAG 7: 9.4 MLN $MACRO
-- 12/30 00:52 [financialjuice] US VP Vance and Israel's Alon to discuss way forward in Iran war - Axios.
-- 12/30 00:54 [financialjuice] Trump is still weighing combat ops in Iran in the next few weeks - Axios.
-- 12/30 01:00 [financialjuice] US to sell $90 bln 4-Week bills on December 31, to settle on January 5.
-- 12/30 02:01 [financialjuice] Alphabet's Google expects to match Nvidia chip production volumes in 2027 - Sources. $GOOGL $NVDA
-- 12/30 02:01 [financialjuice] Nvidia chip customers increasingly willing to discuss Google and Advanced Micro Devices as alternatives - Source. $NVDA $AMD $GOOGL
-- 12/30 02:45 [financialjuice] Fed bids for 7-Year notes total $4.3 bln
-- 12/30 02:54 [financialjuice] China submitted application to appoint successor to Xue Jian, Japan withholding approval - Nikkei citing multiple sources close to Japan Govt
-- 12/30 02:55 [financialjuice] Unless China approves the appointment of consul general in Chongqing, no approval for successor to consul general in Osaka - Nikkei.
-- 12/30 03:00 [financialjuice] Treasury WI 7y yield 4.970% before the $44 billion auction
-- 12/30 03:02 [financialjuice] US 7-YEAR HIGH YIELD ACTUAL 4.985% (FORECAST -, PREVIOUS 4.708%) $MACRO
-- 12/30 03:02 [financialjuice] US 7-YEAR BID-TO-COVER ACTUAL 2.3 (FORECAST -, PREVIOUS 2.430) $MACRO
 - 12/30 04:13 [financialjuice] FBI investigates theft of Google’s state-of-the-art AI model - FT $GOOGL
 - 12/30 04:31 [financialjuice] NYMEX WTI crude futures settle at $78.93 a barrel, down 96 cents, 1.20%
 - 12/30 04:31 [financialjuice] NYMEX gasoline January futures settle at $2.4194 a gallon
@@ -72,3 +51,26 @@
 - 12/30 09:06 [financialjuice] Iraq's Iran-Backed Kataib Hezbollah: Committed to September Agreement with Government on Regulating Weapons
 - 12/30 09:07 [financialjuice] Kataib Hezbollah: meeting between Iraqi prime minister and group's sec-gen 'thwarted efforts to create discord'
 - 12/30 09:07 [financialjuice] Kataib Hezbollah: any disputes with Iraqi government must be resolved through state institutions
+- 12/30 09:22 [financialjuice] China PBOC estimated to set yuan midpoint at 6.6802 per dollar
+- 12/30 10:17 [financialjuice] China sets official yuan midpoint at strongest level since July 11, 2022
+- 12/30 10:19 [financialjuice] China's trade-weighted CFETS RMB index rises to 106.46, highest since March 14, 2022 - estimates
+- 12/30 10:22 [financialjuice] China central bank injects 211.5 billion yuan via overnight reverse repos at 1.25%: statement
+- 12/30 10:41 [financialjuice] Saudi civil defense issues warning of possible threat in Jazan region
+- 12/30 10:49 [financialjuice] Saudi civil defense: threat has subsided in Jazan region
+- 12/30 11:19 [financialjuice] Alchera Inc: secures 1.6 bln won contract
+- 12/30 11:31 [financialjuice] China's Taiwan affairs office: DPP authorities disregard historical, legal facts Taiwan part of China
+- 12/30 11:31 [financialjuice] China's Taiwan Affairs Office: Relevant facts once again prove Taiwan independence is a dead end
+- 12/30 11:41 [financialjuice] Oracle to borrow up to $16 billion for OpenAI's Jalapeno chip acquisition: The Information
+- 12/30 11:41 [financialjuice] Oracle's loan comes from Broadcom, OpenAI's partner in developing AI chip Jalapeno - The Information
+- 12/30 11:44 [financialjuice] China state planner: initial batch of 2027 equipment upgrade project lists and funds for consumer goods trade-in program released
+- 12/30 11:47 [financialjuice] China state planner: to distribute about 49 billion yuan for nearly 2,500 projects in old residential elevators, industry, transport, education, healthcare and more
+- 12/30 11:47 [financialjuice] China state planner: first tranche of 40 billion yuan ultra-long-term special government bonds for 2027 issued to back replacement of consumer goods funds
+- 12/30 12:19 [financialjuice] South Korea presidential office: to persist in diplomatic efforts for early US-North Korea talks - Yonhap
+- 12/30 12:31 [financialjuice] UKMTO: incident reported at Saudi Arabia's Jazan refinery
+- 12/30 12:31 [financialjuice] Ukmto: confirmed source reports tanker hit by unidentified projectile
+- 12/30 12:31 [financialjuice] UKMTO: crew reported safe, no environmental damage found
+- 12/30 13:50 [financialjuice] Dollar/yen drops 0.27% to 162.3250
+- 12/30 15:00 [financialjuice] Russia S&P Global December services PMI drops to 47.6 from 49.2 in November
+- 12/30 15:00 [financialjuice] Finnish November GDP rises 0.4% year on year: Statistics Finland
+- 12/30 15:40 [financialjuice] Japan's PM Takaichi: Important to bring out Japanese economy's potential.
+- 12/30 15:41 [financialjuice] Japan's PM Takaichi: Stock momentum will benefit public via tax revenue.

@@ -7,65 +7,23 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近24時間
-生成: 2026-12-30 09:20 JST／対象: 12/29 09:20 〜 12/30 09:20 JST（時刻はすべて日本時間）
+生成: 2026-12-30 15:53 JST／対象: 12/29 15:53 〜 12/30 15:53 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 106 | 12/29 10:03 | 12/30 09:07 | ⚠ 127分（17:41→19:49） |
+| financialjuice | 87 | 12/29 17:01 | 12/30 15:41 | ⚠ 127分（17:41→19:49） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 106 行（統合前 107 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 87 行（統合前 88 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/29 10:03 [financialjuice] Taiwan overnight interbank rate opens at 0.930% versus previous session
-- 12/29 10:17 [financialjuice] China sets yuan mid-point at strongest level since July 11, 2022
-- 12/29 10:22 [financialjuice] China cbank injects 103 billion yuan via overnight reverse repos at 1.25%: statement
-- 12/29 10:47 [financialjuice] China’s foreign minister: China-US summit was unprecedented, shaping new model for major power relations
-- 12/29 10:47 [financialjuice] China's foreign minister: coordination and collaboration among major nations vital to tackle global challenges
-- 12/29 10:48 [financialjuice] China's foreign minister: today we must address how major powers can cooperate and jointly build the foundation for global peace
-- 12/29 10:48 [financialjuice] China’s foreign minister: we must uphold mutual respect, peaceful coexistence and dialogue
-- 12/29 10:48 [financialjuice] China's foreign minister: pursuing and looking forward to replacing alliances with partnerships and coordinating with the international community
-- 12/29 10:51 [financialjuice] China's foreign minister: AI should be advanced as people-focused, inclusive, safe and structured
-- 12/29 10:52 [financialjuice] China's foreign minister: we should genuinely assist global south in boosting agricultural development, keeping pace with technological revolution trends
-- 12/29 10:52 [financialjuice] China's foreign minister: more than 450 proposals put forward to reform and enhance global governance
-- 12/29 10:54 [financialjuice] China's foreign minister: Beijing has consistently upheld the banner of openness and collaboration
-- 12/29 10:54 [financialjuice] China's foreign minister: China has served as key stabilizer of global economy
-- 12/29 10:55 [financialjuice] China’s foreign minister: China committed to steady growth and sustained development
-- 12/29 10:56 [financialjuice] China’s foreign minister: China firmly supports multilateral trading system, acknowledges progress in FTA talks with Singapore, S. Korea and others
-- 12/29 11:00 [financialjuice] China's foreign minister: China, EU sustain close high-level talks, advance multilateralism
-- 12/29 11:00 [financialjuice] China’s foreign minister: China, EU cooperated to settle economic and trade issues
-- 12/29 11:01 [financialjuice] Italo-Japanese auto parts supplier Marelli: US bankruptcy court confirms chapter 11 restructuring plan
-- 12/29 11:01 [financialjuice] China's foreign minister: we continue advancing peace talks and political resolution of hotspot issues
-- 12/29 11:02 [financialjuice] China's foreign minister: we oppose US move against Cuba
-- 12/29 11:02 [financialjuice] China's foreign minister: We oppose US arbitrary use of force against Cuba
-- 12/29 11:02 [financialjuice] China's foreign minister: we denounce all blatant breaches of international law
-- 12/29 11:03 [financialjuice] China’s foreign minister: we keep countering provocations by Taiwan independence groups and firmly protect national unity and stability in the Taiwan Strait
-- 12/29 11:03 [financialjuice] China's foreign minister: firmly oppose Japan's mistaken words and actions on Taiwan
-- 12/29 11:03 [financialjuice] China's foreign minister: we have actively preserved peace in South China Sea
-- 12/29 11:04 [financialjuice] China’s foreign minister: helped over 18,000 Chinese evacuate safely from conflict zones
-- 12/29 11:04 [financialjuice] China's foreign minister: continue to erect barriers to safeguard overseas interests and security
-- 12/29 11:05 [financialjuice] China’s foreign minister: we will perform well as BRICS president
-- 12/29 11:05 [financialjuice] China's foreign minister: will actively maintain stability in major-country relations
-- 12/29 11:06 [financialjuice] China's foreign minister: to support China's extensive strategic partnership of coordination in new era
-- 12/29 11:07 [financialjuice] China’s foreign minister: will uphold self-reliance principles, firmly protect China’s sovereignty, security and development interests
-- 12/29 11:08 [financialjuice] China's foreign minister: we will connect China's order with the global order, and establish a new model of opening up to the world
-- 12/29 11:10 [financialjuice] China’s foreign minister: we will advance peaceful growth of cross-strait ties and national unification strategy
-- 12/29 11:10 [financialjuice] China's foreign minister: we will resist any violation and provocation in South China Sea
-- 12/29 11:11 [financialjuice] China's foreign minister: we will actively advance peace and settle international and regional disputes
-- 12/29 11:11 [financialjuice] China's foreign minister: persistently pursue solutions to hotspot issues, with Chinese characteristics
-- 12/29 11:12 [financialjuice] China's foreign minister: we will enhance quality and impact of personnel protection
-- 12/29 11:13 [financialjuice] China's foreign minister: boost collaboration with law enforcement and security agencies
-- 12/29 13:20 [financialjuice] US State Dept: rethink travel to Cuba over unrest, crime, unreliable power and US travel ban
-- 12/29 13:28 [financialjuice] One Indian sailor killed in drone strike on Antigua & Barbuda-flagged ship on Dec. 28: India shipping minister
-- 12/29 14:02 [financialjuice] Kingdom Holding: disposed shares in Citigroup, Meta Platforms, Uber, Lyft, JD.com , Alibaba, Baidu, Tencent, Didi, Rio Tinto, BHP, Telefonica
-- 12/29 15:00 [financialjuice] Russia S&P Global December manufacturing PMI at 51.9 Versus 48.9 in November
 - 12/29 17:01 [financialjuice] Currency Strength Chart: Strongest: JPY, AUD, USD, GBP, CHF, EUR, NZD, CAD - Weakest
 - 12/29 17:27 [financialjuice] UK Foreign Secretary: UK not going to be involved in military action vs Cuba.
 - 12/29 17:41 [financialjuice] Iran's Foreign Minister: Misunderstandings occurred between Tehran and baghdad but Iran's position is clear - State Media.
@@ -130,3 +88,26 @@
 - 12/30 09:06 [financialjuice] Iraq's Iran-Backed Kataib Hezbollah: Committed to September Agreement with Government on Regulating Weapons
 - 12/30 09:07 [financialjuice] Kataib Hezbollah: meeting between Iraqi prime minister and group's sec-gen 'thwarted efforts to create discord'
 - 12/30 09:07 [financialjuice] Kataib Hezbollah: any disputes with Iraqi government must be resolved through state institutions
+- 12/30 09:22 [financialjuice] China PBOC estimated to set yuan midpoint at 6.6802 per dollar
+- 12/30 10:17 [financialjuice] China sets official yuan midpoint at strongest level since July 11, 2022
+- 12/30 10:19 [financialjuice] China's trade-weighted CFETS RMB index rises to 106.46, highest since March 14, 2022 - estimates
+- 12/30 10:22 [financialjuice] China central bank injects 211.5 billion yuan via overnight reverse repos at 1.25%: statement
+- 12/30 10:41 [financialjuice] Saudi civil defense issues warning of possible threat in Jazan region
+- 12/30 10:49 [financialjuice] Saudi civil defense: threat has subsided in Jazan region
+- 12/30 11:19 [financialjuice] Alchera Inc: secures 1.6 bln won contract
+- 12/30 11:31 [financialjuice] China's Taiwan affairs office: DPP authorities disregard historical, legal facts Taiwan part of China
+- 12/30 11:31 [financialjuice] China's Taiwan Affairs Office: Relevant facts once again prove Taiwan independence is a dead end
+- 12/30 11:41 [financialjuice] Oracle to borrow up to $16 billion for OpenAI's Jalapeno chip acquisition: The Information
+- 12/30 11:41 [financialjuice] Oracle's loan comes from Broadcom, OpenAI's partner in developing AI chip Jalapeno - The Information
+- 12/30 11:44 [financialjuice] China state planner: initial batch of 2027 equipment upgrade project lists and funds for consumer goods trade-in program released
+- 12/30 11:47 [financialjuice] China state planner: to distribute about 49 billion yuan for nearly 2,500 projects in old residential elevators, industry, transport, education, healthcare and more
+- 12/30 11:47 [financialjuice] China state planner: first tranche of 40 billion yuan ultra-long-term special government bonds for 2027 issued to back replacement of consumer goods funds
+- 12/30 12:19 [financialjuice] South Korea presidential office: to persist in diplomatic efforts for early US-North Korea talks - Yonhap
+- 12/30 12:31 [financialjuice] UKMTO: incident reported at Saudi Arabia's Jazan refinery
+- 12/30 12:31 [financialjuice] Ukmto: confirmed source reports tanker hit by unidentified projectile
+- 12/30 12:31 [financialjuice] UKMTO: crew reported safe, no environmental damage found
+- 12/30 13:50 [financialjuice] Dollar/yen drops 0.27% to 162.3250
+- 12/30 15:00 [financialjuice] Russia S&P Global December services PMI drops to 47.6 from 49.2 in November
+- 12/30 15:00 [financialjuice] Finnish November GDP rises 0.4% year on year: Statistics Finland
+- 12/30 15:40 [financialjuice] Japan's PM Takaichi: Important to bring out Japanese economy's potential.
+- 12/30 15:41 [financialjuice] Japan's PM Takaichi: Stock momentum will benefit public via tax revenue.
