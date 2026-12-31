@@ -7,49 +7,23 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近12時間
-生成: 2026-12-31 05:56 JST／対象: 12/30 17:56 〜 12/31 05:56 JST（時刻はすべて日本時間）
+生成: 2026-12-31 10:36 JST／対象: 12/30 22:36 〜 12/31 10:36 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 61 | 12/30 18:00 | 12/31 05:50 | ⚠ 88分（00:34→02:03） |
+| financialjuice | 59 | 12/30 22:51 | 12/31 10:33 | ⚠ 88分（00:34→02:03） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 61 行（統合前 61 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 59 行（統合前 59 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/30 18:00 [financialjuice] EUROZONE MONEY-M3 ANNUAL GROWTH ACTUAL 2.9% (FORECAST 3.5%, PREVIOUS 3.6%) $MACRO
-- 12/30 18:00 [financialjuice] ITALIAN CONSUMER CONFIDENCE ACTUAL 89.8 (FORECAST 91.8, PREVIOUS 91.3) $MACRO
-- 12/30 18:01 [financialjuice] ITALIAN MFG BUSINESS CONFIDENCE ACTUAL 90.4 (FORECAST 91.5, PREVIOUS 91.1) $MACRO
-- 12/30 18:01 [financialjuice] EUROZONE LOANS TO NON FINANCIAL FIRMS ACTUAL 4.8% (FORECAST -, PREVIOUS 4.5%) $MACRO
-- 12/30 18:01 [financialjuice] EUROZONE LOANS TO HOUSEHOLDS ACTUAL 3% (FORECAST -, PREVIOUS 3.1%) $MACRO
-- 12/30 18:41 [financialjuice] Russia's January oil exports from western ports expected to decline by 10% from December - two Traders.
-- 12/30 19:01 [financialjuice] Japan's currency intervention amounted to 0 Yen from November 27th to December 28th - MoF
-- 12/30 19:24 [financialjuice] Fitch assigns final ratings to Canyon Euro CLO 2026-2 designated activity co.
-- 12/30 19:25 [financialjuice] ECB: banks took €174 million at marginal rate ECB: banks parked €1.9 trillion with it overnight
-- 12/30 19:25 [financialjuice] ECB: 174 million euros borrowed through overnight loan facility, 1.85 trillion euros deposited
-- 12/30 19:27 [financialjuice] Tsingtao Brew <168> announcement on ongoing related-party deals with Tsingtao Brewery Group, subsidiaries
-- 12/30 19:30 [financialjuice] Two killed, six wounded in Ukrainian strike on Russian-held Luhansk region: Russian-installed official
-- 12/30 19:31 [financialjuice] RBI report: forecasts gross bad loan ratio of 1.6% for 46 banks in March 2028 under baseline scenario
-- 12/30 19:31 [financialjuice] Hungary sells HUF 70 billion in 10-year bonds; average yield at 5.39%
-- 12/30 19:32 [financialjuice] RBI report: predicts 46 banks’ capital to risk-weighted assets ratio at 15.6% in March 2028 under baseline scenario
-- 12/30 19:34 [financialjuice] India central bank governor in financial stability report: aims to keep India’s financial system resilient to emerging risks, including cyber threats
-- 12/30 19:34 [financialjuice] CHJ Industry cancels Hong Kong listing plan
-- 12/30 19:35 [financialjuice] CHJ industry cites current economy, market conditions
-- 12/30 20:17 [financialjuice] ECB's Kocher: Over the longer term, the French government's deficit needs to be reduced - ORF Radio
-- 12/30 20:18 [financialjuice] ECB's Kocher: Markets are now somewhat calmer on French bonds
-- 12/30 20:20 [financialjuice] ECB's Kocher: No reason to consider emergency measures, Euro zone governments that are in too much debt need to do their homework
-- 12/30 20:21 [financialjuice] ECB's Kocher: Cutting deficits is the primary solution to bond jitters
-- 12/30 21:49 [financialjuice] Tesla’s China-made EV production exceeds 1 mln vehicles in 2026 - Xinhua $TSLA
-- 12/30 21:57 [financialjuice] Morning Juice - US Session Prep (30th December) https://features.financialjuice.com/?p=21562&preview=true
-- 12/30 22:00 [financialjuice] Secured overnight financing rate 4.21% Dec. 29th vs 4.22% December 28th
-- 12/30 22:19 [financialjuice] Citigroup cuts BofA target price to $57 from $60
 - 12/30 22:51 [financialjuice] Trump: I just spoke to President Vladimir Putin concerning the war between Russia and Ukraine. I get a strong feeling Putin would like to end the war - Truth Social
 - 12/30 22:59 [financialjuice] Effective Fed Funds Rate 4.14% Dec. 29 vs 4.14% Dec. 28
 - 12/30 23:31 [financialjuice] ❗ MOO IMBALANCE S&P 500: -10.1 MLN NASDAQ 100: -7.6 MLN DOW 30: -3.4 MLN MAG 7: -2.9 MLN $MACRO
@@ -85,3 +59,27 @@
 - 12/31 05:29 [financialjuice] Trump signs bill extending foreign intel authority - White House
 - 12/31 05:30 [financialjuice] Fujitsu plans to invest 300b yen in quantum computing over 5 years - Nikkei
 - 12/31 05:50 [financialjuice] ❗ MOC IMBALANCE S&P 500: 4701.9 MLN NASDAQ 100: 1847.5 MLN DOW 30: 1719.3 MLN MAG 7: 1249.2 MLN $MACRO
+- 12/31 07:01 [financialjuice] NIST issues guidance on migrating to post-quantum cryptography
+- 12/31 07:01 [financialjuice] Lula appoints Jorge Viana as Brazil environment minister
+- 12/31 07:04 [financialjuice] Lula appoints Aguinaldo Ribeiro as trade minister
+- 12/31 07:09 [financialjuice] S&P revises Lancaster City school district, Ohio outlook to negative
+- 12/31 07:10 [financialjuice] Glorysoft (Shanghai) plans 6.7 million H shares in global offering
+- 12/31 07:13 [financialjuice] Luxshare ICT adjusts exercise price for share options under incentive plans
+- 12/31 07:14 [financialjuice] Luxshare ICT revises annual caps for continuing connected transactions
+- 12/31 07:15 [financialjuice] Fitch Ratings releases global oil and gas ABS rating standards
+- 12/31 07:41 [financialjuice] Judge denies Google, Meta Platforms, TikTok bid to stop California enforcing new youth social media law, court ruling shows
+- 12/31 07:53 [financialjuice] Yemen's Houthis demand evacuation of commercial tower in Riyadh: military spokesperson says it is a military target
+- 12/31 08:00 [financialjuice] S. KOREAN CPI MOM ACTUAL 0.4% (FORECAST 0.2%, PREVIOUS -0.30%) $MACRO S. KOREAN CPI YOY ACTUAL 2.9% (FORECAST 2.7%, PREVIOUS 2.70%) $MACRO
+- 12/31 08:00 [financialjuice] S.Korea Dec consumer price index rises 2.9% y/y: ministry South Korea 2026 consumer price index seen rising 2.7%, up from 2.1% in 2025: ministry data S. Korea Dec core CPI surges 3.0% y/y vs 2.9% in Nov: data ministry S.Korea December consu…
+- 12/31 08:03 [financialjuice] Saudi Arabia issues warning of possible threat in Riyadh city: civil defence
+- 12/31 08:12 [financialjuice] Saudi Arabia: danger has passed in Riyadh city
+- 12/31 08:45 [financialjuice] Rose parade in California delayed from New Year's Day due to weather: Pasadena Tournament of Roses statement
+- 12/31 09:08 [financialjuice] China PBOC likely to set yuan midpoint at 6.6659 per dollar: Estimate
+- 12/31 09:29 [financialjuice] Saudi-led coalition: intercepted ballistic missile launched by Yemen's Houthis toward Riyadh
+- 12/31 10:01 [financialjuice] Taiwan overnight interbank rate starts at 0.930% (vs 0.930% at previous session open)
+- 12/31 10:17 [financialjuice] China sets yuan midpoint at strongest level since July 11, 2022
+- 12/31 10:21 [financialjuice] China cbank pumps 993.5 bln yuan via overnight reverse repos at 1.25%: statement
+- 12/31 10:31 [financialjuice] China dec official manufacturing PMI steady at 49.5, matches poll and slightly up from 49.4 prior month
+- 12/31 10:31 [financialjuice] China December official non-manufacturing PMI at 50.0 vs 49.7 in November
+- 12/31 10:31 [financialjuice] China December official composite PMI at 50.4
+- 12/31 10:33 [financialjuice] China December official manufacturing PMI at 49.5 vs 49.4 in November

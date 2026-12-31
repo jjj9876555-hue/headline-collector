@@ -7,45 +7,23 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近24時間
-生成: 2026-12-31 05:56 JST／対象: 12/30 05:56 〜 12/31 05:56 JST（時刻はすべて日本時間）
+生成: 2026-12-31 10:36 JST／対象: 12/30 10:36 〜 12/31 10:36 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 105 | 12/30 06:09 | 12/31 05:50 | ⚠ 88分（00:34→02:03） |
+| financialjuice | 107 | 12/30 10:41 | 12/31 10:33 | ⚠ 88分（00:34→02:03） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 105 行（統合前 105 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 107 行（統合前 107 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/30 06:09 [financialjuice] Russia's Putin sends letter to North Korean leader Kim Jong Un - KCNA
-- 12/30 06:42 [financialjuice] US API CRUDE STOCK CHANGE ACTUAL 8.5M (FORECAST -2.1M, PREVIOUS 2.484M) $MACRO
-- 12/30 06:43 [financialjuice] US API DISTILLATE STOCK CHANGE ACTUAL 1.1M (FORECAST -, PREVIOUS 3.8M) $MACRO
-- 12/30 06:43 [financialjuice] US API CUSHING STOCK CHANGE ACTUAL -0.4M (FORECAST -, PREVIOUS 1.7M) $MACRO
-- 12/30 06:43 [financialjuice] US API GASOLINE STOCK CHANGE ACTUAL -2.1M (FORECAST -, PREVIOUS 4.06M) $MACRO
-- 12/30 07:03 [financialjuice] Yemen’s Houthi-run humanitarian operations coordination centre calls for immediate evacuation of all Saudi ports on Red Sea: statement
-- 12/30 07:03 [financialjuice] UKMTO reports incident in Strait of Hormuz
-- 12/30 07:04 [financialjuice] Ukmto: confirmed source says tanker hit by unknown projectile during inbound transit; crew safe
-- 12/30 07:04 [financialjuice] Yemen's Houthi-run humanitarian operations coordination centre: these ports will become a 'military operations zone' by Houthis
-- 12/30 07:10 [financialjuice] Port Authority of New York and New Jersey: Frontier Airlines flight to LGA reports possible bomb on board at 4pm on Dec 29
-- 12/30 07:12 [financialjuice] Port Authority of New York and New Jersey: passengers to be deboarded from Frontier Airlines plane for explosive sweep Port Authority of New York: threat considered noncredible but PAPD, EMS, FDNY and other law enforcement ready to intercep…
-- 12/30 07:16 [financialjuice] Port Authority of New York and New Jersey: While threat considered noncredible, PAPD, EMS, FDNY and other agencies prepare to meet aircraft on landing (adds...)
-- 12/30 07:49 [financialjuice] Jared Kushner: Affinity Partners never examined, assessed or considered any Cuba investments
-- 12/30 08:00 [financialjuice] Korea Nov service sector output rises 1.0% month-on-month: ministry data
-- 12/30 08:00 [financialjuice] S. Korea Nov industrial output seasonally adjusted falls 0.2% m/m (Poll: +2.8%): data ministry S.Korea Nov industrial output rises 8.6% yr/yr, below poll of 11%: data ministry S. Korea Nov retail sales seasonally adjusted down 1.8% month on…
-- 12/30 09:06 [financialjuice] Iraq's Iran-Backed Kataib Hezbollah: Committed to September Agreement with Government on Regulating Weapons
-- 12/30 09:07 [financialjuice] Kataib Hezbollah: meeting between Iraqi prime minister and group's sec-gen 'thwarted efforts to create discord'
-- 12/30 09:07 [financialjuice] Kataib Hezbollah: any disputes with Iraqi government must be resolved through state institutions
-- 12/30 09:22 [financialjuice] China PBOC estimated to set yuan midpoint at 6.6802 per dollar
-- 12/30 10:17 [financialjuice] China sets official yuan midpoint at strongest level since July 11, 2022
-- 12/30 10:19 [financialjuice] China's trade-weighted CFETS RMB index rises to 106.46, highest since March 14, 2022 - estimates
-- 12/30 10:22 [financialjuice] China central bank injects 211.5 billion yuan via overnight reverse repos at 1.25%: statement
 - 12/30 10:41 [financialjuice] Saudi civil defense issues warning of possible threat in Jazan region
 - 12/30 10:49 [financialjuice] Saudi civil defense: threat has subsided in Jazan region
 - 12/30 11:19 [financialjuice] Alchera Inc: secures 1.6 bln won contract
@@ -129,3 +107,27 @@
 - 12/31 05:29 [financialjuice] Trump signs bill extending foreign intel authority - White House
 - 12/31 05:30 [financialjuice] Fujitsu plans to invest 300b yen in quantum computing over 5 years - Nikkei
 - 12/31 05:50 [financialjuice] ❗ MOC IMBALANCE S&P 500: 4701.9 MLN NASDAQ 100: 1847.5 MLN DOW 30: 1719.3 MLN MAG 7: 1249.2 MLN $MACRO
+- 12/31 07:01 [financialjuice] NIST issues guidance on migrating to post-quantum cryptography
+- 12/31 07:01 [financialjuice] Lula appoints Jorge Viana as Brazil environment minister
+- 12/31 07:04 [financialjuice] Lula appoints Aguinaldo Ribeiro as trade minister
+- 12/31 07:09 [financialjuice] S&P revises Lancaster City school district, Ohio outlook to negative
+- 12/31 07:10 [financialjuice] Glorysoft (Shanghai) plans 6.7 million H shares in global offering
+- 12/31 07:13 [financialjuice] Luxshare ICT adjusts exercise price for share options under incentive plans
+- 12/31 07:14 [financialjuice] Luxshare ICT revises annual caps for continuing connected transactions
+- 12/31 07:15 [financialjuice] Fitch Ratings releases global oil and gas ABS rating standards
+- 12/31 07:41 [financialjuice] Judge denies Google, Meta Platforms, TikTok bid to stop California enforcing new youth social media law, court ruling shows
+- 12/31 07:53 [financialjuice] Yemen's Houthis demand evacuation of commercial tower in Riyadh: military spokesperson says it is a military target
+- 12/31 08:00 [financialjuice] S. KOREAN CPI MOM ACTUAL 0.4% (FORECAST 0.2%, PREVIOUS -0.30%) $MACRO S. KOREAN CPI YOY ACTUAL 2.9% (FORECAST 2.7%, PREVIOUS 2.70%) $MACRO
+- 12/31 08:00 [financialjuice] S.Korea Dec consumer price index rises 2.9% y/y: ministry South Korea 2026 consumer price index seen rising 2.7%, up from 2.1% in 2025: ministry data S. Korea Dec core CPI surges 3.0% y/y vs 2.9% in Nov: data ministry S.Korea December consu…
+- 12/31 08:03 [financialjuice] Saudi Arabia issues warning of possible threat in Riyadh city: civil defence
+- 12/31 08:12 [financialjuice] Saudi Arabia: danger has passed in Riyadh city
+- 12/31 08:45 [financialjuice] Rose parade in California delayed from New Year's Day due to weather: Pasadena Tournament of Roses statement
+- 12/31 09:08 [financialjuice] China PBOC likely to set yuan midpoint at 6.6659 per dollar: Estimate
+- 12/31 09:29 [financialjuice] Saudi-led coalition: intercepted ballistic missile launched by Yemen's Houthis toward Riyadh
+- 12/31 10:01 [financialjuice] Taiwan overnight interbank rate starts at 0.930% (vs 0.930% at previous session open)
+- 12/31 10:17 [financialjuice] China sets yuan midpoint at strongest level since July 11, 2022
+- 12/31 10:21 [financialjuice] China cbank pumps 993.5 bln yuan via overnight reverse repos at 1.25%: statement
+- 12/31 10:31 [financialjuice] China dec official manufacturing PMI steady at 49.5, matches poll and slightly up from 49.4 prior month
+- 12/31 10:31 [financialjuice] China December official non-manufacturing PMI at 50.0 vs 49.7 in November
+- 12/31 10:31 [financialjuice] China December official composite PMI at 50.4
+- 12/31 10:33 [financialjuice] China December official manufacturing PMI at 49.5 vs 49.4 in November
