@@ -7,55 +7,23 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近24時間
-生成: 2027-01-01 01:46 JST／対象: 12/31 01:46 〜 01/01 01:46 JST（時刻はすべて日本時間）
+生成: 2027-01-01 07:19 JST／対象: 12/31 07:19 〜 01/01 07:19 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 121 | 12/31 02:03 | 01/01 01:37 | ⚠ 169分（20:09→22:59） |
+| financialjuice | 123 | 12/31 07:41 | 01/01 07:09 | ⚠ 169分（20:09→22:59） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 121 行（統合前 121 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 123 行（統合前 123 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/31 02:03 [financialjuice] US Intel assesses that the Cuban regime remains deeply entrenched - CNN.
-- 12/31 03:01 [financialjuice] US BAKER HUGHES TOTAL RIG COUNT ACTUAL 614 (FORECAST -, PREVIOUS 614) $MACRO
-- 12/31 03:02 [financialjuice] US BAKER HUGHES OIL RIG COUNT ACTUAL 477 (FORECAST -, PREVIOUS 477) $MACRO
-- 12/31 03:18 [financialjuice] Musk: I was the one who briefly cut Anthropic usage off at SpaceX and Tesla over "tainted data" dispute. $TSLA $SPCX $ANT
-- 12/31 03:32 [financialjuice] Hackers unsuccessfully tried to compromise Anthropic at the same time as Google's breach - Source $GOOGL $ANT
-- 12/31 04:00 [financialjuice] ❗ Fed Minutes: All participants supported a 25-basis-point rate hike
-- 12/31 04:00 [financialjuice] Fed Minutes: Some participants raised their rate path outlook relative to September projections, citing stronger economic activity, broader and more persistent inflation, and upside risks to inflation
-- 12/31 04:01 [financialjuice] Fed Minutes: A couple of participants judged that rate hikes greater than 25 basis points might become appropriate if inflation failed to show convincing progress to 2%
-- 12/31 04:01 [financialjuice] Fed Minutes: participants noted 'considerable uncertainty' about the extent to which lower energy prices, moderation in AI investment could help reduce inflation Fed minutes: Participants also noted downside risks from a reassessment of tec…
-- 12/31 04:01 [financialjuice] Fed Minutes: A few participants noted that a policy stance sufficiently restrictive to achieve the 2% inflation goal may be associated with softening labor market conditions
-- 12/31 04:01 [financialjuice] Fed Minutes: A number of participants noted cybersecurity incidents could exacerbate downside risks
-- 12/31 04:01 [financialjuice] Fed Minutes: Most participants assessed progress toward the 2% inflation goal had stalled
-- 12/31 04:02 [financialjuice] Fed Minutes: Several participants noted that recent price pressures had become more widespread across sectors
-- 12/31 04:02 [financialjuice] Fed Minutes: Many participants observed financial conditions had tightened somewhat, but on balance were not restraining aggregate demand
-- 12/31 04:02 [financialjuice] Fed staff inflation forecast was higher than the one prepared for October meeting; outlook for GDP growth in 2026 and 2027 was a little stronger
-- 12/31 04:03 [financialjuice] FOMC Meeting Minutes December Meeting https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf
-- 12/31 04:31 [financialjuice] NYMEX WTI crude futures settle at $76.36 a barrel, down $2.57, 3.26%
-- 12/31 04:31 [financialjuice] NYMEX gasoline Jan. futures settle at $2.3985 a gallon
-- 12/31 04:31 [financialjuice] NYMEX diesel Jan. futures settle at $2.9876 a gallon
-- 12/31 04:32 [financialjuice] NYMEX Nat Gas Feb. futures settle at $2.7480/MMBTU
-- 12/31 04:43 [financialjuice] Brent crude futures settle at $87.03/bbl, down $2.34, 2.62%
-- 12/31 05:29 [financialjuice] Trump signs bill extending foreign intel authority - White House
-- 12/31 05:30 [financialjuice] Fujitsu plans to invest 300b yen in quantum computing over 5 years - Nikkei
-- 12/31 05:50 [financialjuice] ❗ MOC IMBALANCE S&P 500: 4701.9 MLN NASDAQ 100: 1847.5 MLN DOW 30: 1719.3 MLN MAG 7: 1249.2 MLN $MACRO
-- 12/31 07:01 [financialjuice] NIST issues guidance on migrating to post-quantum cryptography
-- 12/31 07:01 [financialjuice] Lula appoints Jorge Viana as Brazil environment minister
-- 12/31 07:04 [financialjuice] Lula appoints Aguinaldo Ribeiro as trade minister
-- 12/31 07:09 [financialjuice] S&P revises Lancaster City school district, Ohio outlook to negative
-- 12/31 07:10 [financialjuice] Glorysoft (Shanghai) plans 6.7 million H shares in global offering
-- 12/31 07:13 [financialjuice] Luxshare ICT adjusts exercise price for share options under incentive plans
-- 12/31 07:14 [financialjuice] Luxshare ICT revises annual caps for continuing connected transactions
-- 12/31 07:15 [financialjuice] Fitch Ratings releases global oil and gas ABS rating standards
 - 12/31 07:41 [financialjuice] Judge denies Google, Meta Platforms, TikTok bid to stop California enforcing new youth social media law, court ruling shows
 - 12/31 07:53 [financialjuice] Yemen's Houthis demand evacuation of commercial tower in Riyadh: military spokesperson says it is a military target
 - 12/31 08:00 [financialjuice] S. KOREAN CPI MOM ACTUAL 0.4% (FORECAST 0.2%, PREVIOUS -0.30%) $MACRO S. KOREAN CPI YOY ACTUAL 2.9% (FORECAST 2.7%, PREVIOUS 2.70%) $MACRO
@@ -145,3 +113,37 @@
 - 01/01 01:26 [financialjuice] House Democrats won't reauthorize China panel in rule pkg: Punchbowl
 - 01/01 01:27 [financialjuice] House Democrats will punt decision on China panel - Punchbowl
 - 01/01 01:37 [financialjuice] FCC: Approved Starcloud to operate 88,000 orbital data centers
+- 01/01 02:00 [financialjuice] US 30-yr fixed rate mortgage averages 7.25% in Dec 31 week vs 7.21% prior week - Freddie Mac
+- 01/01 02:33 [financialjuice] Hackers breached Datadog system, accessed partner data - The Information
+- 01/01 02:35 [financialjuice] Hackers breached Datadog system, accessed partner data - The Information ■ Datadog has since removed unauthorized access and blocked the IP addresses involved.
+- 01/01 02:57 [financialjuice] Trump: I haven't made a decision on Iran strikes - Axios, citing brief phone call with Trump on Thursday
+- 01/01 02:58 [financialjuice] Trump to Axios: "We haven't made a decision" on new Iran strikes - Axios
+- 01/01 03:34 [financialjuice] Spot Gold is set to fall more than 16% in 2026, its worst year since 2013
+- 01/01 03:45 [financialjuice] Trump: Cuban drones aren't dangerous if known to us - NBC
+- 01/01 04:31 [financialjuice] NYMEX WTI crude futures settle at $80.87 a barrel, up $4.51, 5.91%
+- 01/01 04:31 [financialjuice] NYMEX Diesel Jan. futures settle at $3.1286 a gallon
+- 01/01 04:31 [financialjuice] NYMEX Gasoline Jan. futures settle at $2.4996 a gallon
+- 01/01 04:31 [financialjuice] NYMEX Nat Gas Feb. futures settle at $2.6890/MMBtu
+- 01/01 04:33 [financialjuice] US natural gas futures fall around 27% in 2026, its worst year since 2023
+- 01/01 04:35 [financialjuice] Trump: Been briefed on Israeli intelligence that Cuban drones could target his Mar-a-Lago estate - NBC News
+- 01/01 04:36 [financialjuice] US crude futures rise about 41% in 2026, the most since 2021
+- 01/01 04:39 [financialjuice] Brent crude futures settle at $90.33/bbl, up $6.01, 7.13%
+- 01/01 04:42 [financialjuice] Brent crude futures rise about 48% in 2026, the largest gains since 2021
+- 01/01 05:01 [financialjuice] South Korean President Lee: Will tackle economic polarisation, make growth more inclusive
+- 01/01 05:01 [financialjuice] South Korean President Lee: We will pursue nuclear fuel talks with us for nuclear-powered submarines.
+- 01/01 05:01 [financialjuice] South Korea's President Lee: pledges to swiftly regain wartime operational control from the US
+- 01/01 05:01 [financialjuice] South Korean President Lee: We will push for the resumption of dialogue with North Korea.
+- 01/01 05:25 [financialjuice] Qatari Emir and Trump discuss in phone call diplomatic efforts to de-escalate and prevent widening of regional conflict - Amiri Diwan
+- 01/01 05:31 [financialjuice] Iran's Foreign Ministry Spokesperson: Planning to hold a meeting in the coming days in Iran with the participation of regional countries
+- 01/01 05:50 [financialjuice] MOC Imbalance
+- 01/01 06:18 [financialjuice] White House: Strengthening actions taken to adjust imports of automobiles and their parts into the US
+- 01/01 06:19 [financialjuice] ❗️ white house on canada: determine that it is necessary and appropriate to increase to 35% ad valorem tariffs imposed on passenger vehicles that are products of Canada
+- 01/01 06:23 [financialjuice] Trump does not specify effective date for higher Canada tariffs
+- 01/01 06:24 [financialjuice] US Stocks and Treasuries Fall as Oil Surges on Final Trading Day of 2026 - US Market Wrap US stocks and Treasuries fell as crude oil rose on the last day of the year, with Middle East tensions, concerns about the technology sector, and pote…
+- 01/01 06:26 [financialjuice] White House posts revised proclamation removing reference to 35% tariffs on Canadian passenger vehicles and core auto parts
+- 01/01 06:38 [financialjuice] White House: Tariffs on Canadian passenger vehicles will increase from 25% to 35% ad valorem
+- 01/01 06:39 [financialjuice] White House: For Canadian passenger vehicles and core automobile parts that qualify for preferential treatment under USMCA, tariff will only apply to value of non-US content
+- 01/01 07:02 [financialjuice] White House releases presidential memo on probe and enforcement of Communist Control Act against individuals and groups linked to Cuban regime
+- 01/01 07:09 [financialjuice] North Korean leader Kim urges Cuban president to protect sovereignty: Yonhap citing North Korean radio
+- 01/01 07:09 [financialjuice] North Korean leader Kim sends congratulations to Cuban president: Yonhap citing North Korean radio
+- 01/01 07:09 [financialjuice] North Korean leader Kim's message: Cuba urged to deliver firm response to U.S. attack, Yonhap citing North Korean radio
