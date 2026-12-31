@@ -7,60 +7,23 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近24時間
-生成: 2026-12-31 17:35 JST／対象: 12/30 17:35 〜 12/31 17:35 JST（時刻はすべて日本時間）
+生成: 2027-01-01 01:46 JST／対象: 12/31 01:46 〜 01/01 01:46 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 132 | 12/30 18:00 | 12/31 17:09 | ⚠ 88分（00:34→02:03） |
+| financialjuice | 121 | 12/31 02:03 | 01/01 01:37 | ⚠ 169分（20:09→22:59） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 132 行（統合前 132 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 121 行（統合前 121 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/30 18:00 [financialjuice] EUROZONE MONEY-M3 ANNUAL GROWTH ACTUAL 2.9% (FORECAST 3.5%, PREVIOUS 3.6%) $MACRO
-- 12/30 18:00 [financialjuice] ITALIAN CONSUMER CONFIDENCE ACTUAL 89.8 (FORECAST 91.8, PREVIOUS 91.3) $MACRO
-- 12/30 18:01 [financialjuice] ITALIAN MFG BUSINESS CONFIDENCE ACTUAL 90.4 (FORECAST 91.5, PREVIOUS 91.1) $MACRO
-- 12/30 18:01 [financialjuice] EUROZONE LOANS TO NON FINANCIAL FIRMS ACTUAL 4.8% (FORECAST -, PREVIOUS 4.5%) $MACRO
-- 12/30 18:01 [financialjuice] EUROZONE LOANS TO HOUSEHOLDS ACTUAL 3% (FORECAST -, PREVIOUS 3.1%) $MACRO
-- 12/30 18:41 [financialjuice] Russia's January oil exports from western ports expected to decline by 10% from December - two Traders.
-- 12/30 19:01 [financialjuice] Japan's currency intervention amounted to 0 Yen from November 27th to December 28th - MoF
-- 12/30 19:24 [financialjuice] Fitch assigns final ratings to Canyon Euro CLO 2026-2 designated activity co.
-- 12/30 19:25 [financialjuice] ECB: banks took €174 million at marginal rate ECB: banks parked €1.9 trillion with it overnight
-- 12/30 19:25 [financialjuice] ECB: 174 million euros borrowed through overnight loan facility, 1.85 trillion euros deposited
-- 12/30 19:27 [financialjuice] Tsingtao Brew <168> announcement on ongoing related-party deals with Tsingtao Brewery Group, subsidiaries
-- 12/30 19:30 [financialjuice] Two killed, six wounded in Ukrainian strike on Russian-held Luhansk region: Russian-installed official
-- 12/30 19:31 [financialjuice] RBI report: forecasts gross bad loan ratio of 1.6% for 46 banks in March 2028 under baseline scenario
-- 12/30 19:31 [financialjuice] Hungary sells HUF 70 billion in 10-year bonds; average yield at 5.39%
-- 12/30 19:32 [financialjuice] RBI report: predicts 46 banks’ capital to risk-weighted assets ratio at 15.6% in March 2028 under baseline scenario
-- 12/30 19:34 [financialjuice] India central bank governor in financial stability report: aims to keep India’s financial system resilient to emerging risks, including cyber threats
-- 12/30 19:34 [financialjuice] CHJ Industry cancels Hong Kong listing plan
-- 12/30 19:35 [financialjuice] CHJ industry cites current economy, market conditions
-- 12/30 20:17 [financialjuice] ECB's Kocher: Over the longer term, the French government's deficit needs to be reduced - ORF Radio
-- 12/30 20:18 [financialjuice] ECB's Kocher: Markets are now somewhat calmer on French bonds
-- 12/30 20:20 [financialjuice] ECB's Kocher: No reason to consider emergency measures, Euro zone governments that are in too much debt need to do their homework
-- 12/30 20:21 [financialjuice] ECB's Kocher: Cutting deficits is the primary solution to bond jitters
-- 12/30 21:49 [financialjuice] Tesla’s China-made EV production exceeds 1 mln vehicles in 2026 - Xinhua $TSLA
-- 12/30 21:57 [financialjuice] Morning Juice - US Session Prep (30th December) https://features.financialjuice.com/?p=21562&preview=true
-- 12/30 22:00 [financialjuice] Secured overnight financing rate 4.21% Dec. 29th vs 4.22% December 28th
-- 12/30 22:19 [financialjuice] Citigroup cuts BofA target price to $57 from $60
-- 12/30 22:51 [financialjuice] Trump: I just spoke to President Vladimir Putin concerning the war between Russia and Ukraine. I get a strong feeling Putin would like to end the war - Truth Social
-- 12/30 22:59 [financialjuice] Effective Fed Funds Rate 4.14% Dec. 29 vs 4.14% Dec. 28
-- 12/30 23:31 [financialjuice] ❗ MOO IMBALANCE S&P 500: -10.1 MLN NASDAQ 100: -7.6 MLN DOW 30: -3.4 MLN MAG 7: -2.9 MLN $MACRO
-- 12/30 23:45 [financialjuice] US CHICAGO PMI ACTUAL 53.9 (FORECAST 56, PREVIOUS 57.4) $MACRO
-- 12/31 00:08 [financialjuice] Kremlin: Russia's aim is not a short-term ceasefire, but a comprehensive settlement.
-- 12/31 00:09 [financialjuice] Kremlin: Witkoff and Kushner will work to organise a new round of talks in Abu Dhabi as early as January.
-- 12/31 00:30 [financialjuice] EIA DISTILLATE INVENTORIES ACTUAL 4.383M (FORECAST 2M, PREVIOUS 1.661M) $MACRO EIA CRUDE OIL INVENTORIES ACTUAL 4.96M (FORECAST 0.5M, PREVIOUS 0.828M) $MACRO EIA GASOLINE INVENTORIES ACTUAL -0.463M (FORECAST 2M, PREVIOUS 0.877M) $MACRO
-- 12/31 00:31 [financialjuice] US EIA Weekly Petroleum Status Report https://www.eia.gov/petroleum/supply/weekly/
-- 12/31 00:31 [financialjuice] EIA CRUDE CUSHING INVENTORIES ACTUAL -0.039M (FORECAST -, PREVIOUS 1.218M) $MACRO
-- 12/31 00:33 [financialjuice] SpaceX covertly used Claude to train Grok. SpaceX and Tesla relied on Claude to help with work and coding - NYT. $SPXC $ANT $TSLA
-- 12/31 00:34 [financialjuice] Anthropic cut SpaceX, Tesla off from models last month - NYT $SPCX $ANT $TSLA
 - 12/31 02:03 [financialjuice] US Intel assesses that the Cuban regime remains deeply entrenched - CNN.
 - 12/31 03:01 [financialjuice] US BAKER HUGHES TOTAL RIG COUNT ACTUAL 614 (FORECAST -, PREVIOUS 614) $MACRO
 - 12/31 03:02 [financialjuice] US BAKER HUGHES OIL RIG COUNT ACTUAL 477 (FORECAST -, PREVIOUS 477) $MACRO
@@ -156,3 +119,29 @@
 - 12/31 17:09 [financialjuice] Iran's Foreign Minister: It is a threat to undermine the initiatives currently underway in the region
 - 12/31 17:09 [financialjuice] Iran's Foreign Minister: There is a dialogue now between the countries of the region
 - 12/31 17:09 [financialjuice] Iran's Foreign Minister: We cannot see seriousness on the US side in regard to talks
+- 12/31 18:38 [financialjuice] China’s President Xi: China to better coordinate development and security in 2027
+- 12/31 18:38 [financialjuice] Iran’s Foreign Minister Araghchi: Path to ending war is there if the US is willing and serious
+- 12/31 18:38 [financialjuice] Qatar and Oman foreign ministers discuss diplomatic efforts to de-escalate tensions in the region - Qatari statement
+- 12/31 20:09 [financialjuice] China’s President Xi: China oil prices and CPI remain basically stable China’s President Xi: China oil prices and CPI remain basically stable
+- 12/31 20:09 [financialjuice] China’s President Xi: China oil prices and CPI remain basically stable
+- 12/31 20:09 [financialjuice] Traders boost ECB rate bets, favour two more 25bps hikes in 2027
+- 12/31 22:59 [financialjuice] Effective Fed Funds rate 4.14% Dec. 30 vs 4.14% Dec. 29 · 08:59 ET Financial Juice · US Bonds · US Indexes • 31/12/2026 13:59
+- 12/31 23:00 [financialjuice] Saudi-led coalition: Coalition naval forces have detected and removed 26 mines laid by Houthis along international shipping routes · 09:00 ET Financial Juice · Energy • 31/12/2026 14:00
+- 12/31 23:27 [financialjuice] Treasury 5- and 7-year yields rise 10 basis points on the day · 09:27 ET US Bonds · US Indexes
+- 12/31 23:30 [financialjuice] MOO IMBALANCE · 09:30 ET S&P 500: -63.9 MLN NASDAQ 100: -6.6 MLN DOW 30: 4.6 MLN MAG 7: 1.3 MLN
+- 12/31 23:31 [financialjuice] Freeport shares surge 12% at open; Southern Copper gains 6.3% · 09:31 ET Metal · US Stocks
+- 12/31 23:33 [financialjuice] Coinbase Global up 5.2% and Strategy up 6.9% · 09:33 ET US Stocks · Crypto
+- 12/31 23:34 [financialjuice] 10-year yield also up 10bps to 5.17% · 09:34 ET US Bonds · US Indexes
+- 12/31 23:36 [financialjuice] Freeport shares surge 12% at open; Southern Copper gains 6.3%; Freeport-McMoRan up 12.7%, Southern Copper up 7.3%; Teck Resources up 5.5% · 09:36 ET US Stocks · Metal
+- 12/31 23:36 [financialjuice] US-listed shares of copper miners jump after US President Trump imposes 15% import duty on refined copper · 09:36 ET Metal · US Stocks
+- 12/31 23:39 [financialjuice] US-listed shares of copper miners jump after Trump imposes 15% import duty on refined copper · 09:39 ET US Stocks · Metal
+- 12/31 23:45 [financialjuice] Fed bids for 4-Week bills total $7.8 bln · 09:45 ET US Bonds
+- 01/01 00:00 [financialjuice] Armed military vehicles seen at Havana's Plaza de la Revolucion, western suburbs of Havana - source Witness · 09:53 ET US Indexes · USD
+- 01/01 00:15 [financialjuice] 🇺🇸 US 4-Week Bill Bid-to-Cover · 10:01 ET Actual: 2.99 Forecast: - Previous: 2.89 🇺🇸 US 4-Week Bill High Yield · 10:01 ET Actual: 4.18% Forecast: - Previous: 4.165% US 4-Week Bill Auction: High rate 4.180%; Bid-to-cover 2.99 (prev. 2.89); A…
+- 01/01 00:21 [financialjuice] National Economic Council's Hassett ends remarks on CNBC · 10:16 ET US Bonds · US Indexes
+- 01/01 00:37 [financialjuice] Fear and Greed Index: 43/100 = Fear
+- 01/01 00:37 [financialjuice] Crypto Fear and Greed Index: 19/100 = Extreme Fear
+- 01/01 01:01 [financialjuice] US to sell $98 bln of 3-Month Bills on January 4, to settle on January 7, and $85 bln of 6-Month Bills on January 4, to settle on January 7.
+- 01/01 01:26 [financialjuice] House Democrats won't reauthorize China panel in rule pkg: Punchbowl
+- 01/01 01:27 [financialjuice] House Democrats will punt decision on China panel - Punchbowl
+- 01/01 01:37 [financialjuice] FCC: Approved Starcloud to operate 88,000 orbital data centers
