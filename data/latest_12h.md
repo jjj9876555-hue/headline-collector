@@ -7,67 +7,23 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近12時間
-生成: 2027-01-01 11:54 JST／対象: 12/31 23:54 〜 01/01 11:54 JST（時刻はすべて日本時間）
+生成: 2027-01-01 19:31 JST／対象: 01/01 07:31 〜 01/01 19:31 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 73 | 01/01 00:00 | 01/01 11:37 | ⚠ 58分（09:57→10:56） |
+| financialjuice | 36 | 01/01 08:00 | 01/01 19:15 | ⚠ 337分（11:37→17:14） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 73 行（統合前 73 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 36 行（統合前 36 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 01/01 00:00 [financialjuice] Armed military vehicles seen at Havana's Plaza de la Revolucion, western suburbs of Havana - source Witness · 09:53 ET US Indexes · USD
-- 01/01 00:15 [financialjuice] 🇺🇸 US 4-Week Bill Bid-to-Cover · 10:01 ET Actual: 2.99 Forecast: - Previous: 2.89 🇺🇸 US 4-Week Bill High Yield · 10:01 ET Actual: 4.18% Forecast: - Previous: 4.165% US 4-Week Bill Auction: High rate 4.180%; Bid-to-cover 2.99 (prev. 2.89); A…
-- 01/01 00:21 [financialjuice] National Economic Council's Hassett ends remarks on CNBC · 10:16 ET US Bonds · US Indexes
-- 01/01 00:37 [financialjuice] Fear and Greed Index: 43/100 = Fear
-- 01/01 00:37 [financialjuice] Crypto Fear and Greed Index: 19/100 = Extreme Fear
-- 01/01 01:01 [financialjuice] US to sell $98 bln of 3-Month Bills on January 4, to settle on January 7, and $85 bln of 6-Month Bills on January 4, to settle on January 7.
-- 01/01 01:26 [financialjuice] House Democrats won't reauthorize China panel in rule pkg: Punchbowl
-- 01/01 01:27 [financialjuice] House Democrats will punt decision on China panel - Punchbowl
-- 01/01 01:37 [financialjuice] FCC: Approved Starcloud to operate 88,000 orbital data centers
-- 01/01 02:00 [financialjuice] US 30-yr fixed rate mortgage averages 7.25% in Dec 31 week vs 7.21% prior week - Freddie Mac
-- 01/01 02:33 [financialjuice] Hackers breached Datadog system, accessed partner data - The Information
-- 01/01 02:35 [financialjuice] Hackers breached Datadog system, accessed partner data - The Information ■ Datadog has since removed unauthorized access and blocked the IP addresses involved.
-- 01/01 02:57 [financialjuice] Trump: I haven't made a decision on Iran strikes - Axios, citing brief phone call with Trump on Thursday
-- 01/01 02:58 [financialjuice] Trump to Axios: "We haven't made a decision" on new Iran strikes - Axios
-- 01/01 03:34 [financialjuice] Spot Gold is set to fall more than 16% in 2026, its worst year since 2013
-- 01/01 03:45 [financialjuice] Trump: Cuban drones aren't dangerous if known to us - NBC
-- 01/01 04:31 [financialjuice] NYMEX WTI crude futures settle at $80.87 a barrel, up $4.51, 5.91%
-- 01/01 04:31 [financialjuice] NYMEX Diesel Jan. futures settle at $3.1286 a gallon
-- 01/01 04:31 [financialjuice] NYMEX Gasoline Jan. futures settle at $2.4996 a gallon
-- 01/01 04:31 [financialjuice] NYMEX Nat Gas Feb. futures settle at $2.6890/MMBtu
-- 01/01 04:33 [financialjuice] US natural gas futures fall around 27% in 2026, its worst year since 2023
-- 01/01 04:35 [financialjuice] Trump: Been briefed on Israeli intelligence that Cuban drones could target his Mar-a-Lago estate - NBC News
-- 01/01 04:36 [financialjuice] US crude futures rise about 41% in 2026, the most since 2021
-- 01/01 04:39 [financialjuice] Brent crude futures settle at $90.33/bbl, up $6.01, 7.13%
-- 01/01 04:42 [financialjuice] Brent crude futures rise about 48% in 2026, the largest gains since 2021
-- 01/01 05:01 [financialjuice] South Korean President Lee: Will tackle economic polarisation, make growth more inclusive
-- 01/01 05:01 [financialjuice] South Korean President Lee: We will pursue nuclear fuel talks with us for nuclear-powered submarines.
-- 01/01 05:01 [financialjuice] South Korea's President Lee: pledges to swiftly regain wartime operational control from the US
-- 01/01 05:01 [financialjuice] South Korean President Lee: We will push for the resumption of dialogue with North Korea.
-- 01/01 05:25 [financialjuice] Qatari Emir and Trump discuss in phone call diplomatic efforts to de-escalate and prevent widening of regional conflict - Amiri Diwan
-- 01/01 05:31 [financialjuice] Iran's Foreign Ministry Spokesperson: Planning to hold a meeting in the coming days in Iran with the participation of regional countries
-- 01/01 05:50 [financialjuice] MOC Imbalance
-- 01/01 06:18 [financialjuice] White House: Strengthening actions taken to adjust imports of automobiles and their parts into the US
-- 01/01 06:19 [financialjuice] ❗️ white house on canada: determine that it is necessary and appropriate to increase to 35% ad valorem tariffs imposed on passenger vehicles that are products of Canada
-- 01/01 06:23 [financialjuice] Trump does not specify effective date for higher Canada tariffs
-- 01/01 06:24 [financialjuice] US Stocks and Treasuries Fall as Oil Surges on Final Trading Day of 2026 - US Market Wrap US stocks and Treasuries fell as crude oil rose on the last day of the year, with Middle East tensions, concerns about the technology sector, and pote…
-- 01/01 06:26 [financialjuice] White House posts revised proclamation removing reference to 35% tariffs on Canadian passenger vehicles and core auto parts
-- 01/01 06:38 [financialjuice] White House: Tariffs on Canadian passenger vehicles will increase from 25% to 35% ad valorem
-- 01/01 06:39 [financialjuice] White House: For Canadian passenger vehicles and core automobile parts that qualify for preferential treatment under USMCA, tariff will only apply to value of non-US content
-- 01/01 07:02 [financialjuice] White House releases presidential memo on probe and enforcement of Communist Control Act against individuals and groups linked to Cuban regime
-- 01/01 07:09 [financialjuice] North Korean leader Kim urges Cuban president to protect sovereignty: Yonhap citing North Korean radio
-- 01/01 07:09 [financialjuice] North Korean leader Kim sends congratulations to Cuban president: Yonhap citing North Korean radio
-- 01/01 07:09 [financialjuice] North Korean leader Kim's message: Cuba urged to deliver firm response to U.S. attack, Yonhap citing North Korean radio
-- 01/01 07:22 [financialjuice] AI labs engage external safety auditors under White House agreement - Semafor
 - 01/01 08:00 [financialjuice] Canada's PM Carney: tariff measures are completely unjustified and breach U.S. commitments under Canada-US-Mexico pact
 - 01/01 08:01 [financialjuice] Canada’s PM Carney: Canada is closely examining new U.S. tariffs and will act to protect Canadian workers and businesses if imposed
 - 01/01 08:08 [financialjuice] Russia's Communist Party Leader Zyuganov Sends Congratulatory Letter to North Korean Leader Kim: KCNA
@@ -97,3 +53,10 @@
 - 01/01 11:36 [financialjuice] Anthropic's Patil: to release guidelines on company approach to user privacy
 - 01/01 11:36 [financialjuice] Anthropic's Patil: auditing own data collection methods, eliminating unnecessary information
 - 01/01 11:37 [financialjuice] Anthropic's Patil: boosting hiring and infrastructure investments in this area
+- 01/01 17:14 [financialjuice] Egypt grants four gold exploration blocks to Canadian-backed Seba in latest licensing round: Mineral Resources Authority
+- 01/01 17:48 [financialjuice] Yemen’s Houthi-run Al Masirah: 11 killed, 17 wounded in Saudi strike on housing near cement factory north of Sanaa; Saudi Arabia silent
+- 01/01 18:12 [financialjuice] Pakistan December CPI rises 10.0% y/y: Statistics bureau
+- 01/01 18:18 [financialjuice] Russian army strictly observing ceasefire in Ukraine: Interfax cites Russian defence ministry
+- 01/01 18:18 [financialjuice] Ukraine breached ceasefire 4,007 times, Interfax cites Russian defense ministry:
+- 01/01 19:13 [financialjuice] RBI: interest rate on floating rate savings bond 2020 (taxable) for january 1, 2027 – june 30, 2027
+- 01/01 19:15 [financialjuice] RBI: FRSB 2020 (T) interest rate steady at 8.05% for January-June 2027, payable July 1, 2027

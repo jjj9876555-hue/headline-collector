@@ -7,68 +7,23 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近24時間
-生成: 2027-01-01 11:54 JST／対象: 12/31 11:54 〜 01/01 11:54 JST（時刻はすべて日本時間）
+生成: 2027-01-01 19:31 JST／対象: 12/31 19:31 〜 01/01 19:31 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 132 | 12/31 11:56 | 01/01 11:37 | ⚠ 169分（20:09→22:59） |
+| financialjuice | 94 | 12/31 20:09 | 01/01 19:15 | ⚠ 337分（11:37→17:14） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 132 行（統合前 132 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 94 行（統合前 94 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/31 11:56 [financialjuice] China commerce ministry: announces changes to anti-discriminatory rules on Canada
-- 12/31 11:56 [financialjuice] China commerce ministry: will continue waiving extra tariffs on select Canadian imports under anti-discrimination rules
-- 12/31 11:56 [financialjuice] China commerce ministry: exemptions effective Jan. 1, 2027, through Dec. 31, 2028
-- 12/31 11:57 [financialjuice] China finance ministry adjusts tariff measures on certain imported goods from Canada
-- 12/31 11:58 [financialjuice] China finance ministry: will keep suspending 100% tariffs on Canadian rapeseed meal and peas from Jan 1, 2027 to Dec 31, 2028
-- 12/31 11:58 [financialjuice] China finance ministry: china to keep suspending 25% tariffs on Canadian lobster and crab
-- 12/31 11:58 [financialjuice] China finance ministry: will not apply 25% tariffs on Canadian sea cucumber, geoduck and other shellfish, some shrimp, prawns, pork and fish
-- 12/31 11:59 [financialjuice] China commerce ministry: ready to collaborate with Canada to execute significant consensus by leaders and advance healthy, stable, sustainable China-Canada economic and trade ties
-- 12/31 12:22 [financialjuice] Hong Kong overnight CNH Hibor rises to 3.86273%, highest since Feb. 10, 2025
-- 12/31 12:44 [financialjuice] White House: tariff terms, applicable percentage thresholds to Haiti under section 213a of CBERA effective through Dec. 31, 2028
-- 12/31 13:51 [financialjuice] Reserve Bank of India: RBI to hold overnight variable rate repo auction for 500 billion rupees under LAF on December 31, 2026
-- 12/31 14:00 [financialjuice] 30 december 2026 - - -
-- 12/31 14:48 [financialjuice] Saudi foreign direct investment net inflows rise 0.9% in Q3: govt data
-- 12/31 14:48 [financialjuice] Saudi foreign direct investment net inflows hit SAR 17.2 billion in Q3: government data
-- 12/31 15:20 [financialjuice] Iran Army: 7 tankers caught fire after hitting naval mines in the Strait of Hormuz since 23:30 on Wednesday - State media
-- 12/31 15:58 [financialjuice] China Res Beer <291> renewal of ongoing related-party deals: alcoholic beverage products supply framework agreement 2027
-- 12/31 16:00 [financialjuice] Cab Payments Hldgs changes board and committee composition
-- 12/31 16:00 [financialjuice] Turkey November imports increase 14.6% y/y Turkey Nov. exports increase 9.1% y/y
-- 12/31 16:01 [financialjuice] China foreign ministry daily briefing underway in Beijing China foreign ministry spokesperson Mao Ning briefs
-- 12/31 16:02 [financialjuice] US 10-year yield rises 6bps to 5.13% as European trading begins
-- 12/31 16:02 [financialjuice] S. Korea FX authorities purchased net $18 billion in market in 3Q
-- 12/31 16:03 [financialjuice] Kazakhstan posts $1.036 billion current account surplus in final 3Q
-- 12/31 16:03 [financialjuice] Kazakhstan posts $9.463 billion trade surplus in third quarter
-- 12/31 16:05 [financialjuice] China foreign ministry: US breached market economy rules with Chinese car ban
-- 12/31 16:06 [financialjuice] China foreign ministry: US ban on Chinese cars harms American consumers, doesn't aid US industry
-- 12/31 16:06 [financialjuice] China foreign ministry: Beijing will firmly protect its own auto sector amid US ban
-- 12/31 16:06 [financialjuice] Mao: China condemns and rejects protectionist measures
-- 12/31 16:08 [financialjuice] China's top legislature approves financial regulation: Xinhua
-- 12/31 16:08 [financialjuice] Mao reacts to Trump signing bill banning Chinese cars
-- 12/31 16:09 [financialjuice] China's top legislature approves financial law: Xinhua
-- 12/31 16:10 [financialjuice] US car ban bill undermines interests of American consumers: Mao
-- 12/31 16:10 [financialjuice] China top legislature approves updated banking oversight law, effective April 1 - Xinhua
-- 12/31 16:10 [financialjuice] China top legislature approves changes to PBOC law, effective Apr 1: Xinhua China to protect legitimate rights of its companies: Mao
-- 12/31 16:12 [financialjuice] Mao: no foreign ministry briefing on Jan. 1
-- 12/31 16:13 [financialjuice] China to hold 2027 annual parliamentary meeting on March 5: state media
-- 12/31 16:13 [financialjuice] China schedules March 5 meeting for 2027 NPC: CCTV
-- 12/31 16:52 [financialjuice] Iran's Foreign Minister: Iran is ready for war more than anytime before
-- 12/31 17:08 [financialjuice] Iran's Foreign Minister: Our armed forces are loaded and locked to confront any new aggression
-- 12/31 17:08 [financialjuice] Iran's Foreign Minister: Any new US attack on Iran is a threat to the whole region
-- 12/31 17:09 [financialjuice] Iran's Foreign Minister: It is a threat to undermine the initiatives currently underway in the region
-- 12/31 17:09 [financialjuice] Iran's Foreign Minister: There is a dialogue now between the countries of the region
-- 12/31 17:09 [financialjuice] Iran's Foreign Minister: We cannot see seriousness on the US side in regard to talks
-- 12/31 18:38 [financialjuice] China’s President Xi: China to better coordinate development and security in 2027
-- 12/31 18:38 [financialjuice] Iran’s Foreign Minister Araghchi: Path to ending war is there if the US is willing and serious
-- 12/31 18:38 [financialjuice] Qatar and Oman foreign ministers discuss diplomatic efforts to de-escalate tensions in the region - Qatari statement
 - 12/31 20:09 [financialjuice] China’s President Xi: China oil prices and CPI remain basically stable China’s President Xi: China oil prices and CPI remain basically stable
 - 12/31 20:09 [financialjuice] China’s President Xi: China oil prices and CPI remain basically stable
 - 12/31 20:09 [financialjuice] Traders boost ECB rate bets, favour two more 25bps hikes in 2027
@@ -156,3 +111,10 @@
 - 01/01 11:36 [financialjuice] Anthropic's Patil: to release guidelines on company approach to user privacy
 - 01/01 11:36 [financialjuice] Anthropic's Patil: auditing own data collection methods, eliminating unnecessary information
 - 01/01 11:37 [financialjuice] Anthropic's Patil: boosting hiring and infrastructure investments in this area
+- 01/01 17:14 [financialjuice] Egypt grants four gold exploration blocks to Canadian-backed Seba in latest licensing round: Mineral Resources Authority
+- 01/01 17:48 [financialjuice] Yemen’s Houthi-run Al Masirah: 11 killed, 17 wounded in Saudi strike on housing near cement factory north of Sanaa; Saudi Arabia silent
+- 01/01 18:12 [financialjuice] Pakistan December CPI rises 10.0% y/y: Statistics bureau
+- 01/01 18:18 [financialjuice] Russian army strictly observing ceasefire in Ukraine: Interfax cites Russian defence ministry
+- 01/01 18:18 [financialjuice] Ukraine breached ceasefire 4,007 times, Interfax cites Russian defense ministry:
+- 01/01 19:13 [financialjuice] RBI: interest rate on floating rate savings bond 2020 (taxable) for january 1, 2027 – june 30, 2027
+- 01/01 19:15 [financialjuice] RBI: FRSB 2020 (T) interest rate steady at 8.05% for January-June 2027, payable July 1, 2027
