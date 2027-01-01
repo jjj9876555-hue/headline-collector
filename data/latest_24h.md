@@ -7,51 +7,23 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近24時間
-生成: 2027-01-01 19:31 JST／対象: 12/31 19:31 〜 01/01 19:31 JST（時刻はすべて日本時間）
+生成: 2027-01-02 03:27 JST／対象: 01/01 03:27 〜 01/02 03:27 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 94 | 12/31 20:09 | 01/01 19:15 | ⚠ 337分（11:37→17:14） |
+| financialjuice | 88 | 01/01 03:34 | 01/02 02:31 | ⚠ 337分（11:37→17:14） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 94 行（統合前 94 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 88 行（統合前 88 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/31 20:09 [financialjuice] China’s President Xi: China oil prices and CPI remain basically stable China’s President Xi: China oil prices and CPI remain basically stable
-- 12/31 20:09 [financialjuice] China’s President Xi: China oil prices and CPI remain basically stable
-- 12/31 20:09 [financialjuice] Traders boost ECB rate bets, favour two more 25bps hikes in 2027
-- 12/31 22:59 [financialjuice] Effective Fed Funds rate 4.14% Dec. 30 vs 4.14% Dec. 29 · 08:59 ET Financial Juice · US Bonds · US Indexes • 31/12/2026 13:59
-- 12/31 23:00 [financialjuice] Saudi-led coalition: Coalition naval forces have detected and removed 26 mines laid by Houthis along international shipping routes · 09:00 ET Financial Juice · Energy • 31/12/2026 14:00
-- 12/31 23:27 [financialjuice] Treasury 5- and 7-year yields rise 10 basis points on the day · 09:27 ET US Bonds · US Indexes
-- 12/31 23:30 [financialjuice] MOO IMBALANCE · 09:30 ET S&P 500: -63.9 MLN NASDAQ 100: -6.6 MLN DOW 30: 4.6 MLN MAG 7: 1.3 MLN
-- 12/31 23:31 [financialjuice] Freeport shares surge 12% at open; Southern Copper gains 6.3% · 09:31 ET Metal · US Stocks
-- 12/31 23:33 [financialjuice] Coinbase Global up 5.2% and Strategy up 6.9% · 09:33 ET US Stocks · Crypto
-- 12/31 23:34 [financialjuice] 10-year yield also up 10bps to 5.17% · 09:34 ET US Bonds · US Indexes
-- 12/31 23:36 [financialjuice] Freeport shares surge 12% at open; Southern Copper gains 6.3%; Freeport-McMoRan up 12.7%, Southern Copper up 7.3%; Teck Resources up 5.5% · 09:36 ET US Stocks · Metal
-- 12/31 23:36 [financialjuice] US-listed shares of copper miners jump after US President Trump imposes 15% import duty on refined copper · 09:36 ET Metal · US Stocks
-- 12/31 23:39 [financialjuice] US-listed shares of copper miners jump after Trump imposes 15% import duty on refined copper · 09:39 ET US Stocks · Metal
-- 12/31 23:45 [financialjuice] Fed bids for 4-Week bills total $7.8 bln · 09:45 ET US Bonds
-- 01/01 00:00 [financialjuice] Armed military vehicles seen at Havana's Plaza de la Revolucion, western suburbs of Havana - source Witness · 09:53 ET US Indexes · USD
-- 01/01 00:15 [financialjuice] 🇺🇸 US 4-Week Bill Bid-to-Cover · 10:01 ET Actual: 2.99 Forecast: - Previous: 2.89 🇺🇸 US 4-Week Bill High Yield · 10:01 ET Actual: 4.18% Forecast: - Previous: 4.165% US 4-Week Bill Auction: High rate 4.180%; Bid-to-cover 2.99 (prev. 2.89); A…
-- 01/01 00:21 [financialjuice] National Economic Council's Hassett ends remarks on CNBC · 10:16 ET US Bonds · US Indexes
-- 01/01 00:37 [financialjuice] Fear and Greed Index: 43/100 = Fear
-- 01/01 00:37 [financialjuice] Crypto Fear and Greed Index: 19/100 = Extreme Fear
-- 01/01 01:01 [financialjuice] US to sell $98 bln of 3-Month Bills on January 4, to settle on January 7, and $85 bln of 6-Month Bills on January 4, to settle on January 7.
-- 01/01 01:26 [financialjuice] House Democrats won't reauthorize China panel in rule pkg: Punchbowl
-- 01/01 01:27 [financialjuice] House Democrats will punt decision on China panel - Punchbowl
-- 01/01 01:37 [financialjuice] FCC: Approved Starcloud to operate 88,000 orbital data centers
-- 01/01 02:00 [financialjuice] US 30-yr fixed rate mortgage averages 7.25% in Dec 31 week vs 7.21% prior week - Freddie Mac
-- 01/01 02:33 [financialjuice] Hackers breached Datadog system, accessed partner data - The Information
-- 01/01 02:35 [financialjuice] Hackers breached Datadog system, accessed partner data - The Information ■ Datadog has since removed unauthorized access and blocked the IP addresses involved.
-- 01/01 02:57 [financialjuice] Trump: I haven't made a decision on Iran strikes - Axios, citing brief phone call with Trump on Thursday
-- 01/01 02:58 [financialjuice] Trump to Axios: "We haven't made a decision" on new Iran strikes - Axios
 - 01/01 03:34 [financialjuice] Spot Gold is set to fall more than 16% in 2026, its worst year since 2013
 - 01/01 03:45 [financialjuice] Trump: Cuban drones aren't dangerous if known to us - NBC
 - 01/01 04:31 [financialjuice] NYMEX WTI crude futures settle at $80.87 a barrel, up $4.51, 5.91%
@@ -118,3 +90,25 @@
 - 01/01 18:18 [financialjuice] Ukraine breached ceasefire 4,007 times, Interfax cites Russian defense ministry:
 - 01/01 19:13 [financialjuice] RBI: interest rate on floating rate savings bond 2020 (taxable) for january 1, 2027 – june 30, 2027
 - 01/01 19:15 [financialjuice] RBI: FRSB 2020 (T) interest rate steady at 8.05% for January-June 2027, payable July 1, 2027
+- 01/01 19:35 [financialjuice] EU foreign affairs spokesperson: freedom of navigation, overflight and maritime traffic safety must be guaranteed
+- 01/01 19:35 [financialjuice] EU foreign affairs spokesperson: China’s recent moves in waters east of Taiwan pose risks to regional stability and international shipping safety
+- 01/01 19:35 [financialjuice] EU foreign affairs spokesperson: EU committed to one China policy, opposes unilateral change to status quo across Taiwan Strait
+- 01/01 19:35 [financialjuice] EU foreign affairs spokesperson: peace and stability across Taiwan Strait crucial for global security and prosperity
+- 01/01 20:15 [financialjuice] India Cenbank: banks report total forex inflows of $166.88 bln till Dec 31 through swap facility
+- 01/01 20:33 [financialjuice] India central bank: appoints Reeny Ajith as new executive director
+- 01/01 21:04 [financialjuice] Tesla leads Norway new vehicle registrations in 2026 for sixth straight year, with 15.9% market share vs 19.1% in 2025
+- 01/01 21:44 [financialjuice] India likely to offload 2.88 trillion rupees of t-bills in jan-march quarter: statement
+- 01/01 22:42 [financialjuice] Saudi finance minister approves 2027 borrowing strategy with financing needs of about 253 billion riyals: state news agency
+- 01/01 23:04 [financialjuice] RBI: India to sell 240 billion rupees of treasury bills on Jan. 6
+- 01/01 23:05 [financialjuice] RBI: India to sell 120 billion rupees of 91-day treasury bills
+- 01/01 23:19 [financialjuice] Indian states likely to raise 4.85 trillion rupees in borrowing in January-March quarter: statement
+- 01/02 00:26 [financialjuice] Cuban official confirms authenticity of drone photos circulated by US government, source reporter says
+- 01/02 00:26 [financialjuice] Cuban official says drones are solely for defensive use
+- 01/02 00:26 [financialjuice] Cuban official confirms at least one building destroyed by US bombs was used for drone construction
+- 01/02 00:30 [financialjuice] US intelligence evaluation, provided by a White House official to source, sent to Capitol Hill for review
+- 01/02 00:30 [financialjuice] RBI: India to sell 50 billion rupees of 364-day treasury bills
+- 01/02 00:30 [financialjuice] Declassified US intelligence assessment on drones: Cuba and Nicaragua developing uncrewed systems, rely heavily on China and possibly Russia for components and training
+- 01/02 00:30 [financialjuice] US assessment: intelligence shows Cuba has probably been trialing unmanned surface and underwater vessels for over a year
+- 01/02 00:30 [financialjuice] US intelligence assessment: North Korea has commissioned the upgrade of its drones, likely reacting to the precision and lethality of drones in Ukraine and Middle East
+- 01/02 02:31 [financialjuice] RBI: India to sell 70 billion rupees of 182-day treasury bills
+- 01/02 02:31 [financialjuice] Trump spoke with Israeli Prime Minister Gadi Eisenkot Thursday: Discussed Iran - Axios
