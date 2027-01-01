@@ -7,44 +7,23 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近24時間
-生成: 2027-01-01 07:19 JST／対象: 12/31 07:19 〜 01/01 07:19 JST（時刻はすべて日本時間）
+生成: 2027-01-01 11:54 JST／対象: 12/31 11:54 〜 01/01 11:54 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 123 | 12/31 07:41 | 01/01 07:09 | ⚠ 169分（20:09→22:59） |
+| financialjuice | 132 | 12/31 11:56 | 01/01 11:37 | ⚠ 169分（20:09→22:59） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 123 行（統合前 123 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 132 行（統合前 132 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 12/31 07:41 [financialjuice] Judge denies Google, Meta Platforms, TikTok bid to stop California enforcing new youth social media law, court ruling shows
-- 12/31 07:53 [financialjuice] Yemen's Houthis demand evacuation of commercial tower in Riyadh: military spokesperson says it is a military target
-- 12/31 08:00 [financialjuice] S. KOREAN CPI MOM ACTUAL 0.4% (FORECAST 0.2%, PREVIOUS -0.30%) $MACRO S. KOREAN CPI YOY ACTUAL 2.9% (FORECAST 2.7%, PREVIOUS 2.70%) $MACRO
-- 12/31 08:00 [financialjuice] S.Korea Dec consumer price index rises 2.9% y/y: ministry South Korea 2026 consumer price index seen rising 2.7%, up from 2.1% in 2025: ministry data S. Korea Dec core CPI surges 3.0% y/y vs 2.9% in Nov: data ministry S.Korea December consu…
-- 12/31 08:03 [financialjuice] Saudi Arabia issues warning of possible threat in Riyadh city: civil defence
-- 12/31 08:12 [financialjuice] Saudi Arabia: danger has passed in Riyadh city
-- 12/31 08:45 [financialjuice] Rose parade in California delayed from New Year's Day due to weather: Pasadena Tournament of Roses statement
-- 12/31 09:08 [financialjuice] China PBOC likely to set yuan midpoint at 6.6659 per dollar: Estimate
-- 12/31 09:29 [financialjuice] Saudi-led coalition: intercepted ballistic missile launched by Yemen's Houthis toward Riyadh
-- 12/31 10:01 [financialjuice] Taiwan overnight interbank rate starts at 0.930% (vs 0.930% at previous session open)
-- 12/31 10:17 [financialjuice] China sets yuan midpoint at strongest level since July 11, 2022
-- 12/31 10:21 [financialjuice] China cbank pumps 993.5 bln yuan via overnight reverse repos at 1.25%: statement
-- 12/31 10:31 [financialjuice] China dec official manufacturing PMI steady at 49.5, matches poll and slightly up from 49.4 prior month
-- 12/31 10:31 [financialjuice] China December official non-manufacturing PMI at 50.0 vs 49.7 in November
-- 12/31 10:31 [financialjuice] China December official composite PMI at 50.4
-- 12/31 10:33 [financialjuice] China December official manufacturing PMI at 49.5 vs 49.4 in November
-- 12/31 10:41 [financialjuice] China December official non-manufacturing PMI rises to 50 from 49.7 in November China December official composite PMI at 50.4
-- 12/31 11:05 [financialjuice] China's Xi, Putin swap new year wishes: Xinhua
-- 12/31 11:17 [financialjuice] White House: Trump signs executive order banning money transfers to Somalia from or through the US
-- 12/31 11:38 [financialjuice] Qatari broadcaster Al Jazeera: cameraman killed in drone strike near Sudan-Ethiopia border
-- 12/31 11:40 [financialjuice] White House: Trump signs decree modifying copper imports into US
 - 12/31 11:56 [financialjuice] China commerce ministry: announces changes to anti-discriminatory rules on Canada
 - 12/31 11:56 [financialjuice] China commerce ministry: will continue waiving extra tariffs on select Canadian imports under anti-discrimination rules
 - 12/31 11:56 [financialjuice] China commerce ministry: exemptions effective Jan. 1, 2027, through Dec. 31, 2028
@@ -147,3 +126,33 @@
 - 01/01 07:09 [financialjuice] North Korean leader Kim urges Cuban president to protect sovereignty: Yonhap citing North Korean radio
 - 01/01 07:09 [financialjuice] North Korean leader Kim sends congratulations to Cuban president: Yonhap citing North Korean radio
 - 01/01 07:09 [financialjuice] North Korean leader Kim's message: Cuba urged to deliver firm response to U.S. attack, Yonhap citing North Korean radio
+- 01/01 07:22 [financialjuice] AI labs engage external safety auditors under White House agreement - Semafor
+- 01/01 08:00 [financialjuice] Canada's PM Carney: tariff measures are completely unjustified and breach U.S. commitments under Canada-US-Mexico pact
+- 01/01 08:01 [financialjuice] Canada’s PM Carney: Canada is closely examining new U.S. tariffs and will act to protect Canadian workers and businesses if imposed
+- 01/01 08:08 [financialjuice] Russia's Communist Party Leader Zyuganov Sends Congratulatory Letter to North Korean Leader Kim: KCNA
+- 01/01 08:09 [financialjuice] Russia's Communist party leader Zyuganov: bilateral relations will grow between the two nations - KCNA
+- 01/01 09:00 [financialjuice] Korea's December exports surge 103.3% y/y, outperforming poll estimate of 87.9%
+- 01/01 09:00 [financialjuice] Korea Dec trade surplus at provisional $61.58 billion vs $48.65 billion in Nov
+- 01/01 09:00 [financialjuice] S. Korea December imports jump 39.0% y/y, above poll estimate of 35.0%
+- 01/01 09:11 [financialjuice] Ukmto: Report of incident 9 nm north of Sohar, Oman
+- 01/01 09:11 [financialjuice] Ukmto: tanker reports explosion from unidentified projectile on port side
+- 01/01 09:24 [financialjuice] In New Year speech, Taiwan President Lai: Taiwan-made products and China-made goods are completely distinct and must never be conflated
+- 01/01 09:35 [financialjuice] Taiwan President Lai: international community closely watching peace and stability in Taiwan Strait and Indo-Pacific, won’t allow force or coercion to alter status quo
+- 01/01 09:35 [financialjuice] Taiwan President Lai: Hong Kong’s experience shows peace can’t rely just on documents or promises from powerful nations
+- 01/01 09:36 [financialjuice] Taiwan President Lai: peace must depend on power and be upheld jointly
+- 01/01 09:36 [financialjuice] Taiwan president Lai: willing to hold healthy, orderly exchanges with China based on reciprocity, dignity and respect for Taiwan people's will
+- 01/01 09:37 [financialjuice] Taiwan President Lai: Republic of China and People's Republic of China are not subordinate to each other
+- 01/01 09:38 [financialjuice] Taiwan president Lai: peace is shared hope of people on both sides of the strait
+- 01/01 09:38 [financialjuice] Taiwan President Lai: Both sides must prioritize people's welfare and jointly preserve peaceful status quo
+- 01/01 09:39 [financialjuice] Taiwan president lai: we hope to narrow gaps through dialogue and boost understanding through exchanges
+- 01/01 09:51 [financialjuice] Taiwan president Lai: Taiwan-US ties remain rock solid
+- 01/01 09:51 [financialjuice] Taiwan President Lai: hoping for swift approval of US arms sales to Taiwan
+- 01/01 09:52 [financialjuice] Taiwan president Lai: Trump's portrayal of Taiwan is inaccurate, Taiwan is Taiwan and China is China
+- 01/01 09:52 [financialjuice] Taiwan President Lai: TSMC’s investment in US proves Taiwan is Taiwan and China is China
+- 01/01 09:53 [financialjuice] Taiwan President Lai: TSMC’s US investment confirms Taiwan and China are distinct
+- 01/01 09:57 [financialjuice] Taiwan President Lai: Cabinet shuffle is not an urgent priority or under consideration now
+- 01/01 10:56 [financialjuice] Trump: likely to strike a deal with Canada
+- 01/01 11:34 [financialjuice] Anthropic's Patil: Company reviewing all vendor relationships, will disclose findings
+- 01/01 11:36 [financialjuice] Anthropic's Patil: to release guidelines on company approach to user privacy
+- 01/01 11:36 [financialjuice] Anthropic's Patil: auditing own data collection methods, eliminating unnecessary information
+- 01/01 11:37 [financialjuice] Anthropic's Patil: boosting hiring and infrastructure investments in this area
