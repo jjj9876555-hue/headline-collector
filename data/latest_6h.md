@@ -7,35 +7,24 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近6時間
-生成: 2027-01-02 03:27 JST／対象: 01/01 21:27 〜 01/02 03:27 JST（時刻はすべて日本時間）
+生成: 2027-01-02 09:00 JST／対象: 01/02 03:00 〜 01/02 09:00 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 15 | 01/01 21:44 | 01/02 02:31 | ⚠ 121分（00:30→02:31） |
+| financialjuice | 4 | 01/02 03:38 | 01/02 03:50 | 11分（03:39→03:50） |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 15 行（統合前 15 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 4 行（統合前 4 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 01/01 21:44 [financialjuice] India likely to offload 2.88 trillion rupees of t-bills in jan-march quarter: statement
-- 01/01 22:42 [financialjuice] Saudi finance minister approves 2027 borrowing strategy with financing needs of about 253 billion riyals: state news agency
-- 01/01 23:04 [financialjuice] RBI: India to sell 240 billion rupees of treasury bills on Jan. 6
-- 01/01 23:05 [financialjuice] RBI: India to sell 120 billion rupees of 91-day treasury bills
-- 01/01 23:19 [financialjuice] Indian states likely to raise 4.85 trillion rupees in borrowing in January-March quarter: statement
-- 01/02 00:26 [financialjuice] Cuban official confirms authenticity of drone photos circulated by US government, source reporter says
-- 01/02 00:26 [financialjuice] Cuban official says drones are solely for defensive use
-- 01/02 00:26 [financialjuice] Cuban official confirms at least one building destroyed by US bombs was used for drone construction
-- 01/02 00:30 [financialjuice] US intelligence evaluation, provided by a White House official to source, sent to Capitol Hill for review
-- 01/02 00:30 [financialjuice] RBI: India to sell 50 billion rupees of 364-day treasury bills
-- 01/02 00:30 [financialjuice] Declassified US intelligence assessment on drones: Cuba and Nicaragua developing uncrewed systems, rely heavily on China and possibly Russia for components and training
-- 01/02 00:30 [financialjuice] US assessment: intelligence shows Cuba has probably been trialing unmanned surface and underwater vessels for over a year
-- 01/02 00:30 [financialjuice] US intelligence assessment: North Korea has commissioned the upgrade of its drones, likely reacting to the precision and lethality of drones in Ukraine and Middle East
-- 01/02 02:31 [financialjuice] RBI: India to sell 70 billion rupees of 182-day treasury bills
-- 01/02 02:31 [financialjuice] Trump spoke with Israeli Prime Minister Gadi Eisenkot Thursday: Discussed Iran - Axios
+- 01/02 03:38 [financialjuice] UKMTO: report of incident 10 nm north of Sohar, Oman received
+- 01/02 03:38 [financialjuice] UKMTO: unidentified projectile reaches sea near tanker
+- 01/02 03:39 [financialjuice] Ukmto: all crew reported safe, vessel undamaged
+- 01/02 03:50 [financialjuice] Indian police: avalanche death toll in Kashmiri mountain villages rises to 72, at least 10 missing
