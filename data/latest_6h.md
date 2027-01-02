@@ -7,24 +7,21 @@
 > 比喩的・曖昧な相場表現は禁止。シナリオは「どの価格水準でどうなったら該当か」を数値条件で明示。数値が多く並ぶ比較は表形式にする。
 
 # ヘッドライン 直近6時間
-生成: 2027-01-02 09:00 JST／対象: 01/02 03:00 〜 01/02 09:00 JST（時刻はすべて日本時間）
+生成: 2027-01-02 14:50 JST／対象: 01/02 08:50 〜 01/02 14:50 JST（時刻はすべて日本時間）
 
 ## 取得状況
 | アカウント | 件数 | 最古 | 最新 | 最大空白 |
 |---|---|---|---|---|
 | DeItaone | 0 | - | - | - |
 | FirstSquawk | 0 | - | - | - |
-| financialjuice | 4 | 01/02 03:38 | 01/02 03:50 | 11分（03:39→03:50） |
+| financialjuice | 0 | - | - | - |
 
 - 今回の取得: Telegramミラー 1/3（失敗: WalterBloomberg・firstsquaw）
-- 統合後 4 行（統合前 4 件）。同文は1行にまとめ、アカウントを併記しています
+- 統合後 0 行（統合前 0 件）。同文は1行にまとめ、アカウントを併記しています
 - ⚠ は 45 分超の空白（欠落の可能性）。週末・米国夜間は自然に空きます
 
 ## COMEX金先物 建玉
 - 取得できず（CME側で未掲載またはアクセス不可）。判定は保留。
 
 ## ヘッドライン（時刻順）
-- 01/02 03:38 [financialjuice] UKMTO: report of incident 10 nm north of Sohar, Oman received
-- 01/02 03:38 [financialjuice] UKMTO: unidentified projectile reaches sea near tanker
-- 01/02 03:39 [financialjuice] Ukmto: all crew reported safe, vessel undamaged
-- 01/02 03:50 [financialjuice] Indian police: avalanche death toll in Kashmiri mountain villages rises to 72, at least 10 missing
+（この時間帯の取得なし）
